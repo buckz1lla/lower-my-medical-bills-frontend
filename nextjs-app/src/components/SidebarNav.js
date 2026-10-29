@@ -78,14 +78,35 @@ function BrandLogo() {
   return (
     <>
       <span className="logo-mark" aria-hidden="true">
-        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect width="30" height="30" rx="8" fill="#0f6b4f" />
+        <svg width="38" height="38" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="56" height="56" rx="15" fill="#215732" />
+          <text
+            x="28"
+            y="33"
+            textAnchor="middle"
+            fontFamily="var(--font-fraunces), Georgia, 'Times New Roman', serif"
+            fontSize="24"
+            fontStyle="italic"
+            fontWeight="700"
+            fill="#ffffff"
+          >
+            lmb
+          </text>
           <path
-            d="M15 8v11m0 0-4.2-4.2M15 19l4.2-4.2"
+            d="M12.2 31.4C15.3 32 16.6 34.7 16.5 38.4 16.44 41 16.4 43.6 16.47 46.2"
+            fill="none"
             stroke="#ffffff"
-            strokeWidth="2.2"
+            strokeWidth="2.9"
             strokeLinecap="round"
             strokeLinejoin="round"
+          />
+          <path
+            d="M13.6 43.4 16.5 46.5 19.4 43.4"
+            fill="none"
+            stroke="#ffffff"
+            strokeWidth="2.9"
+            strokeLinecap="butt"
+            strokeLinejoin="miter"
           />
         </svg>
       </span>

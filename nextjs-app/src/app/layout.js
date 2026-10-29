@@ -1,4 +1,4 @@
-import { Inter } from "next/font/google";
+import { Inter, Fraunces } from "next/font/google";
 import Link from "next/link";
 import SidebarNav from "@/components/SidebarNav";
 import "./globals.css";
@@ -11,6 +11,14 @@ const inter = Inter({
   variable: "--font-sans",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
+});
+
+const fraunces = Fraunces({
+  variable: "--font-fraunces",
+  subsets: ["latin"],
+  weight: ["700"],
+  style: ["italic"],
   display: "swap",
 });
 
@@ -85,7 +93,7 @@ export default function RootLayout({ children }) {
   };
 
   return (
-      <html lang="en" className={inter.variable}>
+      <html lang="en" className={`${inter.variable} ${fraunces.variable}`}>
       <body>
         <script
           type="application/ld+json"
