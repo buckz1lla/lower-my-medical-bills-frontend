@@ -1,6 +1,6 @@
 import { Inter } from "next/font/google";
 import Link from "next/link";
-import MobileNav from "@/components/MobileNav";
+import SidebarNav from "@/components/SidebarNav";
 import "./globals.css";
 import RouteScripts from "./route-scripts";
 
@@ -92,38 +92,9 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
         />
         <RouteScripts adsenseClient={adsenseClient} gaMeasurementId={gaMeasurementId} />
-        <header className="header">
-          <div className="header-container">
-            <Link href="/" className="logo">
-              <span className="logo-mark" aria-hidden="true">
-                <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect width="34" height="34" rx="8" fill="#4f46e5" />
-                  <rect x="9" y="11" width="3.4" height="14" rx="1.2" fill="#ffffff" />
-                  <rect x="15.3" y="15" width="3.4" height="10" rx="1.2" fill="#ffffff" />
-                  <rect x="21.6" y="19" width="3.4" height="6" rx="1.2" fill="#ffffff" />
-                </svg>
-              </span>
-              <div className="logo-text">
-                <h1>
-                  <span className="logo-word-strong">lowermy</span>medicalbills
-                </h1>
-                <span className="logo-tagline">EOB Review · Appeal Guidance</span>
-              </div>
-            </Link>
-            <nav className="nav" aria-label="Main navigation">
-              <Link href="/">Home</Link>
-              <Link href="/guides">Guides</Link>
-              <Link href="/fair-price">Bill Checker</Link>
-              <Link href="/templates">Templates</Link>
-              <Link href="/about">About</Link>
-              <Link href="/analyzer" className="nav-link-primary">
-                Start Review
-              </Link>
-            </nav>
-            <MobileNav />
-          </div>
-        </header>
-        <main className="main-content">{children}</main>
+        <SidebarNav />
+        <div className="app-main">
+          <main className="main-content">{children}</main>
         <footer className="footer">
           <div className="footer-container">
             <div className="footer-content">
@@ -156,6 +127,7 @@ export default function RootLayout({ children }) {
             </div>
           </div>
         </footer>
+        </div>
       </body>
     </html>
   );
