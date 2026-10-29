@@ -105,15 +105,21 @@ export default function RootLayout({ children }) {
           <div className="header-container">
             <Link href="/" className="logo">
               <span className="logo-mark" aria-hidden="true">
-                <svg width="82" height="40" viewBox="0 0 82 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <text x="1"  y="22" fontSize="24" fontWeight="900" fill="#1a7a45" fontFamily="'Arial Black', Arial, sans-serif">L</text>
-                  <text x="17" y="29" fontSize="24" fontWeight="900" fill="#27a060" fontFamily="'Arial Black', Arial, sans-serif">M</text>
-                  <text x="41" y="36" fontSize="24" fontWeight="900" fill="#d95f1a" fontFamily="'Arial Black', Arial, sans-serif">M</text>
-                  <text x="63" y="40" fontSize="24" fontWeight="900" fill="#c0392b" fontFamily="'Arial Black', Arial, sans-serif">B</text>
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="lmmbMark" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                      <stop stopColor="#15909d" />
+                      <stop offset="1" stopColor="#0a474f" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="0.5" y="0.5" width="39" height="39" rx="11" fill="url(#lmmbMark)" />
+                  <path d="M6 17 H12.5 L15.5 10 L19.5 25 L22.5 15 H27 L31 27" fill="none" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </span>
               <div className="logo-text">
-                <h1>lowermymedicalbills</h1>
+                <h1>
+                  <span className="logo-word-strong">lowermy</span>medicalbills
+                </h1>
                 <span className="logo-tagline">EOB Review · Appeal Guidance</span>
               </div>
             </Link>
