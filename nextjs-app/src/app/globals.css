@@ -1,22 +1,32 @@
 :root {
-  --line: #e2e8ee;
-  --ink: #0a2028;
-  --ink-soft: #51677a;
-  --paper: #f5f8f8;
+  --font-heading: var(--font-sans);
+  --font-body: var(--font-sans);
+  --font-logo: var(--font-sans);
+
+  --line: #e6e6ea;
+  --line-strong: #d7d7dd;
+  --ink: #15161a;
+  --ink-soft: #6a6b75;
+  --ink-faint: #9a9ba3;
+  --paper: #ffffff;
+  --surface: #fafafb;
   --card: #ffffff;
-  --brand: #0e5e68;
-  --brand-bright: #138a97;
-  --brand-strong: #0a474f;
-  --brand-tint: #e8f2f2;
-  --accent: #0e5e68;
-  --accent-strong: #0a474f;
-  --signal: #b03552;
-  --success: #1f7a5c;
-  --hero-grad: linear-gradient(150deg, #06262c 0%, #0a3a43 55%, #0e4c57 100%);
-  --hero-ink: #06262c;
-  --shadow-sm: 0 1px 2px rgba(10, 31, 38, 0.05), 0 1px 3px rgba(10, 31, 38, 0.05);
-  --shadow-md: 0 10px 28px rgba(10, 31, 38, 0.09);
-  --shadow-lg: 0 26px 52px rgba(10, 31, 38, 0.14);
+  --brand: #4f46e5;
+  --brand-bright: #635bff;
+  --brand-strong: #4338ca;
+  --brand-tint: #eef0fe;
+  --accent: #4f46e5;
+  --accent-strong: #4338ca;
+  --signal: #c0362c;
+  --success: #15803d;
+  --hero-grad: #15161a;
+  --hero-ink: #15161a;
+  --radius-sm: 6px;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --shadow-sm: none;
+  --shadow-md: 0 1px 2px rgba(20, 22, 26, 0.05);
+  --shadow-lg: 0 10px 30px rgba(20, 22, 26, 0.08);
 }
 
 html {
@@ -31,7 +41,7 @@ body {
 
 body {
   min-height: 100%;
-  background: linear-gradient(180deg, #f5f8f8 0%, #eef4f4 100%);
+  background: var(--surface);
   color: var(--ink);
   font-family: var(--font-body), "Source Sans 3", sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -67,9 +77,9 @@ a {
 .content-card {
   background: var(--card);
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: var(--radius-lg);
   padding: 28px;
-  box-shadow: 0 14px 30px rgba(65, 52, 35, 0.1);
+  box-shadow: none;
 }
 
 .content-card h1 {
@@ -98,9 +108,9 @@ a {
   background: #ffffff;
   color: var(--ink);
   padding: 16px 0;
-  box-shadow: 0 1px 6px rgba(15, 33, 51, 0.07);
+  box-shadow: none;
   border-bottom: 1px solid var(--line);
-  border-top: 3px solid var(--accent);
+  border-top: 2px solid var(--brand);
 }
 
 .header-container {
@@ -297,17 +307,18 @@ a {
 }
 
 .hero {
-  background: var(--hero-grad);
-  color: #e8f6f6;
-  padding: 36px 40px;
-  border-radius: 16px;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 56px 48px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
   margin-bottom: 20px;
-  box-shadow: 0 12px 28px rgba(12, 30, 51, 0.25);
+  box-shadow: none;
   position: relative;
   overflow: hidden;
   display: grid;
-  grid-template-columns: 1fr 320px;
-  gap: 36px;
+  grid-template-columns: 1fr 340px;
+  gap: 48px;
   align-items: center;
 }
 
@@ -319,14 +330,14 @@ a {
   border-radius: 50%;
   left: -80px;
   bottom: -120px;
-  background: radial-gradient(circle, rgba(19, 138, 151, 0.22) 0%, rgba(19, 138, 151, 0) 70%);
+  background: transparent;
   pointer-events: none;
 }
 
 .hero-kicker {
   display: inline-block;
   margin-bottom: 10px;
-  color: rgba(160, 200, 255, 0.85);
+  color: var(--brand);
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -334,19 +345,21 @@ a {
 }
 
 .hero h1 {
-  font-size: clamp(1.6rem, 3.2vw, 2.4rem);
-  margin-bottom: 12px;
+  font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+  margin-bottom: 14px;
   font-weight: 700;
-  letter-spacing: -0.3px;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--ink);
   max-width: 760px;
   position: relative;
   z-index: 1;
 }
 
 .hero p {
-  font-size: 1rem;
+  font-size: 1.05rem;
   margin-bottom: 24px;
-  color: rgba(196, 220, 255, 0.88);
+  color: var(--ink-soft);
   max-width: 540px;
   margin-left: 0;
   margin-right: 0;
@@ -367,7 +380,7 @@ a {
   gap: 16px;
   margin-top: 18px;
   font-size: 0.79rem;
-  color: rgba(160, 200, 255, 0.60);
+  color: var(--ink-faint);
   flex-wrap: wrap;
 }
 
@@ -380,22 +393,19 @@ a {
 
 .hero-mock-card {
   background: #ffffff;
-  border-radius: 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
   overflow: hidden;
-  box-shadow:
-    0 32px 64px rgba(0, 0, 0, 0.38),
-    0 8px 20px rgba(0, 0, 0, 0.20);
+  box-shadow: var(--shadow-lg);
   font-size: 0.86rem;
-  color: #0f2133;
-  transform: perspective(1000px) rotateY(-5deg) rotateX(2deg);
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  color: var(--ink);
+  transform: none;
+  transition: box-shadow 0.2s ease;
 }
 
 .hero-mock-card:hover {
-  transform: perspective(1000px) rotateY(-1deg) rotateX(0deg);
-  box-shadow:
-    0 40px 72px rgba(0, 0, 0, 0.42),
-    0 10px 24px rgba(0, 0, 0, 0.22);
+  transform: none;
+  box-shadow: var(--shadow-lg);
 }
 
 .hero-mock-bar {
@@ -737,23 +747,23 @@ a {
 
 .cta-button {
   display: inline-block;
-  background: linear-gradient(145deg, #138a97 0%, #0e5e68 100%);
+  background: var(--brand);
   color: #ffffff;
-  padding: 12px 26px;
-  border-radius: 999px;
-  font-weight: 700;
+  padding: 12px 22px;
+  border-radius: var(--radius);
+  font-weight: 600;
   font-size: 14.5px;
-  letter-spacing: 0.01em;
-  transition: all 0.25s ease;
-  box-shadow: 0 8px 20px rgba(14, 94, 104, 0.30);
+  letter-spacing: 0;
+  transition: background 0.18s ease;
+  box-shadow: none;
   position: relative;
   z-index: 1;
 }
 
 .cta-button:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 16px 32px rgba(14, 94, 104, 0.38);
-  background: linear-gradient(145deg, #17a0ae 0%, #10707c 100%);
+  transform: none;
+  box-shadow: none;
+  background: var(--brand-strong);
 }
 
 .guides-hero-cta-row {
@@ -2064,20 +2074,20 @@ a {
 
 .btn-primary {
   border: 0;
-  border-radius: 999px;
-  background: linear-gradient(145deg, #3069a8 0%, #1f5493 100%);
+  border-radius: var(--radius);
+  background: var(--brand);
   color: #ffffff;
   padding: 11px 18px;
-  font-weight: 700;
+  font-weight: 600;
   font-size: 1rem;
   line-height: 1.2;
-  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+  transition: background 0.15s ease;
 }
 
 .btn-primary:hover {
-  background: linear-gradient(145deg, #2a5a94 0%, #184580 100%);
-  transform: translateY(-1px);
-  box-shadow: 0 8px 18px rgba(30, 84, 147, 0.25);
+  background: var(--brand-strong);
+  transform: none;
+  box-shadow: none;
 }
 
 .file-drop-icon {

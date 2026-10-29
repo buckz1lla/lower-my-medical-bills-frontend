@@ -1,4 +1,4 @@
-import { Lora, Source_Sans_3, Plus_Jakarta_Sans } from "next/font/google";
+import { Inter } from "next/font/google";
 import Link from "next/link";
 import MobileNav from "@/components/MobileNav";
 import "./globals.css";
@@ -7,20 +7,11 @@ import RouteScripts from "./route-scripts";
 const adsenseClient = process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-9219272095137377";
 const gaMeasurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-TR4YNLEVS9";
 
-const headingFont = Lora({
-  variable: "--font-heading",
+const inter = Inter({
+  variable: "--font-sans",
   subsets: ["latin"],
-});
-
-const bodyFont = Source_Sans_3({
-  variable: "--font-body",
-  subsets: ["latin"],
-});
-
-const logoFont = Plus_Jakarta_Sans({
-  variable: "--font-logo",
-  subsets: ["latin"],
-  weight: ["800"],
+  weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
 });
 
 export const metadata = {
@@ -94,7 +85,7 @@ export default function RootLayout({ children }) {
   };
 
   return (
-      <html lang="en" className={`${headingFont.variable} ${bodyFont.variable} ${logoFont.variable}`}>
+      <html lang="en" className={inter.variable}>
       <body>
         <script
           type="application/ld+json"
@@ -105,15 +96,11 @@ export default function RootLayout({ children }) {
           <div className="header-container">
             <Link href="/" className="logo">
               <span className="logo-mark" aria-hidden="true">
-                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <defs>
-                    <linearGradient id="lmmbMark" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
-                      <stop stopColor="#15909d" />
-                      <stop offset="1" stopColor="#0a474f" />
-                    </linearGradient>
-                  </defs>
-                  <rect x="0.5" y="0.5" width="39" height="39" rx="11" fill="url(#lmmbMark)" />
-                  <path d="M6 17 H12.5 L15.5 10 L19.5 25 L22.5 15 H27 L31 27" fill="none" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+                <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="34" height="34" rx="8" fill="#4f46e5" />
+                  <rect x="9" y="11" width="3.4" height="14" rx="1.2" fill="#ffffff" />
+                  <rect x="15.3" y="15" width="3.4" height="10" rx="1.2" fill="#ffffff" />
+                  <rect x="21.6" y="19" width="3.4" height="6" rx="1.2" fill="#ffffff" />
                 </svg>
               </span>
               <div className="logo-text">
