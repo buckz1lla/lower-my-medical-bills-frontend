@@ -187,54 +187,54 @@ export const guides = [
     slug: 'balance-billing-explained-when-it-may-be-illegal',
     category: 'ER & Surprise Bills',
     title: 'Balance Billing Explained (And When It May Be Illegal)',
-    description: 'Balance billing happens when a provider charges you more than what your insurer paid. Learn when it\'s prohibited, how to recognize it, and exactly how to challenge it.',
-    updatedAt: '2026-06-08',
+    description: 'Whether you may owe more than your plan paid depends on the service, your coverage, and applicable protections. Learn what to compare and where to ask for help.',
+    updatedAt: '2026-12-01',
     sections: [
       {
         heading: 'What balance billing actually means',
-        body: 'Balance billing occurs when a provider charges you the difference between what they billed and what your insurer paid — rather than accepting the insurer\'s payment as payment in full. For out-of-network providers, this is often legal: because there is no contracted rate, your insurer pays a portion, and the provider can legally seek the remainder from you. The problem arises when balance billing happens in situations where the provider is in-network and contractually prohibited from billing beyond your cost-share, or when federal or state laws cap your liability regardless of network status. Knowing which situation you\'re in is the first step to knowing whether you can challenge the bill.',
+        body: 'Balance billing generally refers to a provider seeking payment beyond the amount allowed by a health plan, often for out-of-network care. Whether you may owe that amount depends on your plan, the service, and applicable federal or state protections. An out-of-network label alone does not establish what you owe. Compare the provider bill with the EOB and ask your insurer to explain the patient-responsibility amount for each claim.',
       },
       {
         heading: 'When balance billing is prohibited: in-network providers',
-        body: 'If a provider is in your insurance network, they have signed a contract agreeing to accept the insurer\'s allowed amount as payment in full. This means they are prohibited from billing you for the difference between their standard charge and the allowed amount — they can only collect your applicable deductible, copay, or coinsurance. If an in-network provider sends you a bill that includes an amount beyond your cost-share, that is improper balance billing. Contact your insurer member services and report the bill with the claim ID and date of service. The insurer can intervene directly with the provider to correct this, since the provider is bound by a contract with the insurer.',
+        body: 'For a covered service, an in-network provider generally must follow its contract with the plan, and your responsibility is usually the cost sharing shown on the EOB. Coverage exclusions, non-covered services, and other plan terms can affect what you owe. If a bill exceeds the EOB patient-responsibility amount, ask the provider for an itemized explanation and contact the insurer with the claim ID and date of service. Ask both parties to explain any difference before concluding that the bill is improper.',
       },
       {
         heading: 'The No Surprises Act: federal protection for specific scenarios',
-        body: 'The No Surprises Act, effective January 1, 2022, created new federal prohibitions on balance billing in two key situations. First, emergency services at any facility — whether in-network or out-of-network — are now subject to in-network cost-sharing limits regardless of the treating provider\'s network status. Second, non-emergency services at in-network facilities where you had no meaningful choice of provider (such as anesthesiologists, assistant surgeons, radiologists, or pathologists) are also protected. In both cases, your liability is capped at your in-network deductible and coinsurance amounts. The provider and insurer must work out any remaining payment dispute through a separate arbitration process — that process cannot result in additional charges to you.',
+        body: 'The No Surprises Act took effect January 1, 2022. CMS describes protections for emergency services in most cases, certain non-emergency services connected to care at an in-network hospital, hospital outpatient department, or ambulatory surgical center, and air ambulance services. For protected services, patient cost sharing is generally limited to the in-network amount. The rules depend on the plan and circumstances, and some services may have notice-and-consent exceptions. Payment disputes between a provider and plan are separate from the patient’s cost sharing; check CMS guidance for the specific service and setting.',
       },
       {
         heading: 'How to check whether your specific bill is protected',
-        body: 'To determine whether a balance bill you received is prohibited, work through these four questions. First, was this an emergency service? If you sought emergency care or were stabilized at an ER, No Surprises Act protections almost certainly apply. Second, was the facility in-network? If you went to an in-network hospital or surgery center, any provider you did not independently choose — meaning any specialist who was assigned to you rather than selected — may be covered. Third, when did the service occur? No Surprises Act protection only applies to services on or after January 1, 2022. Fourth, what type of plan do you have? Short-term health plans, grandfathered plans, and certain church or government plans may not be subject to No Surprises rules. If the answer to questions one or two is yes and your plan is covered, the balance bill may be improper.',
+        body: 'To check whether a federal protection may apply, identify the service and setting, the date of care, and the type of coverage. CMS lists emergency services, certain non-emergency services at in-network hospitals, hospital outpatient departments and ambulatory surgical centers, and air ambulance services. Some coverage types are not subject to these federal protections, and notice-and-consent rules can matter for some non-emergency care. Medicare, Medicaid, and CHIP have separate protections. Use the CMS patient guide and ask your insurer how the specific claim was processed before deciding that a bill violates the law.',
       },
       {
         heading: 'State-level protections may go further than federal law',
-        body: 'Many states had surprise billing and balance billing protections in place before the federal No Surprises Act, and some of those state laws cover broader scenarios or apply to more plan types. States like California, New York, Illinois, and Texas have comprehensive balance billing laws that apply to fully insured plans regulated by the state. If your coverage is through a state-regulated plan (as opposed to a self-funded employer plan, which is governed by ERISA), your state\'s law may give you additional rights. Search your state insurance commissioner\'s website for balance billing or surprise billing protection information, or call their consumer helpline to ask whether your specific scenario is covered.',
+        body: 'State protections may apply in addition to federal rules, but their scope varies by state and coverage type. Contact your state insurance department to ask which rules apply to your plan and service. Employer-sponsored coverage can be subject to different state and federal oversight depending on plan structure, so check your plan documents or ask the plan administrator rather than assuming a state rule applies.',
       },
       {
         heading: 'How to dispute an improper balance bill step by step',
-        body: 'Start by gathering your EOB for the specific claim, the provider\'s bill, and documentation of the facility\'s network status at the time of service (you can get this from the insurer\'s provider directory or by calling member services). Call your insurer first and ask them to review the claim for No Surprises Act applicability or in-network contract compliance. If they confirm protection applies, ask them to send a formal communication to the provider or reprocess the claim. Simultaneously, send the provider billing office a written dispute stating that you believe the balance bill is prohibited under federal or state law, referencing the No Surprises Act or the applicable state law, and requesting that they correct the balance to your in-network cost-share only. Ask for a billing hold while both reviews are in progress.',
+        body: 'Gather the EOB, provider bill, plan documents, and any information about the facility and provider network status on the service date. Ask the insurer to explain the claim processing and whether a No Surprises Act or plan protection applies. If you dispute the provider bill, contact its billing office in writing, describe the specific amount and reason, and request an itemized explanation. You may ask for a temporary billing hold while the issue is reviewed, but get any hold and its end date confirmed in writing; a request or insurer appeal does not automatically pause a bill or its due date.',
       },
       {
         heading: 'Escalation paths when the provider refuses to correct the bill',
-        body: 'If the provider refuses to withdraw a balance bill that you have documented reason to believe is prohibited, escalate through formal channels. For federal No Surprises Act violations, file a complaint with the Centers for Medicare and Medicaid Services at cms.gov — include your EOB, the provider\'s bill, and any written communication you have. For in-network contract violations, file a complaint with your insurer\'s appeals process and with your state insurance commissioner. For state law violations, file directly with the state insurance commissioner. When you file with a regulator, the provider receives a formal inquiry and typically responds much faster than they do to patient calls. Keep copies of everything you submit.',
+        body: 'If you believe a provider or insurer did not follow No Surprises Act rules, CMS accepts complaints through the No Surprises Help Desk and may review or refer a complaint. For an insurer coverage decision, use the appeal process and deadline in the denial notice and plan documents. For a state-regulated issue, contact your state insurance department. These are separate routes and none guarantees a particular outcome; keep copies of the EOB, bills, correspondence, and any complaint or appeal confirmation.',
       },
       {
         heading: 'What to do if the balance bill has already gone to collections',
-        body: 'If a disputed balance bill has already been forwarded to a collections agency, you have rights under the Fair Debt Collection Practices Act (FDCPA). Send the collections agency a written dispute letter within 30 days of first contact, stating that the debt is disputed because the underlying balance bill may be prohibited under the No Surprises Act or applicable state law. The agency is required to verify the debt before continuing collection activity. This does not automatically cancel the debt, but it freezes collection activity while the dispute is verified and buys you time to pursue resolution through the insurer and provider. File your CMS and state insurance complaints simultaneously — a formal regulatory complaint often prompts providers to withdraw disputed balance bills from collections.',
+        body: 'If a third-party debt collector contacts you, review its validation notice for the deadline and instructions to dispute the debt. Under federal debt-collection rules, a written dispute sent within the validation period generally requires the collector to pause collection of the disputed amount until it provides verification. The FDCPA generally does not cover collection by the original creditor, though state laws may provide additional rights. This process is separate from an insurer appeal and does not resolve whether the underlying medical bill is correct. Keep copies and proof of anything you send, and contact the insurer and provider separately about the claim.',
       },
     ],
     faq: [
       {
         q: 'Is balance billing always illegal?',
-        a: 'No. Out-of-network balance billing is generally legal when no specific federal or state protection applies. It is prohibited for in-network providers (who have contractually agreed to accept the allowed amount), for emergency services under the No Surprises Act, and for certain non-emergency services at in-network facilities where you had no choice of provider.',
+        a: 'Not always. Whether a provider may bill beyond the plan payment depends on your plan, the service, and applicable protections. In-network contracts and the No Surprises Act can limit what you owe in specific situations. Compare the bill with your EOB and check the CMS guide or plan documents before deciding whether a balance is allowed.',
       },
       {
         q: 'Does the No Surprises Act apply to my employer\'s health plan?',
-        a: 'The No Surprises Act applies to most employer-sponsored group health plans, including self-funded plans. However, it does not apply to short-term health plans, grandfathered plans, or certain excepted benefit plans. If you\'re unsure, ask your HR department or plan administrator whether your plan is subject to No Surprises Act requirements.',
+        a: 'The Act applies to most types of private health insurance, including many employer plans, but some coverage types are excluded and other programs have separate protections. Ask your plan administrator which rules apply to your coverage and review CMS guidance for your service and setting.',
       },
       {
         q: 'Can I be balance billed after I already paid the provider?',
-        a: 'If you paid a balance bill that was later determined to be improper under the No Surprises Act or state law, you may be able to recover the overpayment. File a complaint with CMS or your state insurance commissioner documenting what you paid. Recovery timelines vary, but regulators can compel refunds from providers who collected prohibited amounts.',
+        a: 'If you believe you paid more than the amount allowed under a protection, contact your insurer and provider billing office with the EOB, bill, and proof of payment. Ask whether the claim can be corrected and whether a refund is due. You can also submit a CMS or state complaint when appropriate, but a complaint does not guarantee a refund.',
       },
       {
         q: 'What evidence should I keep for a balance billing dispute?',
@@ -242,7 +242,7 @@ export const guides = [
       },
       {
         q: 'How long do I have to dispute a balance bill?',
-        a: 'There is no single universal deadline, but acting quickly matters. Your insurer\'s appeal deadlines typically range from 30 to 180 days from the denial or bill date. State complaint deadlines vary. File your dispute with both the provider and your insurer as soon as you identify a potential violation — do not wait for a collections notice.',
+        a: 'There is no single deadline for every situation. Insurer appeal deadlines are stated in the denial notice and plan documents; state complaint deadlines and other rights vary. Check the relevant deadline promptly and contact the insurer, provider, or state agency as appropriate.',
       },
     ],
   },
@@ -250,50 +250,50 @@ export const guides = [
     slug: 'medical-bill-sent-to-collections-while-disputing',
     category: 'Collections',
     title: 'Medical Bill Sent to Collections While You Are Disputing?',
-    description: 'If your medical bill went to collections while an insurance dispute was still open, you have specific rights. This guide walks through how to freeze collection activity, document your dispute, and protect your credit.',
-    updatedAt: '2026-06-08',
+    description: 'An insurance review does not automatically stop billing or collections. Learn how to document the claim, request a provider hold, and understand debt-collector validation and credit-report dispute options.',
+    updatedAt: '2026-12-01',
     sections: [
       {
         heading: 'Why this happens and what you can do about it',
-        body: 'Medical bills are sent to collections when provider billing systems age an account past a threshold — often 90 to 180 days — regardless of whether an active insurance dispute is in progress. This is frequently an administrative failure rather than intentional pressure, because collections departments and insurance dispute teams often do not communicate in real time. An active dispute does not automatically halt collections, but you have specific rights under federal law and most provider policies that allow you to freeze collection activity when you can document the dispute is genuine and ongoing.',
+        body: 'Provider billing and collection timelines vary. An open insurer review or appeal does not automatically stop a provider from billing or referring an account to collections. Some providers may agree to a temporary hold, and particular laws or plan rules may provide protections in specific situations. Contact the provider promptly, ask what is due and when, and request any hold in writing rather than assuming the account is paused.',
       },
       {
         heading: 'Get your dispute status confirmed in writing immediately',
-        body: 'Your first call should be to your insurer. Ask them to confirm in writing — via portal message, letter, or email — that a claim correction request or formal appeal is currently open for the specific claim ID and date of service. Ask for the reference number and the expected resolution date. This written confirmation is your primary evidence when you contact both the provider billing office and the collections agency. Without it, a collections representative has no independent way to verify your dispute is real.',
+        body: 'Ask your insurer whether a claim correction or appeal is open for the claim ID and date of service. Request a reference number and a written status if available. Share that information with the provider billing office when you ask about the account, but remember that proof of an insurer review does not itself require a provider or debt collector to pause activity.',
       },
       {
         heading: 'Contact the provider billing office and request a collections hold',
-        body: 'Call the provider billing office — not the collections agency — and explain that the underlying claim is under active insurance review. Provide the claim ID, insurer reference number, and the date the dispute was opened. Ask them to place a billing hold and to recall or pause the collections referral while the insurer review is pending. Ask for the name of the person you spoke with and request written confirmation of the hold. If the frontline representative refuses, ask for a supervisor in patient financial services.',
+        body: 'Contact the provider billing office and explain that the claim is under insurer review. Provide the claim ID, reference number, and date the review began. Ask whether the provider can place a temporary billing hold or pause a collections referral, and request written confirmation, including the hold end date. A hold is not automatic; ask what payment or response is expected if the request is denied.',
       },
       {
         heading: 'Send a written dispute to the collections agency within 30 days',
-        body: 'Under the Fair Debt Collection Practices Act (FDCPA), you have the right to dispute a debt in writing within 30 days of first contact from a collections agency. Send a dispute letter stating the balance is under active insurance dispute, include your claim ID and insurer reference number, and request that the agency verify the debt before continuing collection activity. Once they receive a written dispute, the agency must pause collection efforts and verify the debt. Send the letter via certified mail with return receipt. Do not acknowledge the debt as valid or make any payment while the dispute is pending.',
+        body: 'If a third-party debt collector contacts you, review its validation notice. It generally explains the debt and gives an end date for a 30-day period to dispute it. If you dispute the debt in writing within that period, the collector generally must pause collection of the disputed amount until it provides verification. The FDCPA generally does not cover collection by the original creditor, and state protections may differ. Keep a copy and proof of delivery. This debt-validation process is separate from an insurance appeal and does not itself decide whether the claim was processed correctly.',
       },
       {
         heading: 'Monitor your credit report for incorrect entries',
-        body: 'Under current federal consumer protection standards, medical collections under $500 cannot appear on credit reports, and accounts must be at least 365 days old before they can be reported. If a collections entry appears on your credit report while a documented dispute is active and the account does not meet those thresholds, dispute it directly with all three credit bureaus — Equifax, Experian, and TransUnion — using their online dispute portals. Include your written evidence of the active insurance dispute.',
+        body: 'If you find information on a credit report that you believe is inaccurate, the CFPB recommends disputing it with the credit reporting company and the company that supplied the information. Explain what is wrong and include copies of supporting documents; keep your own records. Do not rely on a fixed medical-debt dollar or age threshold without checking current reporting rules and bureau policies. A credit-report dispute is separate from a provider billing dispute or insurer appeal.',
       },
       {
         heading: 'Resolve the insurance dispute before settling with collections',
-        body: 'The most important principle is to avoid settling the collections balance before the insurance dispute is resolved. If the insurer reprocesses the claim and reduces your patient responsibility, the collections balance becomes inaccurate — and any settlement you reached before that correction will not be refunded. Continue pushing for insurance resolution in parallel with your collections hold request, and only negotiate or settle the collections balance after you have a final corrected EOB showing the true amount you owe.',
+        body: 'Keep working with the insurer and provider, but do not assume that process pauses collection activity or payment deadlines. Ask the provider and collector for the current balance, who owns the debt, and any applicable due dates. If you are considering payment or settlement while the claim is under review, first understand the terms in writing and how a later claim correction would be handled. Seek qualified help if you are unsure about legal deadlines or consequences.',
       },
       {
         heading: 'Escalate to regulators when the provider or agency ignores your dispute',
-        body: 'If the provider billing office refuses a hold despite your documentation, or if the collections agency continues activity after receiving your written dispute, escalate. File a complaint with the Consumer Financial Protection Bureau (CFPB) at consumerfinance.gov against the collections agency for FDCPA violations. File a complaint with your state insurance commissioner if the dispute involves a pending insurance claim. Regulatory complaints create formal response obligations and often resolve standoffs much faster than repeat phone calls.',
+        body: 'If you believe a debt collector violated your rights, you can submit a complaint to the CFPB and contact your state attorney general or consumer-protection agency. For a claim-processing or No Surprises Act issue, use the insurer appeal route or CMS complaint process that matches the issue. A complaint may be forwarded for response or referred to another authority, but it does not guarantee a specific result or pause a bill.',
       },
     ],
     faq: [
       {
         q: 'Can a collections agency continue contacting me after I send a written dispute?',
-        a: 'No. Under the FDCPA, once you send a written dispute within 30 days of first contact, the agency must pause collection activity and verify the debt before resuming. If they continue, that is a federal violation you can report to the CFPB.',
+        a: 'A covered third-party debt collector generally must pause collection of the disputed amount when you send a written dispute within the 30-day period stated in its validation information, until it provides verification. The deadline generally runs from receiving that information, not simply from first contact. The FDCPA generally does not cover the original creditor, and state law may provide other rights.',
       },
       {
         q: 'Will this show up on my credit report while the dispute is active?',
-        a: 'Medical debt under $500 cannot be reported at all. Accounts must be at least 365 days delinquent before appearing on a credit report. If a collections entry appears prematurely, dispute it with all three credit bureaus with your documentation.',
+        a: 'Credit-reporting rules and bureau policies can change. If an entry is inaccurate, dispute it with the credit reporting company and the company that furnished the information, explaining the error and providing copies of supporting documents. A dispute does not necessarily remove accurate information.',
       },
       {
         q: 'Should I pay the collections balance to stop the process?',
-        a: 'Not before the insurance dispute is resolved. If insurance reprocessing reduces your balance, any premature payment becomes an overpayment that is very difficult to recover. Wait for a final corrected EOB before agreeing to any settlement.',
+        a: 'There is no universal answer. An insurer review does not automatically pause a payment deadline or collection activity. Ask the provider and collector for the current balance, due date, and any available hold, and get terms in writing. If a debt collector sent validation information and you dispute the debt, follow the deadline and instructions in that notice.',
       },
     ],
   },

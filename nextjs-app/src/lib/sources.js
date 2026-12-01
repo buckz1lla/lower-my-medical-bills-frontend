@@ -64,6 +64,16 @@ export const SOURCES = {
     publisher: "Consumer Financial Protection Bureau",
     url: "https://www.consumerfinance.gov/ask-cfpb/what-if-i-believe-i-do-not-owe-the-debt-or-i-want-more-information-about-the-debt-en-1403/",
   },
+  cfpbDebtValidation: {
+    label: "What information a debt collector must provide",
+    publisher: "Consumer Financial Protection Bureau",
+    url: "https://www.consumerfinance.gov/ask-cfpb/what-information-does-a-debt-collector-have-to-give-me-about-the-debt-en-331/",
+  },
+  cfpbCreditReportDisputes: {
+    label: "How to dispute an error on your credit report",
+    publisher: "Consumer Financial Protection Bureau",
+    url: "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+  },
   cfpbReplyCollector: {
     label: "How to reply to a debt collector",
     publisher: "Consumer Financial Protection Bureau",
@@ -87,8 +97,8 @@ export const GUIDE_SOURCES = {
   "out-of-pocket-maximum-not-applied-correctly": ["cmsMedicalBillRights", "hcgovAppeals"],
   "appeal-prior-authorization-denial": ["hcgovAppeals", "hcgovInternalAppeal", "hcgovExternalReview"],
   "er-bill-too-high-how-emergency-claims-should-be-processed": ["cmsInsuranceRights", "cmsNoSurprisesComplaints", "cmsNoSurprisesRules"],
-  "balance-billing-explained-when-it-may-be-illegal": ["cmsNoSurprises", "cmsMedicalBillRights", "cmsNoSurprisesRules"],
-  "medical-bill-sent-to-collections-while-disputing": ["cfpbDebtCollection", "cfpbDisputeDebt", "cfpbReplyCollector"],
+  "balance-billing-explained-when-it-may-be-illegal": ["cmsInsuranceRights", "cmsNoSurprisesComplaints", "cmsNoSurprisesRules"],
+  "medical-bill-sent-to-collections-while-disputing": ["cfpbDebtCollection", "cfpbDebtValidation", "cfpbCreditReportDisputes", "cfpbReplyCollector"],
   "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance": ["hcgovAppeals", "cmsMedicalBillRights"],
   "how-to-read-cpt-and-hcpcs-codes-on-medical-bill": ["cmsMedicalBillRights", "cmsNoSurprises"],
   "negotiate-hospital-bill-payment-plan-vs-lump-sum": ["irsCharitableHospitals", "cfpbNegotiateSettlement", "cmsMedicalBillRights"],
