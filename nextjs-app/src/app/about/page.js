@@ -49,12 +49,11 @@ export default function AboutPage() {
           for how this content is researched, reviewed, and updated.
         </p>
         <p style={{ marginTop: "10px" }}>
-          The project is funded in part through clearly labeled affiliate links, disclosed on our{" "}
+          Some links may be affiliate links, as explained in our{" "}
           <Link href="/affiliate-disclosure" className="about-inline-link">
             affiliate disclosure
           </Link>{" "}
-          page. Affiliate relationships never change which issues the tool flags or what the guidance
-          recommends.
+          page. Affiliate relationships do not change which issues the tool flags.
         </p>
 
         <h2>Who this is for</h2>
@@ -123,7 +122,7 @@ export default function AboutPage() {
               specific plan language and the facts of your claim.
             </li>
             <li>
-              Appeal likelihood signals reflect common patterns, not the specifics of your case.
+              Appeal outcomes depend on your plan and the specifics of your case.
             </li>
             <li>
               This tool does not provide legal, medical, or insurance advice.

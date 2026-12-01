@@ -4,9 +4,9 @@ import {
   getAllSlugs,
   getCodeBySlug,
   getRelatedCodes,
+  isKnownCodeSlug,
   toSlug,
 } from "@/lib/denialCodes";
-import { getDenialGuidance } from "@/lib/denialCodeGuidance";
 
 export async function generateStaticParams() {
   return getAllSlugs();
@@ -15,7 +15,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { code: slug } = await params;
   const entry = getCodeBySlug(slug);
-  if (!entry) return {};
+  if (!entry) return { robots: { index: false, follow: true } };
 
   const title = `${entry.type} ${entry.code}: ${entry.short} — What It Means & What To Do | Lower My Medical Bills`;
   const description = entry.plain;
@@ -38,10 +38,25 @@ export async function generateMetadata({ params }) {
 export default async function DenialCodePage({ params }) {
   const { code: slug } = await params;
   const entry = getCodeBySlug(slug);
-  if (!entry) notFound();
+  if (!entry) {
+    if (!isKnownCodeSlug(slug)) notFound();
+    return (
+      <main className="content-page">
+        <section className="content-card">
+          <h1>Code explanation under review</h1>
+          <p>We are checking this explanation for accuracy. For the official meaning, consult the X12 lists:</p>
+          <ul>
+            <li><a href="https://x12.org/codes/claim-adjustment-reason-codes">Claim adjustment reason codes</a></li>
+            <li><a href="https://x12.org/codes/remittance-advice-remark-codes">Remittance advice remark codes</a></li>
+          </ul>
+          <p>Ask your insurer or provider how the code applies to your claim.</p>
+          <Link href="/denial-codes">Return to the code library</Link>
+        </section>
+      </main>
+    );
+  }
 
   const relatedCodes = getRelatedCodes(entry.code);
-  const guidance = getDenialGuidance(entry.group);
 
   // FAQPage JSON-LD — action steps as Q&A
   const jsonLd = {
@@ -104,6 +119,7 @@ export default async function DenialCodePage({ params }) {
             <section className="dc-detail-section">
               <h2>What this means for your claim</h2>
               <p>{entry.what_it_means}</p>
+              <p><a href="https://x12.org/codes/claim-adjustment-reason-codes">Source: X12 claim adjustment reason codes</a></p>
             </section>
 
             <section className="dc-detail-section dc-action-section">
@@ -117,23 +133,6 @@ export default async function DenialCodePage({ params }) {
                 ))}
               </ol>
             </section>
-
-            {guidance && (
-              <section className="dc-detail-section dc-guidance-section">
-                <h2>{guidance.heading}</h2>
-                <p>{guidance.intro}</p>
-                <div className="dc-guidance-points">
-                  {guidance.points.map((pt, i) => (
-                    <div className="dc-guidance-point" key={i}>
-                      <h3>{pt.title}</h3>
-                      <p>{pt.body}</p>
-                    </div>
-                  ))}
-                </div>
-                <h3>Your appeal rights for {entry.type} {entry.code}</h3>
-                <p>{guidance.appeal}</p>
-              </section>
-            )}
 
             {entry.related_guides && entry.related_guides.length > 0 && (
               <section className="dc-detail-section dc-related-guides-section">
@@ -153,9 +152,8 @@ export default async function DenialCodePage({ params }) {
             <section className="dc-detail-section dc-analyzer-cta">
               <h2>Have more codes on your EOB?</h2>
               <p>
-                Upload your full Explanation of Benefits and our analyzer will identify every
-                adjustment code, explain each one in plain English, and flag anything worth
-                disputing.
+                Upload your Explanation of Benefits for a review of potential claim issues and
+                questions to verify with your insurer or provider.
               </p>
               <Link href="/analyzer" className="btn-primary">
                 Analyze My EOB Free →
@@ -176,7 +174,7 @@ export default async function DenialCodePage({ params }) {
                 </dd>
                 <dt>Type</dt>
                 <dd>{entry.type === "CARC" ? "Claim Adjustment Reason Code" : "Remittance Advice Remark Code"}</dd>
-                <dt>Group</dt>
+                <dt>Category</dt>
                 <dd>{entry.group}</dd>
               </dl>
             </div>
@@ -202,8 +200,8 @@ export default async function DenialCodePage({ params }) {
             <div className="dc-sidebar-card dc-sidebar-analyzer-cta">
               <h3>Free EOB Analysis</h3>
               <p>
-                Let our AI read your EOB and tell you exactly what every code means and
-                whether you&rsquo;re being overcharged.
+                Review your EOB for potential issues and follow up with your insurer or provider
+                to confirm the findings.
               </p>
               <Link href="/analyzer" className="btn-primary dc-sidebar-btn">
                 Start Free Review →

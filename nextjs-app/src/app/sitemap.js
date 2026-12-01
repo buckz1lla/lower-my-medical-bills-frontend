@@ -18,7 +18,6 @@ export default function sitemap() {
     "/terms",
     "/disclaimer",
     "/affiliate-disclosure",
-    "/fair-price",
   ].map((path) => ({
     url: `${SITE_URL}${path}`,
     lastModified: now,

@@ -29,6 +29,9 @@ const nextConfig = {
   turbopack: {
     root: rootDir,
   },
+  async redirects() {
+    return [{ source: "/procedures/:path*", destination: "/fair-price", permanent: false }];
+  },
   async headers() {
     return [
       {

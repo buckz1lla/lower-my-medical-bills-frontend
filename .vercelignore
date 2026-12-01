@@ -1,0 +1,10 @@
+.env
+.env.*
+**/.env
+**/.env.*
+.git
+.vscode
+build
+node_modules
+nextjs-app/.next
+nextjs-app/node_modules

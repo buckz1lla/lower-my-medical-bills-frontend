@@ -94,11 +94,11 @@ export default function Home() {
               <span className="hero-mock-badge">Sample Result</span>
             </div>
             <div className="hero-mock-body">
-              <div className="hero-mock-claim-line">WakeMed Outpatient &middot; Lab Services</div>
+              <div className="hero-mock-claim-line">Sample claim &middot; Lab Services</div>
               <div className="hero-mock-savings-block">
-                <div className="hero-mock-savings-label">Potential Savings Identified</div>
-                <div className="hero-mock-savings-amount">$261.95</div>
-                <div className="hero-mock-savings-note">Out-of-network lab &middot; Appeal eligible</div>
+                <div className="hero-mock-savings-label">Claim issue to review</div>
+                <div className="hero-mock-savings-amount">Lab service</div>
+                <div className="hero-mock-savings-note">Out-of-network &middot; Verify coverage</div>
               </div>
               <div className="hero-mock-signals">
                 <div className="hero-mock-signal hero-mock-signal-high">
@@ -331,20 +331,20 @@ export default function Home() {
         <div className="home-resources-header">
           <h2>Free tools &amp; guides — no upload required</h2>
           <p>
-            Not ready to upload an EOB? Start with these free resources to understand what your
-            care should cost and how to push back on a bill.
+            Not ready to upload an EOB? Start with these free resources to understand your bill
+            and explore your options.
           </p>
         </div>
         <div className="home-resources-grid">
           <Link href="/procedures" className="home-resource-card">
             <h3>Procedure Cost Guide</h3>
-            <p>Medicare benchmark rates for 80+ common procedures, so you know what&rsquo;s fair.</p>
-            <span className="home-resource-cta">Browse procedure costs →</span>
+            <p>Temporarily unavailable while we verify our price data.</p>
+            <span className="home-resource-cta">See update →</span>
           </Link>
           <Link href="/fair-price" className="home-resource-card">
             <h3>Bill Fairness Checker</h3>
-            <p>Enter what you were charged and instantly see how it compares to the benchmark.</p>
-            <span className="home-resource-cta">Check a charge →</span>
+            <p>Temporarily unavailable while we verify our price data.</p>
+            <span className="home-resource-cta">See update →</span>
           </Link>
           <Link href="/denial-codes" className="home-resource-card">
             <h3>Denial Code Library</h3>

@@ -166,7 +166,6 @@ const generatePdf = (analysis, templates) => {
   y += 2;
 
   addText("Analysis Summary", 14, [0, 102, 204], 7);
-  addText(`Potential Savings: ${formatMoney(analysis.total_potential_savings)}`);
   addText(`Total Billed: ${formatMoney(analysis.total_billed)}`);
   addText(`Insurance Paid: ${formatMoney(analysis.total_paid_by_insurance)}`);
   addText(`Your Responsibility: ${formatMoney(analysis.total_patient_responsibility)}`);
@@ -175,7 +174,7 @@ const generatePdf = (analysis, templates) => {
     y += 3;
     addText("Savings Opportunities", 14, [0, 102, 204], 7);
     analysis.savings_opportunities.forEach((opp, idx) => {
-      addText(`${idx + 1}. ${opp.description} (${formatMoney(opp.estimated_savings)})`, 10);
+      addText(`${idx + 1}. ${opp.description}`, 10);
       addText(`Action: ${opp.recommended_action}`, 10, [70, 70, 70]);
       y += 1;
     });
@@ -185,7 +184,7 @@ const generatePdf = (analysis, templates) => {
     y += 3;
     addText("Appeal Recommendations", 14, [0, 102, 204], 7);
     analysis.appeal_recommendations.forEach((rec, idx) => {
-      addText(`${idx + 1}. ${rec.reason} (Success: ${Math.round((rec.success_probability || 0) * 100)}%)`, 10);
+      addText(`${idx + 1}. ${rec.reason}`, 10);
       (rec.steps || []).forEach((step, stepIdx) => {
         addText(`Step ${stepIdx + 1}: ${step}`, 10, [70, 70, 70]);
       });
@@ -297,18 +296,6 @@ function PaymentButton({ analysisId, pricing, disabled, onRecovered, context }) 
           Checkout unlocks templates and guided checklists to help you prepare stronger calls and appeals.
         </p>
       </div>
-
-      {context?.potentialSavings > 0 ? (
-        <div className="payzone-roi-next">
-          <p className="payzone-roi-amount">{formatMoney(context.potentialSavings)}</p>
-          <p className="payzone-roi-label">
-            {context.cautiousLabel ? "in potential review value flagged on your EOB" : "in potential savings flagged on your EOB"}
-          </p>
-          <p className="payzone-roi-sub">
-            Unlock the full toolkit for {formatUsdFromCents(pricing.amountCents)} to act on it with confidence.
-          </p>
-        </div>
-      ) : null}
 
       {context?.topDeadline ? (
         <div className={`payzone-deadline-next payzone-deadline-next-${context.topDeadline.urgency}`} role="alert">
@@ -771,9 +758,6 @@ function ResultsContent() {
   const analysisMode = analysis?.key_metrics?.analysis_mode || "live";
   const isPaid = paymentStatus === "paid" || hasDownloadedPackage;
   const claimsById = new Map((claims || []).map((claim) => [claim.claim_id, claim]));
-  const hasLowConfidenceOpportunities = opportunities.some((opportunity) => getConfidenceLevel(opportunity) === "low");
-  const hasUnknownNetworkClaims = claims.some((claim) => claim?.network_status === "unknown" || claim?.in_network === null);
-  const shouldUseCautiousSavingsLabel = hasLowConfidenceOpportunities || hasUnknownNetworkClaims || Boolean(parserWarning);
   const actionAppealsGuideLink = getAffiliateLink("appealsGuide", "results-actions");
 
   const paywallContext = useMemo(() => {
@@ -782,13 +766,11 @@ function ResultsContent() {
       .filter((d) => d.note && (d.urgency === "urgent" || d.urgency === "soon"));
     const topDeadline = flagged.find((d) => d.urgency === "urgent") || flagged[0] || null;
     return {
-      potentialSavings: analysis?.total_potential_savings || 0,
       opportunityCount: opportunities.length,
       appealCount: appeals.length,
-      cautiousLabel: shouldUseCautiousSavingsLabel,
       topDeadline,
     };
-  }, [analysis, opportunities, appeals, shouldUseCautiousSavingsLabel]);
+  }, [opportunities, appeals]);
 
   const handleToggleOpportunity = (opportunity) => {
     const isCurrentlyOpen = expandedOpportunity === opportunity.opportunity_id;
@@ -900,8 +882,8 @@ function ResultsContent() {
 
       <section className="summary-cards-next">
         <article className="summary-card-next summary-card-next-highlight">
-          <p className="summary-card-next-value">{formatMoney(analysis.total_potential_savings)}</p>
-          <p className="summary-card-next-label">{shouldUseCautiousSavingsLabel ? "Potential Review Value" : "Estimated Savings"}</p>
+          <p className="summary-card-next-value">{opportunities.length}</p>
+          <p className="summary-card-next-label">Items to review</p>
         </article>
         <article className="summary-card-next">
           <p className="summary-card-next-value">{formatMoney(analysis.total_billed)}</p>
@@ -1005,7 +987,6 @@ function ResultsContent() {
                         {formatOpportunityType(opportunity.type)}
                       </p>
                       <div className="result-money-wrap-next">
-                        <p className="result-money-next">{formatMoney(opportunity.estimated_savings)}</p>
                         <div className="result-badge-row-next">
                           <p className={`result-confidence-badge-next result-confidence-badge-next-${getConfidenceLevel(opportunity)}`}>
                             Confidence: {getConfidenceLevel(opportunity)}
@@ -1090,9 +1071,6 @@ function ResultsContent() {
                                 ) : (
                                   <div className="carc-lookup-panel-next">
                                     <p className="carc-lookup-explanation-next">{entry.explanation}</p>
-                                    <p className="carc-lookup-meta-next">
-                                      Success probability: {Math.round((entry.success_probability || 0) * 100)}% &middot; Estimated resolution: {entry.time_estimate_days} days &middot; Difficulty: {entry.difficulty_level}
-                                    </p>
                                   </div>
                                 )
                               ) : null}
@@ -1135,7 +1113,7 @@ function ResultsContent() {
             appeals.map((appeal, index) => (
               <article className="result-card-next" key={`${appeal.claim_id}-${index}`}>
                 <h3>{appeal.reason}</h3>
-                <p>Success probability: {Math.round((appeal.success_probability || 0) * 100)}%</p>
+                <p>Outcomes depend on your plan and the details of your claim.</p>
                 <ul>
                   {(appeal.steps || []).map((step, stepIndex) => (
                     <li key={`${appeal.claim_id}-${stepIndex}`}>{step}</li>

@@ -47,32 +47,32 @@
   {
     "code": "4",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "The service/equipment is not covered",
-    "plain": "Your insurance plan does not cover this specific service, item, or procedure at all.",
-    "what_it_means": "The plan's list of covered benefits (the formulary or coverage schedule) excludes what was billed. You are responsible for the full cost.",
+    "group": "Claim Adjustment",
+    "short": "Procedure code and modifier do not match",
+    "plain": "The procedure code and modifier submitted on the claim are inconsistent.",
+    "what_it_means": "The insurer identified a mismatch between the billed procedure code and its modifier. This code alone does not establish that the service is excluded from your plan or that you owe the full charge.",
     "action_steps": [
-      "Pull your Summary of Benefits and Coverage (SBC) or Evidence of Coverage (EOC) to confirm the exclusion is in writing.",
-      "Ask your provider whether an alternative covered service could achieve the same clinical outcome.",
-      "If you believe the service should be covered based on your plan documents, file a coverage determination request in writing."
+      "Ask your insurer which procedure code and modifier were submitted and why the combination was rejected.",
+      "Ask your provider's billing office to review the claim against the service provided and correct and resubmit it if appropriate.",
+      "Check the EOB's patient responsibility and any accompanying group and remark codes; ask your insurer or provider to explain any amount billed to you."
     ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["96", "97"]
+    "related_guides": ["how-to-read-cpt-and-hcpcs-codes-on-medical-bill", "request-itemized-medical-bill-template"],
+    "related_codes": ["5"]
   },
   {
     "code": "5",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "The service/treatment is not authorized",
-    "plain": "Your insurer says no prior authorization was obtained for this service before it was performed.",
-    "what_it_means": "Many plans require pre-approval before certain procedures, specialist visits, or hospitalizations. If authorization wasn't obtained, the claim may be denied or reduced.",
+    "group": "Claim Adjustment",
+    "short": "Procedure code or bill type does not match the place of service",
+    "plain": "The procedure code or type of bill submitted is inconsistent with the reported place of service.",
+    "what_it_means": "The payer identified a mismatch between the reported procedure code or type of bill and the place of service. This code alone does not mean prior authorization was missing or establish what you owe.",
     "action_steps": [
-      "Ask your provider if they obtained (or attempted to obtain) prior authorization. Get the authorization number if one exists.",
-      "If your provider failed to get authorization, they may be responsible — ask the billing office directly.",
-      "If the service was urgent or emergent, file an appeal citing the emergency exception rules in your plan documents."
+      "Ask your insurer which procedure code, type of bill, and place of service were submitted and which combination was rejected.",
+      "Ask the provider's billing office to verify the codes against where the service was provided and correct and resubmit the claim if appropriate.",
+      "Check the EOB's patient responsibility and any accompanying group and remark codes; ask your insurer or provider to explain any amount billed to you."
     ],
-    "related_guides": ["appeal-prior-authorization-denial", "denied-claim-after-prior-authorization"],
-    "related_codes": ["15", "197"]
+    "related_guides": ["how-to-read-cpt-and-hcpcs-codes-on-medical-bill", "request-itemized-medical-bill-template"],
+    "related_codes": ["4"]
   },
   {
     "code": "6",

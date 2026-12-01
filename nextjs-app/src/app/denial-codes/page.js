@@ -49,10 +49,11 @@ export default function DenialCodesIndexPage() {
           <p className="dc-hero-eyebrow">Reference Library</p>
           <h1>Insurance Denial &amp; Adjustment Code Library</h1>
           <p className="dc-hero-sub">
-            When your Explanation of Benefits (EOB) shows a denial or adjustment, it lists a
-            code — but not what it means or what to do about it. This library covers{" "}
-            <strong>{totalCount} CARC and RARC codes</strong> with plain-English explanations
-            and specific action steps.
+            This library is temporarily limited while we verify our code explanations. For other
+            codes, consult the official{" "}
+            <a href="https://x12.org/codes/claim-adjustment-reason-codes" target="_blank" rel="noopener noreferrer">X12 claim adjustment reason codes</a>{" "}
+            and{" "}
+            <a href="https://x12.org/codes/remittance-advice-remark-codes" target="_blank" rel="noopener noreferrer">remark codes</a>.
           </p>
           <div className="dc-hero-cta-row">
             <Link href="/analyzer" className="btn-primary">
@@ -145,8 +146,8 @@ export default function DenialCodesIndexPage() {
         <div className="dc-bottom-cta-inner">
           <h2>Got a denial code on your EOB?</h2>
           <p>
-            Upload your Explanation of Benefits and our analyzer will identify every adjustment
-            code, explain what it means, and tell you if it&rsquo;s worth disputing.
+            Upload your Explanation of Benefits for a review of potential claim issues and
+            questions to verify with your insurer or provider.
           </p>
           <Link href="/analyzer" className="btn-primary">
             Analyze My EOB Free →
