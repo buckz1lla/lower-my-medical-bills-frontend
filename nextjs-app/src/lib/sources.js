@@ -54,6 +54,16 @@ export const SOURCES = {
     publisher: "Internal Revenue Service",
     url: "https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r",
   },
+  irs501rFinancialAssistance: {
+    label: "Financial assistance and emergency medical care policies under Section 501(r)(4)",
+    publisher: "Internal Revenue Service",
+    url: "https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4",
+  },
+  irs501rBillingCollections: {
+    label: "Billing and collections requirements under Section 501(r)(6)",
+    publisher: "Internal Revenue Service",
+    url: "https://www.irs.gov/charities-non-profits/billing-and-collections-section-501r6",
+  },
   cfpbDebtCollection: {
     label: "Debt collection: know your rights",
     publisher: "Consumer Financial Protection Bureau",
@@ -101,7 +111,7 @@ export const GUIDE_SOURCES = {
   "medical-bill-sent-to-collections-while-disputing": ["cfpbDebtCollection", "cfpbDebtValidation", "cfpbCreditReportDisputes", "cfpbReplyCollector"],
   "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance": ["hcgovAppeals", "cmsMedicalBillRights"],
   "how-to-read-cpt-and-hcpcs-codes-on-medical-bill": ["cmsMedicalBillRights", "cmsNoSurprises"],
-  "negotiate-hospital-bill-payment-plan-vs-lump-sum": ["irsCharitableHospitals", "cfpbNegotiateSettlement", "cmsMedicalBillRights"],
+  "negotiate-hospital-bill-payment-plan-vs-lump-sum": ["irs501rFinancialAssistance", "irs501rBillingCollections", "cfpbNegotiateSettlement", "cfpbCreditReportDisputes"],
   "deductible-copay-coinsurance-out-of-pocket-max-difference": ["cmsMedicalBillRights", "hcgovAppeals"],
   "out-of-network-er-bill-after-in-network-hospital": ["cmsNoSurprises", "cmsMedicalBillRights", "cmsNoSurprisesRules"],
   "surprise-anesthesia-bill-after-delivery": ["cmsNoSurprises", "cmsMedicalBillRights"],
@@ -119,7 +129,7 @@ export const GUIDE_SOURCES = {
   "appeal-deadlines-internal-vs-external-review": ["hcgovInternalAppeal", "hcgovExternalReview", "hcgovAppeals"],
   "hospital-charity-care-financial-assistance-guide": ["irsCharitableHospitals", "irs501r", "cmsMedicalBillRights"],
   "single-case-agreement-network-gap-exception": ["hcgovAppeals", "cmsMedicalBillRights"],
-  "medical-bill-negotiation-scripts-phone-email": ["cfpbNegotiateSettlement", "irsCharitableHospitals", "cmsMedicalBillRights"],
+  "medical-bill-negotiation-scripts-phone-email": ["irs501rFinancialAssistance", "irs501rBillingCollections", "cfpbNegotiateSettlement"],
   "claim-denied-missing-information-how-to-fix": ["hcgovAppeals", "hcgovInternalAppeal"],
 };
 

@@ -403,50 +403,50 @@ export const guides = [
     slug: 'negotiate-hospital-bill-payment-plan-vs-lump-sum',
     category: 'Negotiation',
     title: 'Payment Plan vs Lump Sum: How to Negotiate a Hospital Bill',
-    description: 'Choosing between a lump-sum settlement and a payment plan can significantly affect what you actually pay. This guide explains when each makes sense and how to negotiate either from a stronger position.',
-    updatedAt: '2026-06-08',
+    description: 'Compare payment options, ask about a hospital’s financial assistance policy, and document any proposed settlement or payment plan before agreeing.',
+    updatedAt: '2026-12-01',
     sections: [
       {
         heading: 'Review and dispute the bill before discussing payment',
-        body: 'The most important rule of hospital bill negotiation is to never negotiate a balance you have not verified. Once you agree to a payment arrangement, the hospital treats that agreement as acceptance of the amount — and corrections become much harder to apply retroactively. Before any payment conversation, request the itemized bill, compare it against your EOB, and confirm that the patient-responsibility amount is accurate. If there are billing errors or insurance processing issues, get those corrected first. Your negotiation starting point should be the verified balance, not the original billed amount.',
+        body: 'Before discussing payment options, compare the provider statement with your insurer’s EOB and request an itemized bill if you need more detail. If the EOB is still changing or a line does not match, ask the provider and insurer to explain it. A payment agreement does not itself prove the original balance was correct, but it can create new terms or deadlines. Make sure you understand any proposed agreement and how later insurance corrections would be handled before accepting it.',
       },
       {
         heading: 'Ask about all financial assistance programs first',
-        body: 'Most hospitals — especially nonprofits — have charity care and financial assistance programs that can reduce your balance before any negotiation begins. These programs are rarely advertised on a bill, and staff do not always mention them unless asked directly. Call billing and ask specifically: "What charity care, hardship assistance, and self-pay discount programs are available for this account?" If your income is below 200 to 400 percent of the federal poverty level, you may qualify for a significant reduction or full write-off. Even if you earn above the threshold, partial discounts may still be available. Apply before negotiating a payment arrangement.',
+        body: 'Ask the hospital for its written financial assistance policy (FAP), application, eligibility criteria, documentation requirements, and a list of which providers are covered. Eligibility and discounts vary by facility; there is no universal income cutoff. IRS Section 501(r) requires applicable tax-exempt hospital facilities to maintain and widely publicize written financial assistance policies for emergency and other medically necessary care. The rules also set processes around extraordinary collection actions, but they do not guarantee that every bill or payment deadline is automatically paused. Apply promptly and ask the hospital how its policy applies to this account.',
       },
       {
         heading: 'When a lump-sum settlement makes sense',
-        body: 'A lump-sum offer works best when you have access to the cash and the balance is large enough that a meaningful discount is worth the liquidity cost. Hospitals often accept 40 to 60 percent of the verified balance as a lump-sum settlement, particularly for self-pay patients or for balances that are aging. The script: "I have reviewed my account and the verified balance is [amount]. I would like to resolve this account in full today. What is the lowest lump-sum amount you can accept?" Do not make your first offer — let them come back with a number, then negotiate from there. Get any settlement offer in writing before you pay.',
+        body: 'There is no reliable standard percentage that a hospital will accept as a lump-sum settlement. First ask whether the facility offers a self-pay, prompt-pay, or other discount and what conditions apply. If you want to make an offer, base it on what you can afford and ask the hospital to confirm in writing the amount due, the deadline, whether the payment fully resolves the account, and what happens if insurance later adjusts the claim. Do not send a payment until you understand the written terms.',
       },
       {
         heading: 'When a payment plan is the better option',
-        body: 'If your cash flow does not allow a lump sum, or if the balance is still under insurance review, a structured payment plan protects you from collections while you resolve other issues. The goal is a zero-interest plan with the lowest monthly payment that keeps the account out of collections. Under IRS rules, nonprofit hospitals are required to offer interest-free payment plans to qualifying patients. Ask specifically for a zero-interest option. Agree only to an amount you can reliably pay each month — a missed payment can restart the aging clock and revive collections activity.',
+        body: 'If you cannot pay the balance at once, ask the provider what payment plans are available and request the terms in writing. Ask about interest, fees, the monthly amount, due dates, what happens after a missed payment, and whether the plan affects collections or credit reporting. IRS Section 501(r) does not require hospitals to offer universal interest-free payment plans. Choose only an arrangement you understand and can afford; if insurance is still reviewing the claim, ask separately whether the provider will grant a temporary hold and confirm any hold in writing.',
       },
       {
         heading: 'Get every negotiated term in writing before paying anything',
-        body: 'Whether you negotiate a lump-sum discount or a payment plan, the terms must be in writing before you make the first payment. A verbal agreement confirmed only by a billing representative is not enforceable if the account changes hands to collections or if the representative\'s notes are lost. Ask for a written statement showing the original balance, any discount applied, the final agreed amount, the payment schedule if applicable, and a confirmation that the account will be marked paid in full or as agreed upon completion. This document protects you if the provider or a collections agency later disputes the settlement.',
+        body: 'Ask for written terms before paying under a settlement or payment plan. The document should identify the account, agreed amount, due dates, any fees or interest, and what the provider will do after you complete the agreement. If a reduced amount is intended to settle the account, ask the provider to state whether the remaining balance will be waived. Keep the agreement, payment receipts, and any later corrected EOB together; written records help resolve misunderstandings but do not replace checking the terms before you agree.',
       },
       {
         heading: 'Renegotiate if your insurance situation changes',
-        body: 'If you entered a payment plan and later receive a corrected EOB that reduces your patient responsibility, contact billing immediately with the updated EOB and request that the payment plan balance be adjusted accordingly. You are entitled to the correct balance, not the original one. Similarly, if your financial situation changes after you start a plan, proactively call billing and ask to renegotiate the terms rather than missing payments. Most providers prefer renegotiation to default, and a documented hardship request can unlock additional discounts even mid-plan.',
+        body: 'If you receive a corrected EOB or your circumstances change, contact the provider promptly and ask how the update affects the balance or payment agreement. Request an updated statement and revised terms in writing before changing payments. If you may miss a scheduled payment, contact the provider before the due date to ask what options are available; do not assume the provider will change the agreement or pause collection activity.',
       },
     ],
     faq: [
       {
         q: 'How much can a hospital typically reduce a bill?',
-        a: 'It varies widely by provider, balance size, and your approach. Charity care can cover the entire balance at some nonprofit hospitals. Self-pay discount programs reduce balances by 20 to 50 percent at many facilities. Prompt-pay lump-sum offers typically range from 40 to 60 percent of the verified balance. The key is asking specifically and asking before the account ages into collections.',
+        a: 'There is no standard reduction amount. Financial assistance eligibility and discounts depend on the facility’s written policy, while other discounts or settlement terms vary by provider and account. Ask what options apply and get any offer and its conditions in writing.',
       },
       {
         q: 'Will negotiating my bill hurt my credit?',
-        a: 'No — proactive negotiation does not affect credit. What harms credit is ignoring a bill until it reaches collections. Medical accounts must be at least 365 days delinquent before appearing on a credit report, and amounts under $500 cannot be reported at all.',
+        a: 'There is no universal answer for every provider or account. Ask who may report the account and under what conditions. Credit-reporting rules and policies can change; if you find information you believe is inaccurate, the CFPB explains how to dispute it with the credit reporting company and the company that supplied it.',
       },
       {
         q: 'Can I renegotiate after starting a payment plan?',
-        a: 'Yes, especially if a corrected EOB reduces your balance or your financial situation changes. Call billing proactively, explain the change, and ask for a revised arrangement. Providers generally prefer renegotiation to default.',
+        a: 'You can ask the provider to review the arrangement, especially after an insurance correction or change in circumstances. Ask for any revised balance or terms in writing; the provider may or may not agree to change the plan.',
       },
       {
         q: 'Should I use a medical billing advocate?',
-        a: 'For large balances — typically over $10,000 — a professional patient advocate or medical billing advocate can negotiate on your behalf and often recovers more than their fee. They typically charge a percentage of the savings achieved. For smaller balances, the process in this guide is manageable without professional help.',
+        a: 'Whether outside help is worthwhile depends on the issue, amount, and your ability to handle the process. Before hiring anyone, ask what services they provide, how fees are calculated, what they cannot guarantee, and whether you can manage the matter directly with the provider or insurer.',
       },
     ],
   },
@@ -1160,38 +1160,38 @@ export const guides = [
     slug: 'appeal-deadlines-internal-vs-external-review',
     category: 'Denials & Appeals',
     title: 'Medical Claim Appeal Deadlines: Internal vs External Review Timeline',
-    description: 'Use this timeline guide to avoid missed appeal windows and keep denied claims eligible for review.',
-    updatedAt: '2026-04-20',
+    description: 'Use the deadline in your denial notice and plan documents. Learn the common HealthCare.gov internal and external appeal windows, urgent-review options, and what to record.',
+    updatedAt: '2026-12-01',
     sections: [
       {
         heading: 'Why appeal timing matters more than most people realize',
-        body: 'Denied-claim appeals are often lost on process rather than merit. If your submission arrives after the insurer deadline, the claim can be rejected without a full clinical or contractual review. The first thing to do after any denial is identify the appeal due date from your denial notice or EOB and capture it in one central tracker. Add two reminder dates: one at least two weeks before the deadline and one three business days before your final submission target.',
+        body: 'Appeal windows depend on the coverage and the decision. Start with the denial notice: record when you received it, the deadline, where and how to submit, and whether the deadline is based on receipt or another event. HealthCare.gov describes common timelines for plans covered by its process, but your notice and plan documents control the instructions for your case. Set reminders before the stated due date and keep proof of submission.',
       },
       {
         heading: 'Internal appeal windows are plan-specific and date-sensitive',
-        body: 'Most plans allow an internal appeal period measured from the denial date or the date on the adverse benefit determination letter. The exact number of days varies by policy and by claim type, so do not rely on generic internet timelines. Call member services and ask for the exact deadline for your claim ID, whether documentation must be received or only postmarked by that date, and where to send your packet. Record the representative name and reference number in your timeline log.',
+        body: 'For plans covered by the HealthCare.gov process, you generally have 180 days after receiving the denial notice to file an internal appeal. The deadline and process can vary with coverage type and applicable rules, so follow the specific denial notice and plan documents. If the deadline is unclear, contact the plan promptly, ask for the exact date and submission method, and record the representative’s name and reference number.',
       },
       {
         heading: 'Expedited timelines for urgent medical scenarios',
-        body: 'If waiting through a standard appeal cycle could seriously jeopardize your health, many plans offer expedited review. The request typically needs provider support documenting medical urgency. Ask your clinician to submit a short urgency statement tied to the denial criteria. When expedited review is approved, you should receive a much faster decision than the standard cycle. If your expedited request is denied, ask for that denial in writing and proceed with the standard appeal immediately so you do not lose your original timeline.',
+        body: 'If the standard timeline could seriously jeopardize your health or ability to regain function, ask the plan how to request an expedited internal appeal and what information it needs. HealthCare.gov says urgent appeals must be handled as quickly as the medical situation requires; the applicable process sets the exact timing. Ask your clinician to provide relevant information if possible, but do not wait to make the request until every document is assembled. Keep following the plan’s appeal instructions and deadlines.',
       },
       {
-        heading: 'External review starts only after internal steps are exhausted',
-        body: 'If your internal appeal is denied, you may be eligible for independent external review. That process has its own filing deadline, often shorter than patients expect. As soon as you receive the final internal denial, gather your full packet and submit external review paperwork right away. Include the denial letter, your internal appeal submission, supporting clinical records, and insurer reference numbers. Delays between internal denial and external filing are one of the most common preventable failures.',
+        heading: 'External review: standard and urgent paths',
+        body: 'For plans covered by the HealthCare.gov process, you generally must request external review in writing within four months after receiving the insurer’s final denial. The notice should explain how to request review and identify the applicable process; state and federal procedures can differ. External review may be available for certain denials, including decisions involving medical judgment or experimental treatment. In an urgent situation, HealthCare.gov says you may request external review at the same time as an internal appeal rather than waiting for every internal step to finish.',
       },
       {
         heading: 'Build a deadline-first appeal tracker',
-        body: 'Use a simple spreadsheet with columns for claim ID, denial date, internal appeal due date, external review due date, submission channel, and proof of submission. Save certified mail receipts, fax confirmations, or portal screenshots that show time stamps. If a deadline dispute occurs, proof of timely submission can preserve your rights. Treat your timeline tracker as part of your evidence packet, not an optional admin step.',
+        body: 'Track the claim ID, date you received each notice, the applicable due date, the submission channel, and confirmation or delivery proof. Save the denial and appeal decisions, portal receipts, fax confirmations, or mailing records. If the notice permits supplemental information, record its deadline separately. A tracker helps you organize the process but does not extend a deadline.',
       },
     ],
     faq: [
       {
         q: 'Can I appeal after the deadline if I have strong evidence?',
-        a: 'Sometimes, but success rates are lower. Some plans accept late appeals for good cause, but you should not count on exceptions when a deadline can be met.',
+        a: 'Do not assume a late appeal will be accepted. Contact the plan immediately, explain why it is late, ask whether an extension or exception is available, and follow the instructions in the notice. If the deadline has not passed, submit by it even if you are still gathering supporting information, if the plan’s rules allow additional documents later.',
       },
       {
         q: 'Should I wait to gather perfect documentation before filing?',
-        a: 'No. File by the deadline with your strongest current packet, then add supplemental records if the plan allows. Missing the deadline is usually worse than filing with incomplete evidence.',
+        a: 'Check the plan’s instructions. If you can meet the deadline, submit the appeal on time and ask whether you may send additional supporting material later. Keep proof of what you submit and when.',
       },
       {
         q: 'How do I prove I submitted an appeal on time?',
@@ -1289,8 +1289,8 @@ export const guides = [
     slug: 'medical-bill-negotiation-scripts-phone-email',
     category: 'Negotiation',
     title: 'Medical Bill Negotiation Scripts: What to Say on the Phone and by Email',
-    description: 'Copy-ready scripts for requesting discounts, payment holds, and lower settlement offers after claim review.',
-    updatedAt: '2026-04-20',
+    description: 'Scripts for asking about financial assistance, payment options, and written terms after you have reviewed a medical bill.',
+    updatedAt: '2026-12-01',
     sections: [
       {
         heading: 'Negotiate only after you verify the balance',
@@ -1306,7 +1306,7 @@ export const guides = [
       },
       {
         heading: 'How to request a payment hold while deciding',
-        body: 'If you are awaiting assistance review or insurer reprocessing, ask for a temporary hold to prevent collections movement. Use direct language: "This account is under active review; please place a billing hold through [date] while the dispute and financial review are pending." Follow up in writing the same day with a short recap. Payment-hold documentation is critical if account status later becomes disputed.',
+        body: 'If you are awaiting financial-assistance review or insurer reprocessing, you can ask the provider for a temporary billing hold, but do not assume the request is granted or that a review automatically pauses the due date or collections. Try: "This account is under review. Can you place a temporary billing hold through [date] while I follow up? Please confirm in writing whether the hold is approved, what it covers, and when it ends." Keep the response and ask what to do if the request is denied.',
       },
       {
         heading: 'Close the deal with written terms only',
