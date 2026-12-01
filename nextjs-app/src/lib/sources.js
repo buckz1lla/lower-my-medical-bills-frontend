@@ -29,6 +29,16 @@ export const SOURCES = {
     publisher: "Centers for Medicare & Medicaid Services",
     url: "https://www.cms.gov/medical-bill-rights",
   },
+  cmsInsuranceRights: {
+    label: "Know your medical bill rights when using insurance",
+    publisher: "Centers for Medicare & Medicaid Services",
+    url: "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/insurance",
+  },
+  cmsNoSurprisesComplaints: {
+    label: "Submit a provider or insurer complaint",
+    publisher: "Centers for Medicare & Medicaid Services",
+    url: "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/submit-complaint",
+  },
   cmsNoSurprisesRules: {
     label: "No Surprises Act rules and fact sheets",
     publisher: "Centers for Medicare & Medicaid Services",
@@ -76,7 +86,7 @@ export const GUIDE_SOURCES = {
   "why-am-i-paying-after-deductible-met": ["cmsMedicalBillRights", "hcgovAppeals"],
   "out-of-pocket-maximum-not-applied-correctly": ["cmsMedicalBillRights", "hcgovAppeals"],
   "appeal-prior-authorization-denial": ["hcgovAppeals", "hcgovInternalAppeal", "hcgovExternalReview"],
-  "er-bill-too-high-how-emergency-claims-should-be-processed": ["cmsNoSurprises", "cmsMedicalBillRights", "cmsNoSurprisesRules"],
+  "er-bill-too-high-how-emergency-claims-should-be-processed": ["cmsInsuranceRights", "cmsNoSurprisesComplaints", "cmsNoSurprisesRules"],
   "balance-billing-explained-when-it-may-be-illegal": ["cmsNoSurprises", "cmsMedicalBillRights", "cmsNoSurprisesRules"],
   "medical-bill-sent-to-collections-while-disputing": ["cfpbDebtCollection", "cfpbDisputeDebt", "cfpbReplyCollector"],
   "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance": ["hcgovAppeals", "cmsMedicalBillRights"],

@@ -120,16 +120,16 @@ export const guides = [
     slug: 'er-bill-too-high-how-emergency-claims-should-be-processed',
     category: 'ER & Surprise Bills',
     title: 'ER Bill Too High? How Emergency Claims Should Be Processed',
-    description: 'Emergency room bills are among the most frequently overcharged in healthcare. Learn the claim rules that apply, what the No Surprises Act actually covers, and how to dispute an ER bill step by step.',
-    updatedAt: '2026-06-08',
+    description: 'Emergency visits can generate separate claims from facilities and clinicians. Learn how to compare bills with EOBs, check processing questions, and understand when the No Surprises Act may apply.',
+    updatedAt: '2026-12-01',
     sections: [
       {
         heading: 'Why ER bills are unusually prone to overcharges',
-        body: 'Emergency room visits generate bills from multiple sources simultaneously — the hospital facility, the ER physician group, radiologists, anesthesiologists, and any specialist who was consulted. These providers often bill under separate tax IDs and through different billing systems, which means your insurer processes them as independent claims with no automatic coordination. The result is that a single ER visit can produce three to six separate bills, with network status varying by provider even though you had no choice in who treated you. You cannot meaningfully negotiate emergency care in the moment, which is exactly why the law created consumer protections for this scenario — and why reviewing your ER bill carefully after the fact is worth the time.',
+        body: 'An emergency visit may generate separate claims from the facility and clinicians involved in your care. Each claim can be processed separately, and network information may differ. Compare each bill with the matching Explanation of Benefits (EOB) rather than assuming every charge has the same network status or cost-sharing treatment. Review the paperwork after care and ask the insurer to explain any amount you do not understand.',
       },
       {
         heading: 'Confirm your EOB shows emergency classification',
-        body: 'Pull your Explanation of Benefits from your insurer and look for how the facility claim was classified. Emergency visits should be coded with revenue code 045x (emergency room) and processed under your plan\'s emergency benefit provisions, which typically carry your in-network cost share even when the facility is technically out-of-network. If your EOB shows the visit processed as a routine outpatient service rather than an emergency, or if it applied your out-of-network deductible instead of your in-network deductible, that is the first dispute trigger. Call your insurer member services and ask them to reprocess the claim with the correct emergency service classification, providing the facility revenue code and the date of service.',
+        body: 'Pull your EOB and review how the insurer processed each claim. A network label or procedure code by itself does not establish whether a No Surprises Act protection applies. CMS says that, in most cases, people with covered emergency care under most private health insurance cannot be charged more than the in-network cost-sharing rate. If the EOB applies out-of-network cost sharing or appears to treat emergency care differently, ask the insurer which service, plan rule, and cost-sharing calculation it used. Check the denial notice or plan documents for any appeal deadline.',
       },
       {
         heading: 'Identify every provider who billed you separately',
@@ -137,49 +137,49 @@ export const guides = [
       },
       {
         heading: 'Understand what the No Surprises Act covers',
-        body: 'The No Surprises Act, which took effect January 1, 2022, limits what out-of-network providers can bill you in two main scenarios: emergency services at any facility (in-network or out-of-network), and non-emergency services at in-network facilities where you did not have a meaningful choice of provider — such as an anesthesiologist or assistant surgeon. Under this law, your cost share for these services cannot exceed your in-network cost-sharing amount. The provider is still allowed to bill your insurer at their out-of-network rate, but your personal liability is capped at in-network levels. If you received a bill that applied out-of-network deductible or coinsurance to any emergency service after January 1, 2022, call your insurer and specifically ask them to review the claim for No Surprises Act applicability.',
+        body: 'The No Surprises Act took effect January 1, 2022. CMS describes protections for emergency services in most cases, certain non-emergency services related to visits to an in-network hospital, hospital outpatient department, or ambulatory surgical center, and air ambulance services. The rules depend on the service, setting, plan, and circumstances; some services may have notice-and-consent exceptions. Medicare, Medicaid, and CHIP have separate protections, and some coverage types are not subject to these federal rules. Check CMS guidance and ask your insurer how the rules apply to the specific claim before concluding that it was processed incorrectly.',
       },
       {
         heading: 'Request reprocessing with a written rationale',
-        body: 'If your EOB shows a claim that should qualify for in-network processing under emergency rules or No Surprises protections but was processed otherwise, you need to formally request reprocessing. Call insurer member services, explain the specific claim line and date of service, state that you believe No Surprises Act protections or emergency benefit provisions apply, and ask them to reprocess with that classification. Get the representative\'s name, a reference number, and a timeline for the corrected EOB. Follow up in writing through the member portal, summarizing what you requested and what the representative confirmed. If the insurer refuses reprocessing, that refusal is grounds for a formal appeal and a complaint to CMS.',
+        body: 'If the EOB appears inconsistent with CMS guidance or your plan documents, ask the insurer to explain in writing how it determined network status and patient cost sharing for the specific claim and date of service. Keep the representative\'s name, reference number, and response. If the insurer made an adverse benefit decision, follow the appeal instructions and deadline in the denial notice and plan documents. If you believe a provider or insurer did not follow No Surprises Act rules, CMS accepts complaints through the No Surprises Help Desk; a complaint is separate from an appeal and does not guarantee a particular outcome.',
       },
       {
         heading: 'Open a dispute with provider billing in parallel',
-        body: 'At the same time you are working with your insurer, contact the billing office of any out-of-network provider who sent you a bill that exceeds your in-network cost share. Inform them in writing that you believe the No Surprises Act applies to your claim and that you are requesting they accept your in-network cost-sharing amount as payment in full pending insurer resolution. Ask for a billing hold on the account while the dispute is active. Under the No Surprises Act, the provider is prohibited from billing you more than your in-network cost share while an applicable dispute or arbitration process is pending. Get the name of the person you spoke with and confirm the hold in writing. Do not make any payment on the disputed amount before the insurer reprocessing is complete.',
+        body: 'Contact the provider billing office if a bill appears to exceed the cost sharing shown on your EOB or a protection that may apply. Ask for an itemized statement and a written explanation of the amount. You can request a temporary billing hold while you contact the insurer, but get confirmation and the hold end date in writing; a routine claim review or appeal does not necessarily pause a bill or its due date. Do not ignore payment notices. The No Surprises Act limits patient liability when its protections apply, while payment disputes between plans and providers are handled separately. Check the specific CMS rules and your plan before deciding what amount is owed.',
       },
       {
         heading: 'Check for emergency room facility fee errors',
-        body: 'Hospital emergency departments charge a facility fee that is separate from the physician fee. This fee covers the overhead of the ER itself — nursing staff, equipment, and physical space — and it can range from a few hundred dollars to several thousand depending on the severity level coded. ER visits are assigned to one of five severity levels (Level 1 through Level 5), with Level 5 carrying the highest facility charge. Billing the wrong level is a documented source of overcharges. Compare the ER facility fee on your itemized bill to the complexity of what actually happened during your visit. A visit for a minor laceration that was coded as Level 4 or Level 5 is worth questioning — ask the hospital billing office for the documentation that supports the level assigned.',
+        body: 'A hospital facility claim may include charges separate from clinician claims. Request an itemized statement and ask the billing office to explain any facility charge, code, or service level you do not recognize. A charge amount or service level alone does not establish that the claim is wrong; ask what documentation supports the billing and compare the explanation with your records and EOB. If a specific line still appears inconsistent, request a review and keep the response with your claim documents.',
       },
       {
         heading: 'What to do if you already paid the out-of-network amount',
-        body: 'If you paid an out-of-network amount before realizing No Surprises Act protections applied, you may still be able to recover the excess. File a formal complaint with the Centers for Medicare and Medicaid Services (CMS) at cms.gov, which administers No Surprises Act enforcement. You can also file an appeal with your insurer requesting retroactive reprocessing as in-network and ask them to recover the excess from the provider or reimburse you directly. Recovery is not guaranteed and may take months, but documented complaints with CMS do prompt investigation. Keep all receipts, EOBs, and billing statements as evidence.',
+        body: 'If you believe you paid more than the patient cost sharing allowed under a No Surprises Act protection, contact your insurer and the provider billing office with the EOB, bill, and proof of payment. Ask whether the claim can be corrected and whether a refund is due. CMS accepts complaints about possible violations and can review or refer them; a complaint does not guarantee a refund. Keep copies of bills, EOBs, payment records, and written responses.',
       },
       {
         heading: 'Build a claim-by-claim review log before any payment',
-        body: 'For any ER visit that generated multiple bills, create a simple tracking document before making any payment. List each provider, their bill amount, the corresponding EOB claim line, the network status shown on the EOB, and the patient-responsibility amount. Note which items you are disputing and the date you opened each dispute. This log serves two purposes: it prevents you from accidentally paying something you are disputing, and it gives you a complete record if the situation escalates to an external appeal or a CMS complaint. Review bills against this log before any payment, not after.',
+        body: 'For an ER visit with multiple bills, create a tracking document listing each provider, bill amount, matching EOB claim line, network status, and patient-responsibility amount. Record questions, appeal or complaint dates, payment due dates, and the responses you receive. This helps you follow up without confusing separate claims. Before a due date, contact the insurer or provider about any amount you dispute and ask whether a temporary hold or payment arrangement is available; do not assume that a pending review pauses payment obligations.',
       },
     ],
     faq: [
       {
         q: 'Does the No Surprises Act apply to all ER visits?',
-        a: 'The No Surprises Act covers emergency services at any facility for most insurance plans, including employer-sponsored, marketplace, and CHIP plans. It limits your patient cost share to your in-network level regardless of the provider\'s network status. It does not apply to short-term plans, grandfathered plans, or Medicare and Medicaid, which have separate rules.',
+        a: 'For people with most types of private health insurance, the No Surprises Act protects emergency services in most cases. The details depend on the setting, service, and coverage. Medicare, Medicaid, and CHIP have separate protections; short-term and some other coverage types are not subject to these federal rules. Check CMS guidance and your plan documents for your situation.',
       },
       {
         q: 'Can emergency care be treated as out-of-network even after No Surprises?',
-        a: 'The insurer can still process the provider\'s claim at an out-of-network reimbursement rate — the protection is specifically for your personal cost share, not for the total payment to the provider. Your out-of-pocket liability for emergency services should be limited to your in-network deductible and coinsurance amounts.',
+        a: 'An EOB may identify a provider as out-of-network, but that label alone does not determine your patient cost sharing. For covered emergency services, CMS says that in most cases your cost sharing cannot be more than the in-network rate. Ask your insurer to explain the specific claim and check whether an exception or different coverage rule applies.',
       },
       {
         q: 'Should I pay the ER bill before my dispute is resolved?',
-        a: 'No. Request a billing hold in writing while your dispute or insurer reprocessing is active. Under No Surprises Act provisions, providers cannot bill you beyond your in-network cost share for covered services. Paying before a dispute resolves reduces your leverage and may make recovery much harder.',
+        a: 'Do not assume that an insurer review, appeal, or provider dispute automatically pauses the bill or its due date. Compare the bill with your EOB, ask the provider in writing whether a temporary hold is available, and get the terms confirmed. If you believe a protected surprise bill exceeds your allowed cost sharing, contact your insurer or the CMS No Surprises Help Desk. Keep track of payment and appeal deadlines.',
       },
       {
         q: 'What if the ER physician group refuses to accept my in-network cost share?',
-        a: 'File a complaint with your state insurance department and with CMS. The No Surprises Act includes an Independent Dispute Resolution (IDR) process for provider-insurer payment disputes, but your personal liability is still capped at in-network cost-sharing levels during that process. The provider cannot collect the disputed amount from you while the process is pending.',
+        a: 'If you believe the bill exceeds the cost sharing allowed by a No Surprises Act protection, contact your insurer and the CMS No Surprises Help Desk. CMS can review complaints or refer them to another authority. The federal IDR process resolves certain payment disputes between providers and health plans; it is not the patient\'s appeal process. Follow the appeal instructions and deadlines in your plan documents for an insurer decision.',
       },
       {
         q: 'How do I find out which ER providers billed me separately?',
-        a: 'Check your insurer member portal for all claims filed with your plan in the 30 to 60 days after the ER visit date. Some claims, especially from physician groups, arrive weeks after the facility bill. You can also call member services and ask them to list all claims associated with a specific date of service.',
+        a: 'Check your insurer portal for claims associated with the date of service. Claims from different providers may appear at different times. If you do not see a claim that matches a bill, ask member services whether it has been submitted or processed.',
       },
     ],
   },
