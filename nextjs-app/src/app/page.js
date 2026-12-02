@@ -329,32 +329,32 @@ export default function Home() {
 
       <section className="home-resources" aria-label="Free medical billing resources">
         <div className="home-resources-header">
-          <h2>Free tools &amp; guides — no upload required</h2>
+          <h2>Free guides &amp; templates — no upload required</h2>
           <p>
             Not ready to upload an EOB? Start with these free resources to understand your bill
             and explore your options.
           </p>
         </div>
         <div className="home-resources-grid">
-          <Link href="/procedures" className="home-resource-card">
-            <h3>Procedure Cost Guide</h3>
-            <p>Temporarily unavailable while we verify our price data.</p>
-            <span className="home-resource-cta">See update →</span>
-          </Link>
-          <Link href="/fair-price" className="home-resource-card">
-            <h3>Bill Fairness Checker</h3>
-            <p>Temporarily unavailable while we verify our price data.</p>
-            <span className="home-resource-cta">See update →</span>
-          </Link>
-          <Link href="/denial-codes" className="home-resource-card">
-            <h3>Denial Code Library</h3>
-            <p>Look up what your insurer&rsquo;s denial code means and how to respond.</p>
-            <span className="home-resource-cta">Decode a denial →</span>
-          </Link>
           <Link href="/guides" className="home-resource-card">
             <h3>Appeal &amp; Billing Guides</h3>
             <p>Step-by-step guides for appeals, negotiation, and your patient rights.</p>
             <span className="home-resource-cta">Read the guides →</span>
+          </Link>
+          <Link href="/templates" className="home-resource-card">
+            <h3>Templates &amp; Scripts</h3>
+            <p>Copy-ready templates for appeal letters, billing calls, and dispute follow-ups.</p>
+            <span className="home-resource-cta">Get the templates →</span>
+          </Link>
+          <Link href="/guides/how-to-read-denial-codes-on-eob" className="home-resource-card">
+            <h3>How to Read Denial Codes</h3>
+            <p>Where denial codes appear on your EOB and how to act on the most common ones.</p>
+            <span className="home-resource-cta">Read the guide →</span>
+          </Link>
+          <Link href="/guides/medical-bill-too-high-what-to-do" className="home-resource-card">
+            <h3>Medical Bill Too High?</h3>
+            <p>How to check a bill for errors, dispute it, and ask about financial assistance.</p>
+            <span className="home-resource-cta">Read the guide →</span>
           </Link>
         </div>
       </section>

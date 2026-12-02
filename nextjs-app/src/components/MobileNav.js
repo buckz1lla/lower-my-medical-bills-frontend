@@ -42,7 +42,6 @@ export default function MobileNav() {
       >
         <Link href="/">Home</Link>
         <Link href="/guides">Guides</Link>
-        <Link href="/fair-price">Bill Checker</Link>
         <Link href="/templates">Templates</Link>
         <Link href="/about">About</Link>
         <Link href="/analyzer" className="mobile-nav-cta">
