@@ -71,7 +71,7 @@ export const guides = [
     category: 'ER & Surprise Bills',
     title: 'Balance Billing Explained (And When It May Be Illegal)',
     description: 'Whether you may owe more than your plan paid depends on the service, your coverage, and applicable protections. Learn what to compare and where to ask for help.',
-    updatedAt: '2026-12-01',
+    updatedAt: '2026-12-02',
     sections: [
       {
         heading: 'What balance billing actually means',
@@ -122,6 +122,10 @@ export const guides = [
       {
         q: 'What evidence should I keep for a balance billing dispute?',
         a: 'Keep your EOB showing how the claim was processed and the network status of the facility and provider; the provider\'s bill with the specific dollar amount they are seeking; documentation of the facility\'s network status at the time of service; any prior authorization approval; and a complete log of all calls and written communications with dates, representative names, and reference numbers.',
+      },
+      {
+        q: 'Does the No Surprises Act apply to ground ambulance bills?',
+        a: 'Generally not. CMS says ground ambulance services are not covered by the billing protections in the No Surprises Act and can still charge out-of-network rates, unless a state law has different rules. Air ambulance services are covered.',
       },
       {
         q: 'How long do I have to dispute a balance bill?',
@@ -368,14 +372,14 @@ export const guides = [
         heading: 'How errors in these fields appear on your EOB',
         body: 'The most common errors are: deductible applied when it should already be satisfied based on prior claims; coinsurance calculated on the billed amount rather than the allowed amount; copay applied twice for the same visit; and out-of-network cost-sharing applied to a service from an in-network provider. Each of these appears as a specific line on your EOB. Compare the patient-responsibility breakdown on your EOB to your plan document and to your current accumulator values in the member portal. Any discrepancy between what the EOB shows and what your plan terms say should be reported to member services with the claim ID and the specific field in question.',
       },
-              {
+      {
                 heading: 'Still getting bills after meeting your deductible? What to check',
                 body: 'Meeting your deductible does not end your cost-sharing, so a new bill is not automatically an error. Work through four checks. First, look up your deductible status for the date of service on the claim, not just the current total on your member dashboard: claims can be processed out of order, so a claim may reflect an earlier deductible balance. Second, check whether the patient responsibility on your EOB is coinsurance or a copay rather than deductible. Third, confirm network status line by line, because out-of-network claims may use a separate deductible. Fourth, look for non-covered or excluded services, which can still leave a balance after the deductible is met; the reason code on your EOB should show whether a service was excluded. If the totals still do not reconcile, ask member services to reprocess the claim and to send a written explanation of your accumulator, and keep the reference number for every call.',
-              },
-              {
+      },
+      {
                 heading: 'What to do if your out-of-pocket maximum was not applied',
                 body: 'If you believe you reached your out-of-pocket maximum but are still being charged cost-sharing, start by confirming which costs count toward it. Premiums and many non-covered services do not count, so check the definitions in your plan document before disputing claim totals. Next, match claim dates to your accumulator timeline. Out-of-pocket calculations are date-sensitive: if older claims were processed late, newer claims may have been cost-shared incorrectly. Then check whether the claim was processed in-network or out-of-network. Many plans track separate out-of-pocket totals, and a claim processed out-of-network may not count toward your in-network maximum at all. If the numbers still look wrong, ask your insurer for a formal accumulator audit and claim reprocessing, and request written confirmation of the corrected totals. If the insurer refuses to correct it, file an appeal that includes your EOBs, screenshots of your accumulator, and a timeline showing when you reached the threshold.',
-              },
+      },
     ],
     faq: [
       {
@@ -394,18 +398,22 @@ export const guides = [
         q: 'Where do I check my current deductible and OOPM progress?',
         a: 'Log into your insurer\'s member portal and look for a cost summary, benefits accumulator, or spending overview. This shows year-to-date totals for deductible applied, out-of-pocket paid, and remaining balance for each accumulator. Reconcile these against your EOBs if the totals look wrong.',
       },
-              {
-                q: 'Can I still owe money after meeting my deductible?',
-                a: 'Yes. Coinsurance, copays, out-of-network rules, and non-covered services can still create balances.',
-              },
-              {
-                q: 'How do I prove my out-of-pocket maximum was reached?',
-                a: 'Use insurer accumulator screenshots plus claim-level EOB dates and amounts in one chronological packet.',
-              },
-              {
-                q: 'Do pharmacy costs count toward a medical out-of-pocket maximum?',
-                a: 'Sometimes. It depends on your plan design and whether medical and pharmacy benefits share accumulators.',
-              },
+      {
+        q: 'Can I still owe money after meeting my deductible?',
+        a: 'Yes. Coinsurance, copays, out-of-network rules, and non-covered services can still create balances.',
+      },
+      {
+        q: 'How do I prove my out-of-pocket maximum was reached?',
+        a: 'Use insurer accumulator screenshots plus claim-level EOB dates and amounts in one chronological packet.',
+      },
+      {
+        q: 'Do pharmacy costs count toward a medical out-of-pocket maximum?',
+        a: 'Sometimes. It depends on your plan design and whether medical and pharmacy benefits share accumulators.',
+      },
+      {
+        q: 'Do separate deductibles apply for family and individual coverage?',
+        a: 'Often, yes. Family plans commonly have both an individual deductible and a family deductible, and meeting either one can trigger the plan to start sharing costs. Check your plan documents for how yours works.',
+      },
     ],
   },
   {
@@ -580,10 +588,10 @@ export const guides = [
         heading: 'Request a billing hold and escalate if deadlines approach',
         body: 'While your appeal is pending, ask the provider billing office for a hold on the account to prevent collections activity during the review period. If your appeal deadline is approaching and you have not received a decision, call member services to confirm the appeal is in the queue and ask for an expedited review if the billing timeline creates urgency. If the internal appeal is denied, file for external review immediately — authorization-related denials are frequently overturned at the external review stage when you can demonstrate that the insurer approved the service and then denied the claim for that same service.',
       },
-              {
+      {
                 heading: 'If the prior authorization request itself was denied',
                 body: 'A denied authorization request is a different situation from a denied claim: the plan has declined to approve the service in advance. Start by requesting the exact denial reason, the policy citation, and the utilization-review criteria the plan used. Then ask your clinician to address each criterion directly, including diagnosis severity, alternatives that were tried and failed, and urgency. Submit a first-level appeal organized in sections that mirror the insurer\'s requirements, with the evidence laid out criterion by criterion. If a delay could worsen your condition, request expedited review and ask your provider to document the medical urgency clearly. If internal appeals fail, file for external review with your complete packet and all insurer correspondence.',
-              },
+      },
     ],
     faq: [
       {
@@ -602,10 +610,10 @@ export const guides = [
         q: 'What if my provider submitted a different code than what was authorized?',
         a: 'Ask your provider to submit a corrected claim with the authorized code and a brief explanation note. If the clinical documentation supports the authorized code, this is typically the fastest resolution. If the provider insists the higher code was correct, the dispute shifts to a medical necessity question for a different appeal track.',
       },
-              {
-                q: 'Can my provider submit a prior authorization appeal for me?',
-                a: 'Yes, many offices do. You should still request copies and track deadlines yourself.',
-              },
+      {
+        q: 'Can my provider submit a prior authorization appeal for me?',
+        a: 'Yes, many offices do. You should still request copies and track deadlines yourself.',
+      },
     ],
   },
   {
@@ -912,119 +920,57 @@ export const guides = [
     ],
   },
   {
-    slug: 'surprise-out-of-network-bills',
-    category: 'ER & Surprise Bills',
-    title: 'How to Fight a Surprise Out-of-Network Bill',
-    description: 'Federal law may protect you from unexpected out-of-network charges. Here is how to use it.',
-    updatedAt: '2026-03-27',
-    sections: [
-      {
-        heading: 'What the No Surprises Act covers',
-        body: 'As of 2022, the No Surprises Act limits what out-of-network providers can bill you in emergency situations and for certain scheduled care at in-network facilities. If a provider is out-of-network but the facility is in-network, the law often caps your cost at your in-network rate.',
-      },
-      {
-        heading: 'Check your EOB for the magic words',
-        body: 'Look for "out-of-network" or "non-participating provider" on your EOB. Also check whether the care was at an in-network hospital or surgery center. If yes, the No Surprises Act likely applies and you may have overpaid.',
-      },
-      {
-        heading: 'Request an itemized bill and compare',
-        body: 'Get the full itemized bill from the provider and your EOB from the insurer. Compare every line. Out-of-network providers sometimes bill for services already covered under your in-network processing.',
-      },
-      {
-        heading: 'File a complaint if protections were violated',
-        body: 'If you believe the No Surprises Act was violated, file a complaint with CMS at cms.gov/nosurprises. Your state insurance commissioner is another avenue. Documented complaints often resolve faster than direct disputes.',
-      },
-      {
-        heading: 'Negotiate directly as a fallback',
-        body: 'If the law does not apply, contact the provider billing office and ask for the in-network or Medicare rate. Many providers will match it rather than pursue collections.',
-      },
-    ],
-    faq: [
-      {
-        q: 'Does the No Surprises Act apply to ground ambulance services?',
-        a: 'Ground ambulance is currently excluded from No Surprises Act protections, though some states have separate rules. Air ambulance is covered.',
-      },
-      {
-        q: 'Can the provider send me to collections while I dispute?',
-        a: 'During an active good-faith dispute, most providers are prohibited from sending the balance to collections. Document all communication.',
-      },
-    ],
-  },
-  {
-    slug: 'deductible-copay-out-of-pocket-explained',
-    category: 'Understanding Bills',
-    title: 'Deductible, Copay, and Out-of-Pocket Max: What You Actually Owe',
-    description: 'Break down the three cost-sharing terms that determine every medical bill you receive.',
-    updatedAt: '2026-03-27',
-    sections: [
-      {
-        heading: 'The deductible: your annual starting line',
-        body: 'Your deductible is the amount you pay out of pocket before insurance starts contributing. If your deductible is $2,000, the first $2,000 of covered medical costs each year is entirely on you. Preventive services like annual checkups are usually exempt.',
-      },
-      {
-        heading: 'Copays and coinsurance: after the deductible',
-        body: 'Once you hit your deductible, cost-sharing kicks in. A copay is a fixed dollar amount ($30 for a specialist visit). Coinsurance is a percentage — if yours is 20%, you pay 20% of covered costs and insurance pays 80%.',
-      },
-      {
-        heading: 'The out-of-pocket maximum: your ceiling',
-        body: 'This is the most you will ever pay in a plan year for covered services. Once you hit this number, insurance pays 100% for the rest of the year. Premium payments do not count toward it.',
-      },
-      {
-        heading: 'Why your EOB can still surprise you',
-        body: 'Out-of-network charges, non-covered services, and billing errors can add costs that do not count against your deductible or out-of-pocket max. Always check that the service was coded correctly and processed as in-network if you used an in-network provider.',
-      },
-      {
-        heading: 'How to track where you stand mid-year',
-        body: 'Log into your insurance member portal and look for a cost summary or benefits accumulator. It shows current deductible progress, copay history, and remaining out-of-pocket balance. Reconcile this against your EOBs quarterly.',
-      },
-    ],
-    faq: [
-      {
-        q: 'Do separate deductibles apply for family vs. individual coverage?',
-        a: 'Yes. Family plans often have both an individual deductible and a family deductible. Either threshold being met can trigger insurance to start sharing costs.',
-      },
-      {
-        q: 'Does my deductible reset every January 1?',
-        a: 'Most plans reset on the plan anniversary date, which is commonly January 1 but not always. Check your plan documents for your specific reset date.',
-      },
-    ],
-  },
-  {
     slug: 'baby-medical-bills-guide',
     category: 'ER & Surprise Bills',
     title: 'Having a Baby and Drowning in Bills? Start Here',
     description: 'A practical guide to sorting through hospital bills, newborn charges, and insurance surprises after delivery.',
-    updatedAt: '2026-03-27',
+    updatedAt: '2026-12-02',
     sections: [
       {
         heading: 'Expect multiple separate bills',
-        body: 'After a delivery you will typically receive separate bills from the hospital, your OB, the anesthesiologist, the pediatrician, and possibly a neonatologist. Each provider bills independently. Keep a folder and log every bill as it arrives.',
+        body: 'After a delivery you will typically receive separate bills from the hospital, your OB, the anesthesiologist, the pediatrician, and possibly a neonatologist. Each provider bills independently, and bills for the baby are separate from bills for the mother, so expect two sets. Each bill should have a matching Explanation of Benefits from your insurer. Keep a folder and log every bill and EOB as it arrives, with the date of service, the provider name, the amount billed, and the amount the EOB says you owe. Before paying a provider bill, wait for the matching EOB and check that the two amounts agree.',
       },
       {
-        heading: 'Add your newborn to insurance within 30 days',
-        body: 'Most plans require enrollment within 30 days of birth to avoid coverage gaps. If you miss this window, NICU or pediatric claims may be denied entirely. Call your HR or insurer the week you return home.',
+        heading: 'Add your newborn to coverage before the deadline',
+        body: 'A birth opens a special enrollment period, but the window is short and depends on the kind of coverage. For an employer plan, the Department of Labor says you must notify the plan within 30 days of the birth; the child\'s coverage is then effective on the date of birth, and the plan may require the notice in writing. For Marketplace coverage, HealthCare.gov says to apply within 60 days after the birth, and coverage can start the day the baby was born. If you have Medicaid when you give birth, your newborn is automatically enrolled in Medicaid and remains eligible for at least a year. If the baby is not enrolled in time, claims for the baby\'s care, including any NICU stay, may not be covered. Contact your HR office, plan administrator, or the Marketplace in the first week, confirm the exact deadline, and ask for written confirmation that the baby was added.',
+      },
+      {
+        heading: 'Know what your plan has to cover',
+        body: 'HealthCare.gov lists maternity care and newborn care as essential health benefits, and says all Marketplace plans cover pregnancy and childbirth. The Department of Labor says many employer plans must also include benefits for pregnancy, childbirth, and newborn care. Under the Newborns\' and Mothers\' Health Protection Act, plans that provide maternity or newborn benefits generally must cover a hospital stay of at least 48 hours after a vaginal delivery or 96 hours after a cesarean section, unless the attending provider, in consultation with the mother, discharges earlier. Review your Summary of Benefits and Coverage to see your maternity and newborn benefits. If an EOB denies or reduces hospital days within those limits, ask the insurer to explain in writing how it applied the rule.',
       },
       {
         heading: 'Review for duplicate billing between mom and baby',
-        body: "Newborn charges are sometimes billed twice: once under the mother's policy and once under the baby's. Look for duplicate procedure codes, especially for nursery days, initial exams, and screenings.",
+        body: 'Charges for the baby can end up on the wrong account or appear twice: once under the mother\'s policy and once under the baby\'s. Compare the two sets of EOBs and look for the same service on the same date, especially nursery days, initial exams, and screenings. If you find one, ask the hospital billing office for an itemized bill for each patient and ask which claim is correct before you pay either.',
       },
       {
-        heading: 'NICU bills are negotiable',
-        body: 'NICU stays can generate bills in the tens of thousands. Hospitals often have charity care or financial assistance programs that are never proactively offered. Ask the billing office directly for all available programs and request an itemized statement before paying anything.',
+        heading: 'Ask about financial assistance before paying a large NICU bill',
+        body: 'A NICU stay can produce very large bills. Before paying or agreeing to a payment plan, request an itemized statement and ask the hospital billing office for its financial assistance policy and application. Tax-exempt nonprofit hospitals are required by IRS rules to have a written financial assistance policy, and eligibility rules differ from hospital to hospital. Apply even if you are not sure you qualify, and ask the billing office to hold the account while the application is reviewed. Get any hold confirmed in writing.',
       },
       {
-        heading: 'Dispute anesthesia charges if billed out-of-network',
-        body: 'Anesthesiologists are one of the most common sources of surprise out-of-network bills during in-network deliveries. Under the No Surprises Act, your insurer should process this at the in-network rate. File a dispute if yours did not.',
+        heading: 'Check anesthesia and neonatology claims processed out-of-network',
+        body: 'If you delivered at an in-network hospital, you may still see a claim from an out-of-network anesthesiologist or neonatologist. CMS says the No Surprises Act protects you from out-of-network charges for care related to a visit to an in-network hospital, and that providers of anesthesiology and neonatology services are not allowed to ask you to give up that protection by signing a notice and consent form. These protections apply to most private health insurance, including employer and Marketplace plans. If one of these claims was processed out-of-network, ask your insurer to review it under the No Surprises Act and to explain your cost sharing in writing.',
+      },
+      {
+        heading: 'Well-baby visits and newborn screenings',
+        body: 'HealthCare.gov says most health plans must cover a set of preventive services for children at no cost when an in-network provider delivers them. The list includes well-baby and well-child visits, immunizations, and newborn screenings such as hearing and blood screening. Coverage may vary and zero cost is not guaranteed in every case. If you are charged for a visit you expected to be preventive, ask the pediatrician\'s billing office how the visit was coded and ask your insurer why cost sharing applied.',
       },
     ],
     faq: [
       {
+        q: 'How long do I have to add my baby to my health plan?',
+        a: 'For an employer plan, the Department of Labor says you must notify the plan within 30 days of the birth. For Marketplace coverage, HealthCare.gov says to apply within 60 days. Confirm the exact deadline with your plan.',
+      },
+      {
+        q: 'Is my newborn covered by Medicaid automatically?',
+        a: 'HealthCare.gov says that if you have Medicaid when you give birth, your newborn is automatically enrolled in Medicaid coverage and remains eligible for at least a year.',
+      },
+      {
         q: 'What if the hospital and my insurer disagree on what is owed?',
-        a: 'Start with the insurer: get a written explanation of benefits with the denial reason code. Then contact the hospital billing office with that code and request a peer-to-peer review or corrected claim.',
+        a: 'Start with the insurer: get the Explanation of Benefits with the denial or adjustment reason code. Then contact the hospital billing office with that code and ask whether a corrected claim is needed. If the insurer denied the claim, use the appeal process and deadline in the denial notice.',
       },
       {
         q: 'Is a well-baby visit the same as a sick visit for billing?',
-        a: 'No. Well-baby visits are usually 100% covered as preventive care. If the pediatrician or biller adds a diagnosis code from that same visit, it can convert the claim to a non-preventive visit and trigger a copay. Ask the billing office to separate the charges.',
+        a: 'Not always. Well-baby visits are generally covered as preventive care at no cost when you use an in-network provider. If the visit also dealt with a specific problem, part of it may be billed as a regular office visit with cost sharing. Ask the billing office how the visit was coded.',
       },
     ],
   },
@@ -1033,33 +979,49 @@ export const guides = [
     category: 'Insurance Basics',
     title: 'In-Network vs. Out-of-Network: What It Actually Costs You',
     description: 'Understand why two visits to "different" doctors can leave you with wildly different bills.',
-    updatedAt: '2026-03-27',
+    updatedAt: '2026-12-02',
     sections: [
       {
         heading: 'What "in-network" means on your bill',
-        body: 'In-network providers have signed a contract with your insurer that sets maximum allowed rates. When you use one, your insurer applies the contracted discount before calculating your cost share. Out-of-network providers have no such contract — they can bill any amount, and your insurer may pay little or nothing.',
+        body: 'In-network providers have signed a contract with your insurer that sets the allowed amount for each service. When you use one, your insurer applies that contracted rate before calculating your cost share. Out-of-network providers have no such contract. They may bill more than your plan allows, and depending on your plan the insurer may pay a smaller share or nothing at all.',
+      },
+      {
+        heading: 'How your plan type changes out-of-network coverage',
+        body: 'How much out-of-network care costs depends on the type of plan. HealthCare.gov describes four common types. An Exclusive Provider Organization (EPO) covers services only if you use providers in the plan network, except in an emergency. A Health Maintenance Organization (HMO) usually limits coverage to providers who work for or contract with the HMO and generally will not cover out-of-network care except in an emergency. A Point of Service (POS) plan costs you less when you use network providers and requires a referral from your primary care doctor to see a specialist. A Preferred Provider Organization (PPO) also costs less in network, but lets you use out-of-network providers without a referral for an additional cost. Check your Summary of Benefits and Coverage to see which type you have and what it pays out-of-network.',
       },
       {
         heading: 'How to verify network status before an appointment',
-        body: 'Always verify directly with both the provider and your insurer. Provider directories on insurer websites are often outdated. Call your insurer before a procedure, get a reference number, and ask the provider to confirm they will bill under your plan.',
+        body: 'Verify directly with both the provider and your insurer, because provider directories can be out of date. Call your insurer before a procedure, get a reference number, and ask the provider to confirm they will bill under your plan. For a hospital procedure, ask separately about the facility, the surgeon, and the anesthesia group. CMS notes that a hospital may be in-network while a physician who treats you there is out-of-network.',
       },
       {
-        heading: 'The balance billing trap',
-        body: 'Balance billing is when an out-of-network provider bills you for the gap between what they charged and what your insurer paid. This is the main financial risk of OON care. In some states and for some services, balance billing is restricted or banned.',
+        heading: 'Balance billing, and where federal law limits it',
+        body: 'Balance billing is when an out-of-network provider bills you for the gap between what they charged and what your insurer paid. CMS says the No Surprises Act protects people with most types of private health insurance from unexpected out-of-network bills in three situations: emergency room visits, non-emergency care related to a visit to an in-network hospital, hospital outpatient department, or ambulatory surgical center, and air ambulance services. If your plan covers emergency care, you cannot be charged more than the in-network cost-sharing rate for emergency medical services. The protections do not apply in other settings, such as a doctor\'s office that is not a hospital outpatient department, or when you go to an out-of-network facility. Ground ambulance services are generally not covered, unless a state law has different rules.',
+      },
+      {
+        heading: 'Be careful with notice and consent forms',
+        body: 'If you are scheduled for out-of-network care, a provider may ask you to sign a notice and consent form. CMS says signing means you agree to get care out-of-network and give up your protections from unexpected out-of-network bills, and you will likely pay more. Signing is your choice. If you do not sign, the provider or facility may refuse to provide non-emergency care, and you may need to reschedule with a provider in your plan network. The form must be given separately from your other paperwork and must include an estimate of what the out-of-network care might cost. Providers of some services, including emergency medicine, anesthesiology, pathology, radiology, and neonatology, are not allowed to ask you to sign one.',
       },
       {
         heading: 'When out-of-network care is unavoidable',
-        body: 'Emergencies are the clearest case. Mental health and specialty care also involve frequent network gaps. If you must use an OON provider, request a single-case agreement — a temporary in-network exception that your insurer may grant for ongoing treatment.',
+        body: 'Emergencies are the clearest case. HealthCare.gov says that in a true emergency you should go straight to the hospital: insurers cannot require prior approval for emergency room services from a provider or hospital outside your plan network, and cannot charge you more for getting emergency room services at an out-of-network hospital. Network gaps also come up when no in-network provider offers the care you need. If you must use an out-of-network provider for planned care, ask your insurer about a single-case agreement, a temporary in-network exception that an insurer may grant for a specific provider and course of treatment.',
       },
       {
-        heading: 'How to dispute an OON charge after the fact',
-        body: 'Gather your EOB, the provider bill, and any proof that you attempted to find an in-network alternative. Submit a written appeal citing the network gap. Also check whether the No Surprises Act applies to your situation before negotiating directly.',
+        heading: 'If your provider leaves the network during treatment',
+        body: 'CMS says that with most types of health insurance you may be eligible for up to 90 days of care at in-network rates after your provider leaves the plan network if you are a continuing care patient. That includes patients who are undergoing treatment for a serious and complex illness, receiving institutional or inpatient care, scheduled for non-elective surgery, pregnant and undergoing treatment, or terminally ill. Ask your provider whether you fit the definition, and ask your insurer to confirm the in-network rate in writing.',
+      },
+      {
+        heading: 'How to dispute an out-of-network charge after the fact',
+        body: 'Gather your EOB, the provider bill, and any proof that you tried to find an in-network alternative. First ask your insurer whether the No Surprises Act applies to the service and how the claim was processed. If it does not apply and you had no in-network option, submit a written appeal that explains the network gap, and follow the deadline in your EOB or denial notice. If you believe a provider is not following the No Surprises Act, CMS takes complaints online and through the No Surprises Help Desk at 1-800-985-3059.',
       },
     ],
     faq: [
       {
-        q: 'Can my insurer retroactively change a provider to out-of-network?',
-        a: 'Yes, if the provider left the network after your referral but before treatment. If you had a referral in writing, appeal using that documentation and the date the referral was issued.',
+        q: 'What if my provider leaves my plan network during treatment?',
+        a: 'CMS says you may be eligible for up to 90 days of care at in-network rates if you are a continuing care patient, for example if you are pregnant and undergoing treatment, scheduled for non-elective surgery, or being treated for a serious and complex illness. Ask your provider and insurer whether you qualify.',
+      },
+      {
+        q: 'Does the No Surprises Act cover a visit to an out-of-network doctor\'s office?',
+        a: 'No. CMS says the protections for non-emergency care apply to care related to a visit to an in-network hospital, hospital outpatient department, or ambulatory surgical center. They do not apply in other settings such as a doctor\'s office, or when you go to an out-of-network facility.',
       },
       {
         q: 'Does my out-of-pocket maximum protect me from OON charges?',

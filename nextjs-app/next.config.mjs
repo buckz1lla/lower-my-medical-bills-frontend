@@ -75,6 +75,16 @@ const nextConfig = {
         destination: "/guides/denied-claim-after-prior-authorization",
         permanent: true,
       },
+      {
+        source: "/guides/deductible-copay-out-of-pocket-explained",
+        destination: "/guides/deductible-copay-coinsurance-out-of-pocket-max-difference",
+        permanent: true,
+      },
+      {
+        source: "/guides/surprise-out-of-network-bills",
+        destination: "/guides/balance-billing-explained-when-it-may-be-illegal",
+        permanent: true,
+      },
     ];
   },
   async headers() {

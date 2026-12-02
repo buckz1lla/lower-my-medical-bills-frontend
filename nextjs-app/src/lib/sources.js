@@ -99,6 +99,31 @@ export const SOURCES = {
     publisher: "U.S. Department of Health & Human Services",
     url: "https://www.hhs.gov/healthcare/index.html",
   },
+  hcgovPregnancy: {
+    label: "Health coverage if you're pregnant, plan to get pregnant, or recently gave birth",
+    publisher: "HealthCare.gov (CMS)",
+    url: "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/",
+  },
+  hcgovPreventiveChildren: {
+    label: "Preventive care benefits for children",
+    publisher: "HealthCare.gov (CMS)",
+    url: "https://www.healthcare.gov/preventive-care-children/",
+  },
+  hcgovPlanTypes: {
+    label: "Health insurance plan and network types: HMOs, PPOs, and more",
+    publisher: "HealthCare.gov (CMS)",
+    url: "https://www.healthcare.gov/choose-a-plan/plan-types/",
+  },
+  hcgovEmergencyCare: {
+    label: "Getting emergency care",
+    publisher: "HealthCare.gov (CMS)",
+    url: "https://www.healthcare.gov/using-marketplace-coverage/getting-emergency-care/",
+  },
+  dolLifeChanges: {
+    label: "Life changes require health choices",
+    publisher: "U.S. Department of Labor, Employee Benefits Security Administration",
+    url: "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/life-changes-require-health-choices",
+  },
 };
 
 // Maps each guide slug to the primary sources most relevant to its topic.
@@ -119,10 +144,8 @@ export const GUIDE_SOURCES = {
   "how-to-appeal-a-denied-insurance-claim": ["hcgovAppeals", "hcgovInternalAppeal", "hcgovExternalReview"],
   "what-is-an-eob-and-how-to-read-it": ["cmsMedicalBillRights", "hcgovAppeals"],
   "medical-bill-too-high-what-to-do": ["cmsMedicalBillRights", "irsCharitableHospitals", "cfpbDebtCollection"],
-  "surprise-out-of-network-bills": ["cmsNoSurprises", "cmsMedicalBillRights", "cmsNoSurprisesRules"],
-  "deductible-copay-out-of-pocket-explained": ["cmsMedicalBillRights", "hcgovAppeals"],
-  "baby-medical-bills-guide": ["cmsNoSurprises", "cmsMedicalBillRights"],
-  "in-network-vs-out-of-network-costs": ["cmsNoSurprises", "cmsMedicalBillRights"],
+  "baby-medical-bills-guide": ["hcgovPregnancy", "dolLifeChanges", "hcgovPreventiveChildren", "cmsInsuranceRights", "irs501rFinancialAssistance"],
+  "in-network-vs-out-of-network-costs": ["cmsInsuranceRights", "hcgovPlanTypes", "hcgovEmergencyCare", "cmsNoSurprisesComplaints"],
   "appeal-deadlines-internal-vs-external-review": ["hcgovInternalAppeal", "hcgovExternalReview", "hcgovAppeals"],
   "hospital-charity-care-financial-assistance-guide": ["irsCharitableHospitals", "irs501r", "cmsMedicalBillRights"],
   "single-case-agreement-network-gap-exception": ["hcgovAppeals", "cmsMedicalBillRights"],

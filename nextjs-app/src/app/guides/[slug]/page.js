@@ -20,14 +20,9 @@ const GUIDE_PATHWAYS = {
     "how-to-read-denial-codes-on-eob",
     "claim-denied-missing-information-how-to-fix",
   ],
-  "surprise-out-of-network-bills": [
-    "balance-billing-explained-when-it-may-be-illegal",
-    "out-of-network-er-bill-after-in-network-hospital",
-    "single-case-agreement-network-gap-exception",
-  ],
   "out-of-network-er-bill-after-in-network-hospital": [
-    "surprise-out-of-network-bills",
     "balance-billing-explained-when-it-may-be-illegal",
+    "er-bill-too-high-how-emergency-claims-should-be-processed",
     "medical-bill-sent-to-collections-while-disputing",
   ],
   "denied-claim-after-prior-authorization": [
@@ -57,7 +52,7 @@ const GUIDE_PATHWAYS = {
   ],
   "in-network-vs-out-of-network-costs": [
     "single-case-agreement-network-gap-exception",
-    "surprise-out-of-network-bills",
+    "out-of-network-er-bill-after-in-network-hospital",
     "balance-billing-explained-when-it-may-be-illegal",
   ],
 };
