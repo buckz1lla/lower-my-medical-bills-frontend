@@ -1,122 +1,5 @@
 export const guides = [
   {
-    slug: 'why-am-i-paying-after-deductible-met',
-    category: 'Understanding Bills',
-    title: 'Why Am I Still Paying After I Hit My Deductible?',
-    description: 'If your deductible is met but bills keep coming, use this checklist to spot processing issues fast.',
-    updatedAt: '2026-04-15',
-    sections: [
-      {
-        heading: 'Confirm deductible status for the exact claim date',
-        body: 'Check your insurer accumulator for the date of service, not just your current dashboard total. Claims can be processed out of order and may reflect an earlier deductible balance.',
-      },
-      {
-        heading: 'Separate deductible from coinsurance and copays',
-        body: 'Meeting your deductible does not eliminate coinsurance or copays. Verify whether your EOB patient responsibility is coming from coinsurance instead of deductible.',
-      },
-      {
-        heading: 'Check for out-of-network processing',
-        body: 'Out-of-network claims may use a separate deductible or may not count toward your in-network out-of-pocket maximum. Confirm network status line by line.',
-      },
-      {
-        heading: 'Look for non-covered or excluded services',
-        body: 'Plan exclusions can still create patient balances after deductible is met. Your EOB reason code should clearly indicate if the service was excluded.',
-      },
-      {
-        heading: 'Request reprocessing when accumulator math looks wrong',
-        body: 'If totals do not reconcile, ask member services for claim reprocessing and a written accumulator explanation. Keep reference numbers for every call.',
-      },
-    ],
-    faq: [
-      {
-        q: 'Can I still owe money after meeting my deductible?',
-        a: 'Yes. Coinsurance, copays, out-of-network rules, and non-covered services can still create balances.',
-      },
-      {
-        q: 'What is the fastest way to verify this?',
-        a: 'Compare the EOB cost-share fields to your plan accumulator and confirm network status for each claim line.',
-      },
-    ],
-  },
-  {
-    slug: 'out-of-pocket-maximum-not-applied-correctly',
-    category: 'Understanding Bills',
-    title: 'Out-of-Pocket Maximum Not Applied Correctly: What to Do',
-    description: 'Use this step-by-step process when your insurer should have covered more after you hit your OOP max.',
-    updatedAt: '2026-04-15',
-    sections: [
-      {
-        heading: 'Verify which costs count toward your OOP max',
-        body: 'Premiums and many non-covered services do not count. Confirm your plan document definitions before disputing claim totals.',
-      },
-      {
-        heading: 'Match claim dates to your accumulator timeline',
-        body: 'Out-of-pocket logic is date-sensitive. If older claims were processed late, newer claims may have been cost-shared incorrectly.',
-      },
-      {
-        heading: 'Check in-network versus out-of-network accumulators',
-        body: 'Many plans track separate OOP buckets. A claim processed out-of-network may bypass your in-network max entirely.',
-      },
-      {
-        heading: 'Request an accumulator correction review',
-        body: 'Ask your insurer for a formal accumulator audit and claim reprocessing. Request written confirmation of corrected totals.',
-      },
-      {
-        heading: 'Escalate with a structured appeal packet',
-        body: 'If correction is denied, file an appeal with EOBs, accumulator screenshots, and a timeline showing when the threshold was reached.',
-      },
-    ],
-    faq: [
-      {
-        q: 'How do I prove my OOP max was reached?',
-        a: 'Use insurer accumulator screenshots plus claim-level EOB dates and amounts in one chronological packet.',
-      },
-      {
-        q: 'Do pharmacy costs count toward medical OOP maximums?',
-        a: 'Sometimes. It depends on your plan design and whether medical and pharmacy benefits share accumulators.',
-      },
-    ],
-  },
-  {
-    slug: 'appeal-prior-authorization-denial',
-    category: 'Denials & Appeals',
-    title: 'How to Appeal a Prior Authorization Denial',
-    description: 'A practical template-driven process for overturning prior authorization denials faster.',
-    updatedAt: '2026-04-15',
-    sections: [
-      {
-        heading: 'Get the denial rationale and policy criteria',
-        body: 'Request the exact denial reason, policy citation, and utilization-review criteria used by the plan. This is the backbone of your appeal.',
-      },
-      {
-        heading: 'Collect provider evidence that maps to criteria',
-        body: 'Ask your clinician to address each criterion directly, including diagnosis severity, failed alternatives, and urgency.',
-      },
-      {
-        heading: 'Submit a structured first-level appeal',
-        body: 'Format your letter in sections that mirror insurer requirements. Reviewers resolve appeals faster when evidence is criterion-by-criterion.',
-      },
-      {
-        heading: 'Request expedited review for urgent care',
-        body: 'When delays can worsen outcomes, request expedited handling and ask your provider to document medical urgency clearly.',
-      },
-      {
-        heading: 'Escalate to external review when needed',
-        body: 'If internal appeals fail, file for external review with your complete packet and all insurer correspondence.',
-      },
-    ],
-    faq: [
-      {
-        q: 'What makes prior auth appeals successful?',
-        a: 'Evidence mapped line-by-line to insurer criteria is usually the highest-impact improvement.',
-      },
-      {
-        q: 'Can my provider submit the appeal for me?',
-        a: 'Yes, many offices do. You should still request copies and track deadlines yourself.',
-      },
-    ],
-  },
-  {
     slug: 'er-bill-too-high-how-emergency-claims-should-be-processed',
     category: 'ER & Surprise Bills',
     title: 'ER Bill Too High? How Emergency Claims Should Be Processed',
@@ -455,7 +338,7 @@ export const guides = [
     category: 'Understanding Bills',
     title: 'Deductible vs Copay vs Coinsurance vs Out-of-Pocket Max',
     description: 'A plain-English guide to the four cost-sharing terms that determine every medical bill you receive — and how to use them to verify you are being charged correctly.',
-    updatedAt: '2026-06-08',
+    updatedAt: '2026-12-02',
     sections: [
       {
         heading: 'Why these four terms determine almost every bill you receive',
@@ -485,6 +368,14 @@ export const guides = [
         heading: 'How errors in these fields appear on your EOB',
         body: 'The most common errors are: deductible applied when it should already be satisfied based on prior claims; coinsurance calculated on the billed amount rather than the allowed amount; copay applied twice for the same visit; and out-of-network cost-sharing applied to a service from an in-network provider. Each of these appears as a specific line on your EOB. Compare the patient-responsibility breakdown on your EOB to your plan document and to your current accumulator values in the member portal. Any discrepancy between what the EOB shows and what your plan terms say should be reported to member services with the claim ID and the specific field in question.',
       },
+              {
+                heading: 'Still getting bills after meeting your deductible? What to check',
+                body: 'Meeting your deductible does not end your cost-sharing, so a new bill is not automatically an error. Work through four checks. First, look up your deductible status for the date of service on the claim, not just the current total on your member dashboard: claims can be processed out of order, so a claim may reflect an earlier deductible balance. Second, check whether the patient responsibility on your EOB is coinsurance or a copay rather than deductible. Third, confirm network status line by line, because out-of-network claims may use a separate deductible. Fourth, look for non-covered or excluded services, which can still leave a balance after the deductible is met; the reason code on your EOB should show whether a service was excluded. If the totals still do not reconcile, ask member services to reprocess the claim and to send a written explanation of your accumulator, and keep the reference number for every call.',
+              },
+              {
+                heading: 'What to do if your out-of-pocket maximum was not applied',
+                body: 'If you believe you reached your out-of-pocket maximum but are still being charged cost-sharing, start by confirming which costs count toward it. Premiums and many non-covered services do not count, so check the definitions in your plan document before disputing claim totals. Next, match claim dates to your accumulator timeline. Out-of-pocket calculations are date-sensitive: if older claims were processed late, newer claims may have been cost-shared incorrectly. Then check whether the claim was processed in-network or out-of-network. Many plans track separate out-of-pocket totals, and a claim processed out-of-network may not count toward your in-network maximum at all. If the numbers still look wrong, ask your insurer for a formal accumulator audit and claim reprocessing, and request written confirmation of the corrected totals. If the insurer refuses to correct it, file an appeal that includes your EOBs, screenshots of your accumulator, and a timeline showing when you reached the threshold.',
+              },
     ],
     faq: [
       {
@@ -503,6 +394,18 @@ export const guides = [
         q: 'Where do I check my current deductible and OOPM progress?',
         a: 'Log into your insurer\'s member portal and look for a cost summary, benefits accumulator, or spending overview. This shows year-to-date totals for deductible applied, out-of-pocket paid, and remaining balance for each accumulator. Reconcile these against your EOBs if the totals look wrong.',
       },
+              {
+                q: 'Can I still owe money after meeting my deductible?',
+                a: 'Yes. Coinsurance, copays, out-of-network rules, and non-covered services can still create balances.',
+              },
+              {
+                q: 'How do I prove my out-of-pocket maximum was reached?',
+                a: 'Use insurer accumulator screenshots plus claim-level EOB dates and amounts in one chronological packet.',
+              },
+              {
+                q: 'Do pharmacy costs count toward a medical out-of-pocket maximum?',
+                a: 'Sometimes. It depends on your plan design and whether medical and pharmacy benefits share accumulators.',
+              },
     ],
   },
   {
@@ -650,8 +553,8 @@ export const guides = [
     slug: 'denied-claim-after-prior-authorization',
     category: 'Denials & Appeals',
     title: 'Denied Claim After Prior Authorization: What to Do Next',
-    description: 'A claim denial after you already received prior authorization is one of the most frustrating insurance situations — and one of the most winnable appeals. Here is how to challenge it quickly.',
-    updatedAt: '2026-06-08',
+    description: 'A claim denial after you already received prior authorization is one of the most frustrating insurance situations —     and one of the most winnable appeals. Here is how to challenge it quickly, plus what to do if the authorization request itself was denied.',
+        updatedAt: '2026-12-02',
     sections: [
       {
         heading: 'Why claims are denied even after prior authorization',
@@ -677,6 +580,10 @@ export const guides = [
         heading: 'Request a billing hold and escalate if deadlines approach',
         body: 'While your appeal is pending, ask the provider billing office for a hold on the account to prevent collections activity during the review period. If your appeal deadline is approaching and you have not received a decision, call member services to confirm the appeal is in the queue and ask for an expedited review if the billing timeline creates urgency. If the internal appeal is denied, file for external review immediately — authorization-related denials are frequently overturned at the external review stage when you can demonstrate that the insurer approved the service and then denied the claim for that same service.',
       },
+              {
+                heading: 'If the prior authorization request itself was denied',
+                body: 'A denied authorization request is a different situation from a denied claim: the plan has declined to approve the service in advance. Start by requesting the exact denial reason, the policy citation, and the utilization-review criteria the plan used. Then ask your clinician to address each criterion directly, including diagnosis severity, alternatives that were tried and failed, and urgency. Submit a first-level appeal organized in sections that mirror the insurer\'s requirements, with the evidence laid out criterion by criterion. If a delay could worsen your condition, request expedited review and ask your provider to document the medical urgency clearly. If internal appeals fail, file for external review with your complete packet and all insurer correspondence.',
+              },
     ],
     faq: [
       {
@@ -695,6 +602,10 @@ export const guides = [
         q: 'What if my provider submitted a different code than what was authorized?',
         a: 'Ask your provider to submit a corrected claim with the authorized code and a brief explanation note. If the clinical documentation supports the authorized code, this is typically the fastest resolution. If the provider insists the higher code was correct, the dispute shifts to a medical necessity question for a different appeal track.',
       },
+              {
+                q: 'Can my provider submit a prior authorization appeal for me?',
+                a: 'Yes, many offices do. You should still request copies and track deadlines yourself.',
+              },
     ],
   },
   {

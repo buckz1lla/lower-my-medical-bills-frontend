@@ -103,9 +103,6 @@ export const SOURCES = {
 
 // Maps each guide slug to the primary sources most relevant to its topic.
 export const GUIDE_SOURCES = {
-  "why-am-i-paying-after-deductible-met": ["cmsMedicalBillRights", "hcgovAppeals"],
-  "out-of-pocket-maximum-not-applied-correctly": ["cmsMedicalBillRights", "hcgovAppeals"],
-  "appeal-prior-authorization-denial": ["hcgovAppeals", "hcgovInternalAppeal", "hcgovExternalReview"],
   "er-bill-too-high-how-emergency-claims-should-be-processed": ["cmsInsuranceRights", "cmsNoSurprisesComplaints", "cmsNoSurprisesRules"],
   "balance-billing-explained-when-it-may-be-illegal": ["cmsInsuranceRights", "cmsNoSurprisesComplaints", "cmsNoSurprisesRules"],
   "medical-bill-sent-to-collections-while-disputing": ["cfpbDebtCollection", "cfpbDebtValidation", "cfpbCreditReportDisputes", "cfpbReplyCollector"],

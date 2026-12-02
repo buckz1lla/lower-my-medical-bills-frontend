@@ -30,7 +30,25 @@ const nextConfig = {
     root: rootDir,
   },
   async redirects() {
-    return [{ source: "/procedures/:path*", destination: "/fair-price", permanent: false }];
+    return [
+      { source: "/procedures/:path*", destination: "/fair-price", permanent: false },
+      // Short guides merged into the fuller guides that cover the same topic.
+      {
+        source: "/guides/why-am-i-paying-after-deductible-met",
+        destination: "/guides/deductible-copay-coinsurance-out-of-pocket-max-difference",
+        permanent: true,
+      },
+      {
+        source: "/guides/out-of-pocket-maximum-not-applied-correctly",
+        destination: "/guides/deductible-copay-coinsurance-out-of-pocket-max-difference",
+        permanent: true,
+      },
+      {
+        source: "/guides/appeal-prior-authorization-denial",
+        destination: "/guides/denied-claim-after-prior-authorization",
+        permanent: true,
+      },
+    ];
   },
   async headers() {
     return [
