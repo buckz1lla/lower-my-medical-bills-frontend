@@ -1060,8 +1060,6 @@ function ResultsContent() {
                       <div className="result-details-next">
                         <p>Severity: {opportunity.severity}</p>
                         <p>Difficulty: {opportunity.difficulty_level}</p>
-                        <p>Time estimate: {opportunity.time_estimate_days} day(s)</p>
-                        <p>Confidence: {Math.round((opportunity.confidence_score || 0) * 100)}%</p>
                         {opportunity.flag_reason ? <p>Why flagged: {opportunity.flag_reason}</p> : null}
                         {(opportunity.verification_steps || []).length > 0 ? (
                           <div className="result-details-list-next">
