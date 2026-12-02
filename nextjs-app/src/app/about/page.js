@@ -16,24 +16,27 @@ export default function AboutPage() {
 
         <div className="about-byline">
           <p>
-            <strong>Lower My Medical Bills is an independent educational resource.</strong> We build
+            <strong>Lower My Medical Bills is an independent educational resource.</strong>{" "}
+            We build
             plain-English tools and guides that help patients understand their Explanation of Benefits
             (EOB), spot common medical billing errors, and prepare stronger insurance appeals. Our
             guidance is researched and grounded in public, authoritative sources &mdash; not opinion
             &mdash; so you can approach billing and insurance conversations with more confidence.
           </p>
-          <p className="about-byline-meta">Last reviewed: April 2026</p>
+          <p className="about-byline-meta">Last updated: December 2026</p>
         </div>
 
         <h2>Who we are</h2>
         <p>
           Lower My Medical Bills is an independent, self-funded project &mdash; not a hospital,
-          insurer, law firm, or debt-collection company. We have no financial relationship with any
-          provider or health plan, so our guidance is written to serve the patient reading it, not to
-          steer you toward a particular company.
+          insurer, law firm, or debt-collection company. It is not funded by, or operated on behalf
+          of, any provider or health plan, so our guidance is written to serve the patient reading
+          it, not to steer you toward a particular company.
         </p>
         <p style={{ marginTop: "10px" }}>
-          Our work is organized and maintained by the Lower My Medical Bills editorial team. Rather
+          The site is built and maintained by one person who has worked in the health insurance
+          industry for 20 years. It is not run by an attorney, a clinician or a professional medical
+          biller. Rather
           than publishing opinions, we translate the rules that already govern medical billing and
           claims into plain-English steps. Every guide is built from public, primary sources &mdash;
           including CMS billing guidance, the AMA CPT code set, NUBC and NUCC claim-form instructions,
@@ -152,9 +155,9 @@ export default function AboutPage() {
         <p>
           Billing error patterns are grounded in publicly available references including CMS billing
           guidelines, the AMA CPT code set, NUBC and NUCC claim form instructions, and published
-          insurer processing manuals. The denial code library references the standard X12 835
-          transaction set (CARCs and RARCs). This guidance is compiled and maintained by the Lower My
-          Medical Bills editorial team and updated periodically as billing rules and patterns evolve.
+          insurer processing manuals. Denial code explanations reference the standard X12 835
+          transaction set (CARCs and RARCs). This guidance is compiled and maintained by Lower My
+          Medical Bills and updated as billing rules and patterns change.
         </p>
 
         <div className="about-cta-block">

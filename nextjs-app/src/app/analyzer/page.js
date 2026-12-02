@@ -10,7 +10,6 @@ const ALLOWED_TYPES = new Set([
   "image/jpeg",
   "image/png",
   "text/csv",
-  "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
 ]);
 
 const trackEvent = async (event, data = {}) => {
@@ -106,7 +105,7 @@ export default function AnalyzerPage() {
     }
 
     if (!ALLOWED_TYPES.has(selectedFile.type)) {
-      setError("Please upload a PDF, image (JPG/PNG), or spreadsheet (CSV/XLSX)");
+      setError("Please upload a PDF, image (JPG/PNG), or CSV file");
       setFile(null);
       return;
     }
@@ -128,7 +127,6 @@ export default function AnalyzerPage() {
 
     try {
       await trackEvent("upload_started", {
-        file_name: file.name,
         file_type: file.type,
         file_size: file.size,
       });
@@ -156,7 +154,6 @@ export default function AnalyzerPage() {
 
       await trackEvent("upload_completed", {
         analysisId: payload.analysis_id,
-        file_name: file.name,
         file_type: file.type,
       });
 
@@ -230,7 +227,7 @@ export default function AnalyzerPage() {
             <span className="trust-strip-icon">📎</span>
             <div>
               <strong>What files work?</strong>
-              <span>PDF, photo of your EOB (JPG/PNG), CSV, or XLSX — up to ~10 MB</span>
+              <span>PDF, photo of your EOB (JPG/PNG), or CSV — up to ~10 MB</span>
             </div>
           </div>
           <div className="trust-strip-item">
@@ -276,14 +273,14 @@ export default function AnalyzerPage() {
               id="eob-file"
               type="file"
               className="hidden-file-input"
-              accept=".pdf,.jpg,.jpeg,.png,.csv,.xlsx"
+              accept=".pdf,.jpg,.jpeg,.png,.csv"
               onChange={(event) => validateAndSetFile(event.target.files?.[0])}
             />
             <span className="file-drop-icon">📄</span>
             <span className="file-drop-title">
               {file ? `Selected: ${file.name}` : "Drop your file here or click to upload"}
             </span>
-            <span className="file-drop-hint">PDF, photo of your EOB (JPG/PNG), or Spreadsheet (CSV/XLSX)</span>
+            <span className="file-drop-hint">PDF, photo of your EOB (JPG/PNG), or CSV</span>
           </label>
 
           <button

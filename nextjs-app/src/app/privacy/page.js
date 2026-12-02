@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export const metadata = {
   title: "Privacy Policy | Lower My Medical Bills",
   description: "How Lower My Medical Bills handles uploaded documents and usage data.",
@@ -39,11 +41,45 @@ export default function PrivacyPage() {
           tied to the file fingerprint described above, not to the contents of your document.
         </p>
 
+        <h2>Email addresses</h2>
+        <p>
+          You do not need to give an email address to use the analyzer. If you enter one on a
+          results page to get reminders, we store it with a reference to that analysis and its
+          estimated savings total. If you buy the toolkit, the email address you give at checkout
+          is held with the payment record so that your access can be restored. To have your email
+          address removed, <Link href="/contact">contact us</Link>.
+        </p>
+
+        <h2>Cookies, analytics and advertising</h2>
+        <ul>
+          <li>
+            <strong>Google Analytics.</strong> We use Google Analytics to see how many people visit
+            and which pages they read. It sets cookies and collects information such as your
+            device, browser and approximate location.
+          </li>
+          <li>
+            <strong>Our own usage events.</strong> We record events such as an upload starting, a
+            results page being viewed or a checkout starting. An event can include a random
+            analysis ID, the file type and size, the number and type of flagged items, the
+            estimated savings total and your browser type. It does not include your file, its name
+            or the amounts and services on your claims.
+          </li>
+          <li>
+            <strong>Advertising.</strong> Guides and information pages may show ads from Google
+            AdSense. Google and its partners use cookies to serve ads based on your visits to this
+            and other websites. You can turn off personalized ads in{" "}
+            <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">
+              Google&rsquo;s Ads Settings
+            </a>
+            . Ads are not loaded on the analyzer or on results pages.
+          </li>
+        </ul>
+
         <h2>Your control</h2>
         <p>
           You can remove your analysis at any time, and anything you do not delete is purged
-          automatically within 24 hours. For any additional privacy request or question,
-          contact us through the support channel listed on the live site.
+          automatically within 24 hours. For any additional privacy request or question, use the{" "}
+          <Link href="/contact">contact page</Link>.
         </p>
       </section>
     </main>

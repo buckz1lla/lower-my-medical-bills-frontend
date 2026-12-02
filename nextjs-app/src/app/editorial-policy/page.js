@@ -19,6 +19,14 @@ export default function EditorialPolicyPage() {
           easier to follow without overstating legal or financial outcomes.
         </p>
 
+        <h2>Who is behind the site</h2>
+        <p>
+          Lower My Medical Bills is built and maintained by one person who has worked in the health
+          insurance industry for 20 years. The site is not run by an attorney, a clinician or a
+          professional medical biller, so the guides stay close to what official sources say. See{" "}
+          <Link href="/about">About</Link> for more.
+        </p>
+
         <h2>How content is created</h2>
         <ul>
           <li>Topics are selected from recurring patient billing and denial scenarios.</li>
@@ -32,12 +40,41 @@ export default function EditorialPolicyPage() {
           insurer documentation, and standard claim-processing references. Background sources are
           used only when they improve clarity and do not contradict primary materials.
         </p>
+        <p>
+          Each guide lists the sources it relies on at the bottom of the page, and the full list is
+          on the <Link href="/sources">Sources</Link> page.
+        </p>
+
+        <h2>Dates on guides</h2>
+        <p>
+          The date shown on a guide is the date its content was last changed. It is not refreshed
+          automatically, so an older date means the guide has not been edited since then.
+        </p>
 
         <h2>Updates and corrections</h2>
         <p>
-          We review high-traffic pages on a recurring schedule and update guidance when regulations,
-          insurer practices, or appeal timelines materially change. If a page is revised, its updated
-          date is refreshed in the guide metadata.
+          Guides are revised when we learn that a rule, deadline or source has changed, or when a
+          reader reports a mistake. When a guide is revised, its date is updated.
+        </p>
+        <p>
+          To report an error, use the <Link href="/contact">contact page</Link>. Include the page
+          address and, if you can, a link to an official source. Confirmed errors are corrected in
+          the guide itself.
+        </p>
+
+        <h2>Money and independence</h2>
+        <p>
+          No one pays to be mentioned in a guide, and we do not publish sponsored guides. How the
+          site is funded, including advertising and any affiliate links, is explained in the{" "}
+          <Link href="/affiliate-disclosure">Affiliate Disclosure</Link>.
+        </p>
+
+        <h2>Guides and the analyzer are separate</h2>
+        <p>
+          The guides are written content. The EOB analyzer is an automated tool that applies
+          pattern-based rules to a document you upload. Its limits are described on the{" "}
+          <Link href="/analyzer">analyzer page</Link> and in the{" "}
+          <Link href="/disclaimer">Disclaimer</Link>.
         </p>
 
         <h2>Limits of content</h2>

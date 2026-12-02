@@ -1,3 +1,5 @@
+import AnalyzerDetails from "./AnalyzerDetails";
+
 export const metadata = {
   title: "EOB Analyzer - Upload Your Explanation of Benefits | Lower My Medical Bills",
   description:
@@ -15,5 +17,10 @@ export const metadata = {
 };
 
 export default function AnalyzerLayout({ children }) {
-  return children;
+  return (
+    <>
+      {children}
+      <AnalyzerDetails />
+    </>
+  );
 }

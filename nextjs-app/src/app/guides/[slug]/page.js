@@ -31,7 +31,7 @@ const GUIDE_PATHWAYS = {
     "medical-bill-sent-to-collections-while-disputing",
   ],
   "denied-claim-after-prior-authorization": [
-    "appeal-prior-authorization-denial",
+    "how-to-appeal-a-denied-insurance-claim",
     "claim-denied-medical-necessity-appeal-guide",
     "appeal-deadlines-internal-vs-external-review",
   ],
@@ -211,10 +211,11 @@ export default async function GuideArticlePage({ params }) {
           <div className="guide-authorship">
             <span className="guide-badge">Fact-Checked Guide</span>
             <span className="guide-attribution">
-              Researched and reviewed by the{" "}
+              Published by{" "}
               <Link href="/about" className="guide-author-link">
-                Lower My Medical Bills editorial team
+                Lower My Medical Bills
               </Link>
+              , run by someone who has worked in the health insurance industry for 20 years
             </span>
           </div>
           <div className="guide-dates">
