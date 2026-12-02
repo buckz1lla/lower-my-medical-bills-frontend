@@ -3,6 +3,33 @@ import { fileURLToPath } from "node:url";
 
 const rootDir = dirname(fileURLToPath(import.meta.url));
 
+// Google Analytics and AdSense need these hosts; without them the browser blocks
+// analytics requests and ad frames. Lists follow Google's published CSP guidance.
+const googleScriptHosts = [
+  "https://www.googletagmanager.com",
+  "https://*.googlesyndication.com",
+  "https://*.adtrafficquality.google",
+  "https://www.googletagservices.com",
+  "https://fundingchoicesmessages.google.com",
+].join(" ");
+
+const googleConnectHosts = [
+  "https://www.googletagmanager.com",
+  "https://*.google-analytics.com",
+  "https://*.google.com",
+  "https://*.g.doubleclick.net",
+  "https://*.googlesyndication.com",
+  "https://*.adtrafficquality.google",
+].join(" ");
+
+const googleFrameHosts = [
+  "https://www.googletagmanager.com",
+  "https://*.doubleclick.net",
+  "https://*.googlesyndication.com",
+  "https://*.adtrafficquality.google",
+  "https://www.google.com",
+].join(" ");
+
 const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "X-Frame-Options", value: "DENY" },
@@ -12,12 +39,12 @@ const securityHeaders = [
     key: "Content-Security-Policy",
     value: [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://www.googletagmanager.com",
+      `script-src 'self' 'unsafe-inline' ${googleScriptHosts}`,
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com",
       "img-src 'self' data: https:",
-      "connect-src 'self' https://api.lowermymedicalbills.com",
-      "frame-src https://googleads.g.doubleclick.net",
+      `connect-src 'self' https://api.lowermymedicalbills.com ${googleConnectHosts}`,
+      `frame-src ${googleFrameHosts}`,
       "object-src 'none'",
       "base-uri 'self'",
     ].join("; "),
