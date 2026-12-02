@@ -8,6 +8,14 @@ import { getAffiliateLink } from "@/lib/affiliateLinks";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "";
 const SHOW_PARSER_DEBUG = process.env.NEXT_PUBLIC_SHOW_PARSER_DEBUG === "true";
+
+// Shown above the results when the file was read by a method that can misread it.
+const READ_NOTICES = {
+  ocr_tesseract:
+    "This photo was read with text recognition, which can misread numbers. Check every amount against your EOB before you act.",
+  pdf_text_heuristic: "Check these amounts against your EOB before you act. Some PDF layouts are read less reliably than others.",
+  text_heuristic: "Check these amounts against your EOB before you act. This file format is read on a best-effort basis.",
+};
 const PRICE_EXPERIMENT_ENABLED = process.env.NEXT_PUBLIC_ENABLE_PRICE_EXPERIMENT === "true";
 const PRICE_CONTROL_CENTS = Number(process.env.NEXT_PUBLIC_PRICE_CONTROL_CENTS || 299);
 const PRICE_TEST_CENTS = Number(process.env.NEXT_PUBLIC_PRICE_TEST_CENTS || 499);
@@ -757,6 +765,10 @@ function ResultsContent() {
   const parserWarning = analysis?.key_metrics?.parser_warning || "";
   const analysisMode = analysis?.key_metrics?.analysis_mode || "live";
   const isPaid = paymentStatus === "paid" || hasDownloadedPackage;
+  const isUnreadable = parserSource === "unparsed_placeholder";
+  const readNotice = isUnreadable
+    ? "We could not read the claim details in this file, so the review below is not based on your document. Upload a clearer copy to get a real review."
+    : READ_NOTICES[parserSource] || "";
   const claimsById = new Map((claims || []).map((claim) => [claim.claim_id, claim]));
   const actionAppealsGuideLink = getAffiliateLink("appealsGuide", "results-actions");
 
@@ -842,6 +854,32 @@ function ResultsContent() {
     return null;
   }
 
+  // Never show a paywall for a file that could not be read.
+  if (isUnreadable && !isPaid) {
+    return (
+      <main className="content-page">
+        <section className="results-error-card">
+          <h1>We could not read this file</h1>
+          <p>
+            No claim details could be read from <strong>{analysis.file_name}</strong>, so there is
+            nothing to review yet. You have not been charged.
+          </p>
+          <p>These usually work:</p>
+          <ul>
+            <li>A PDF downloaded from your insurer&rsquo;s member portal, rather than a scan.</li>
+            <li>A flat, well-lit photo that shows the whole page.</li>
+            <li>A CSV export of your claims.</li>
+          </ul>
+          <p>
+            <Link href="/analyzer" className="btn-primary">
+              Try another upload
+            </Link>
+          </p>
+        </section>
+      </main>
+    );
+  }
+
   return (
     <main className="content-page results-page-next">
       <section className="content-card results-shell-next">
@@ -851,6 +889,12 @@ function ResultsContent() {
         </h1>
         <p>File: {analysis.file_name}</p>
       </section>
+
+      {readNotice ? (
+        <p className="results-read-notice" role="status">
+          {readNotice}
+        </p>
+      ) : null}
 
       <div className={`unlock-banner-next ${isPaid ? "unlock-banner-next-paid" : "unlock-banner-next-unpaid"}`}>
         <span>{isPaid ? "Unlock confirmed: your appeal templates are ready below." : "Templates are locked until checkout is completed."}</span>
