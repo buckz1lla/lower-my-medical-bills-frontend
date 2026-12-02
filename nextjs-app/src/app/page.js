@@ -346,10 +346,10 @@ export default function Home() {
             <p>Copy-ready templates for appeal letters, billing calls, and dispute follow-ups.</p>
             <span className="home-resource-cta">Get the templates →</span>
           </Link>
-          <Link href="/guides/how-to-read-denial-codes-on-eob" className="home-resource-card">
-            <h3>How to Read Denial Codes</h3>
-            <p>Where denial codes appear on your EOB and how to act on the most common ones.</p>
-            <span className="home-resource-cta">Read the guide →</span>
+          <Link href="/denial-codes" className="home-resource-card">
+            <h3>Denial Code Library</h3>
+            <p>Look up a code from your EOB to see what it means and what to do next.</p>
+            <span className="home-resource-cta">Look up a code →</span>
           </Link>
           <Link href="/guides/medical-bill-too-high-what-to-do" className="home-resource-card">
             <h3>Medical Bill Too High?</h3>

@@ -1,73 +1,137 @@
-// Hand-written, group-specific guidance for denial / adjustment codes.
-// Goal: give each denial-code page substantive, genuinely useful context about
-// how to respond to that *class* of adjustment — grounded in real U.S. billing,
-// appeal, and patient-protection rules (ACA internal/external appeal rights,
-// the No Surprises Act, nonprofit-hospital charity care obligations, etc.).
-// No fabricated statistics or dollar figures.
+// Topic-level guidance shown on each denial code page.
+// Group names must match the "group" values in src/data/denial_codes.json.
+// Keep this to what official sources support: no statistics, no promised outcomes.
+
+export const GROUP_CODE_NOTE =
+  "The two letters in front of a reason code are the group code. They generally show who is responsible for the adjusted amount: CO (contractual obligation) is an adjustment under the provider's agreement with the plan, PR (patient responsibility) is an amount assigned to you, OA is another type of adjustment, and PI is a reduction started by the payer. The same reason code can appear with different group codes, so read the two together.";
 
 const GROUP_GUIDANCE = {
-  "Contractual Obligation": {
-    heading: "How to handle a contractual-obligation adjustment",
+  "Your Share of the Cost": {
+    heading: "How to check your share of the cost",
     intro:
-      "Contractual Obligation (CO) codes describe the part of a claim that is governed by the contract between your insurer and the provider. In most cases the adjustment itself is legitimate — it reflects the agreed network discount, your deductible, your coinsurance, or your copay. The money you should focus on is the patient-responsibility line, because that is the amount you can actually verify, dispute, or have reprocessed.",
+      "These codes show the parts of a claim that your plan assigns to you: deductible, coinsurance and copay. They are usually correct, but they depend on your plan's record of what you have already paid this year.",
     points: [
       {
-        title: "Confirm the math against your plan documents",
-        body: "Pull your Summary of Benefits and Coverage and your member-portal accumulators. Check that the allowed amount matches the in-network contracted rate and that your deductible, coinsurance, or copay was applied at the correct stage. A surprising number of patient-responsibility errors come from accumulators that didn't update after a prior claim.",
+        title: "Compare the amount with your accumulator",
+        body: "Your insurer's member portal shows how much of your deductible and out-of-pocket maximum you have met. Check that those figures agree with your EOBs, and ask for the claim to be reprocessed if they do not.",
       },
       {
-        title: "Check whether your out-of-pocket maximum was reached",
-        body: "Once you hit your annual out-of-pocket maximum, your coinsurance and copays for covered, in-network services should drop to $0. If an EOB still shows patient responsibility after you've met that limit, call member services and ask for the claim to be reprocessed against your accumulator.",
-      },
-      {
-        title: "Make sure the service was coded the way it actually happened",
-        body: "A visit coded as a higher-complexity level, or a preventive screening miscoded as a diagnostic (sick) visit, can shift cost onto you. Request an itemized bill, compare the CPT codes to what you actually received, and ask the provider's billing office to correct and rebill any mismatch before you pay.",
+        title: "Check how the claim was processed",
+        body: "Cost sharing is usually higher out-of-network. If you used an in-network provider, confirm the claim was processed in-network.",
       },
     ],
     appeal:
-      "If you believe a contractual adjustment was applied incorrectly — wrong network status, wrong accumulator, or a coding error — start with the provider's billing office for coding issues and your insurer's member services for benefit-application issues. If they disagree, you have the right under the Affordable Care Act to a formal internal appeal, and if that's denied, an independent external review.",
+      "If you think the amount is wrong, call member services with the claim number. If that does not resolve it, use the appeal process described in your EOB or plan documents.",
   },
-  "Non-Covered": {
-    heading: "How to handle a non-covered or denied service",
+  "Billing Errors and Missing Information": {
+    heading: "How to handle a billing error or missing information",
     intro:
-      "Non-covered codes mean the insurer is declining to pay — either because the plan excludes the service, because medical necessity wasn't established, or because a requirement like prior authorization or timely filing wasn't met. These are the adjustments most worth contesting, because a denial is not the final word: a large share of denials are overturned on appeal when the patient or provider supplies the right documentation.",
+      "These codes mean the insurer could not process the claim as submitted because something on it was missing, inconsistent or late. They describe a problem with the claim, not a decision that your plan does not cover the care.",
     points: [
       {
-        title: "Find the exact reason for the denial in writing",
-        body: "\"Not covered\" is a category, not an explanation. Call your insurer and ask specifically why: Is the service excluded from your plan? Was it deemed not medically necessary? Was prior authorization missing? Was the claim filed late by the provider? The precise reason determines who fixes it and how.",
+        title: "Start with the provider's billing office",
+        body: "Most of these problems are fixed when the provider corrects and resubmits the claim. Ask what was wrong, when the corrected claim will be sent, and for a reference number.",
       },
       {
-        title: "Decide whether it's the provider's error or a true plan exclusion",
-        body: "If the problem is a missing prior authorization, a coding error, or late filing, that is usually the provider's responsibility — and in many states they cannot bill you for their own administrative mistakes. If the service is genuinely excluded from your plan, your path is an appeal or financial assistance, not a billing correction.",
+        title: "Look for a remark code",
+        body: "A remark code on the same line often says exactly what is missing or inconsistent.",
       },
       {
-        title: "Gather support for medical necessity before you appeal",
-        body: "When a denial is based on medical necessity, ask your treating physician for a letter of medical necessity and the clinical notes that justify the service. Insurers overturn a meaningful portion of these denials once the supporting documentation is in front of a reviewer.",
+        title: "Ask what you owe in the meantime",
+        body: "Before paying a bill for a claim that carries one of these codes, ask your insurer whether the amount is your responsibility.",
       },
     ],
     appeal:
-      "You have a federally protected right to appeal a denial. Request the insurer's full reason and your plan's appeal deadline in writing, then file an internal appeal with your supporting documents. If the internal appeal is denied, you can request an independent external review — a reviewer with no financial stake in the outcome. If the service was an emergency or from an out-of-network provider at an in-network facility, the federal No Surprises Act may also protect you from balance billing.",
+      "If the provider resubmits and the insurer still denies the claim, the denial notice explains how to appeal and by when.",
   },
-  Remark: {
-    heading: "How to use a remark code on your EOB",
+  "Eligibility and Other Insurance": {
+    heading: "How to sort out eligibility and other insurance",
     intro:
-      "Remittance Advice Remark Codes (RARC) don't usually create a charge on their own. Instead they add context to an accompanying adjustment code — explaining why a claim was reduced, what additional information is needed, or what action the provider or patient must take. Read a remark code as a clue: it tells you what to ask about and where the real issue lives.",
+      "These codes mean the insurer believes it is not responsible for the claim, either because of your coverage dates or enrollment, or because another insurer should pay first.",
     points: [
       {
-        title: "Pair the remark with its adjustment code",
-        body: "A remark code almost always travels alongside a CARC adjustment. Look at the two together on your EOB — the adjustment tells you the dollar impact, and the remark tells you the underlying reason. Resolving the issue means addressing the adjustment, using the remark as your guide.",
+        title: "Confirm your coverage dates and enrollment",
+        body: "Ask the insurer for the effective and end dates it has on file and compare them with the date of service.",
       },
       {
-        title: "Act quickly when a remark requests information",
-        body: "Some remark codes signal that the insurer needs additional records, an itemized bill, or proof of timely filing before they'll pay. These often carry deadlines. If the request is the provider's to fulfill, follow up with their billing office; if it's yours, send what's asked for promptly so the claim can be reprocessed.",
-      },
-      {
-        title: "Keep a written record of every follow-up",
-        body: "Because remark codes frequently kick off a back-and-forth between you, the provider, and the insurer, write down dates, names, and reference numbers for every call. That record is what makes a later appeal credible if the claim isn't resolved in your favor.",
+        title: "Tell every insurer about your other coverage",
+        body: "When more than one policy could apply, each insurer needs to know which pays first. Answer any questionnaire the insurer sends, and give the second insurer the first insurer's EOB.",
       },
     ],
     appeal:
-      "If a remark code points to a reduced or denied payment that you believe is wrong, treat it the same way you'd treat the adjustment it accompanies: request a written explanation, supply any information the insurer asked for, and file a formal internal appeal if the issue isn't resolved. Your ACA appeal rights — internal review and then independent external review — apply here too.",
+      "If the insurer's records are wrong and it will not correct them, use the appeal process in your denial notice. For a job-based plan, your employer's benefits office can help with enrollment errors.",
+  },
+  "Coverage Limits and Medical Necessity": {
+    heading: "How to respond to a coverage or medical necessity denial",
+    intro:
+      "These codes mean the insurer made a decision about coverage: the plan excludes or limits the service, or the insurer decided it was not medically necessary or appropriate.",
+    points: [
+      {
+        title: "Get the reason and the criteria in writing",
+        body: "Ask which plan provision or clinical policy the insurer relied on. You need that to answer it in an appeal.",
+      },
+      {
+        title: "Ask your doctor for support",
+        body: "For decisions about medical necessity, a letter from your treating physician and the relevant records are the core of an appeal.",
+      },
+      {
+        title: "Know the two stages of appeal",
+        body: "HealthCare.gov describes an internal appeal to the insurer, followed for certain denials by an external review carried out by an independent third party.",
+      },
+    ],
+    appeal:
+      "Use the deadline in your denial notice. If the care is urgent, ask about expedited review.",
+  },
+  "Authorization, Referrals and Network": {
+    heading: "How to handle an authorization, referral or network denial",
+    intro:
+      "These codes mean a plan requirement was not met before the service: prior authorization, a referral, or use of a network provider.",
+    points: [
+      {
+        title: "Find out what was on file",
+        body: "Ask the provider for any authorization or referral number and whether it was on the claim. Ask the insurer what it has on record.",
+      },
+      {
+        title: "Check whether surprise-billing protections apply",
+        body: "For emergency care, and for care related to a visit to an in-network hospital or surgery center, the No Surprises Act can limit what you owe when a provider was out-of-network.",
+      },
+    ],
+    appeal:
+      "If the requirement was met, or could not reasonably have been met, appeal by the deadline in your denial notice and include the records that show it.",
+  },
+  "Payment Rules and Bundling": {
+    heading: "How to read a payment-rule adjustment",
+    intro:
+      "These codes describe how the insurer calculated payment under its rules and its contract with the provider: allowed amounts, bundling, multiple-procedure reductions and similar adjustments. Many of them do not change what you owe.",
+    points: [
+      {
+        title: "Look at patient responsibility first",
+        body: "The patient responsibility line on the EOB, not the size of the adjustment, shows what the plan says you owe.",
+      },
+      {
+        title: "Compare the provider's bill with the EOB",
+        body: "If the provider bills you more than the EOB's patient responsibility, ask both the provider and the insurer to explain the difference before you pay.",
+      },
+    ],
+    appeal:
+      "If a payment rule was applied to a service that was separate and distinct, the provider can ask the insurer to reconsider with documentation.",
+  },
+  "Remark Codes": {
+    heading: "How to use a remark code",
+    intro:
+      "Remark codes add detail to an adjustment code on the same claim. They explain why a payment was changed, what information is needed, or what rights you have. Remarks that begin with the word Alert are informational.",
+    points: [
+      {
+        title: "Read it with the adjustment code",
+        body: "The adjustment code shows the dollar effect, and the remark gives the reason behind it. Resolving the issue means dealing with the adjustment, using the remark as a guide.",
+      },
+      {
+        title: "Act on requests for information",
+        body: "Some remark codes mean the insurer is waiting for records or answers from you or the provider. Find out who needs to respond and by when.",
+      },
+    ],
+    appeal:
+      "If the remark points to a denial you disagree with, appeal the underlying decision using the instructions in your notice.",
   },
 };
 

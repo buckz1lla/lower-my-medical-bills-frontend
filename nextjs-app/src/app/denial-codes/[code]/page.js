@@ -4,12 +4,13 @@ import {
   getAllSlugs,
   getCodeBySlug,
   getRelatedCodes,
-  isKnownCodeSlug,
   toSlug,
+  OFFICIAL_LISTS,
 } from "@/lib/denialCodes";
+import { getDenialGuidance, GROUP_CODE_NOTE } from "@/lib/denialCodeGuidance";
 
 export async function generateStaticParams() {
-  return getAllSlugs();
+  return getAllSlugs().map(({ slug }) => ({ code: slug }));
 }
 
 export async function generateMetadata({ params }) {
@@ -38,25 +39,11 @@ export async function generateMetadata({ params }) {
 export default async function DenialCodePage({ params }) {
   const { code: slug } = await params;
   const entry = getCodeBySlug(slug);
-  if (!entry) {
-    if (!isKnownCodeSlug(slug)) notFound();
-    return (
-      <main className="content-page">
-        <section className="content-card">
-          <h1>Code explanation under review</h1>
-          <p>We are checking this explanation for accuracy. For the official meaning, consult the X12 lists:</p>
-          <ul>
-            <li><a href="https://x12.org/codes/claim-adjustment-reason-codes">Claim adjustment reason codes</a></li>
-            <li><a href="https://x12.org/codes/remittance-advice-remark-codes">Remittance advice remark codes</a></li>
-          </ul>
-          <p>Ask your insurer or provider how the code applies to your claim.</p>
-          <Link href="/denial-codes">Return to the code library</Link>
-        </section>
-      </main>
-    );
-  }
+  if (!entry) notFound();
 
   const relatedCodes = getRelatedCodes(entry.code);
+  const guidance = getDenialGuidance(entry.group);
+  const typeName = entry.type === "CARC" ? "claim adjustment reason codes" : "remittance advice remark codes";
 
   // FAQPage JSON-LD — action steps as Q&A
   const jsonLd = {
@@ -119,7 +106,15 @@ export default async function DenialCodePage({ params }) {
             <section className="dc-detail-section">
               <h2>What this means for your claim</h2>
               <p>{entry.what_it_means}</p>
-              <p><a href="https://x12.org/codes/claim-adjustment-reason-codes">Source: X12 claim adjustment reason codes</a></p>
+              <p>
+                This is our own plain-English explanation. The official wording is maintained by
+                X12; see the{" "}
+                <a href={OFFICIAL_LISTS[entry.type]} target="_blank" rel="noopener noreferrer">
+                  official list of {typeName}
+                </a>
+                .
+              </p>
+              {entry.type === "CARC" ? <p>{GROUP_CODE_NOTE}</p> : null}
             </section>
 
             <section className="dc-detail-section dc-action-section">
@@ -133,6 +128,23 @@ export default async function DenialCodePage({ params }) {
                 ))}
               </ol>
             </section>
+
+            {guidance && (
+              <section className="dc-detail-section dc-guidance-section">
+                <h2>{guidance.heading}</h2>
+                <p>{guidance.intro}</p>
+                <div className="dc-guidance-points">
+                  {guidance.points.map((pt) => (
+                    <div className="dc-guidance-point" key={pt.title}>
+                      <h3>{pt.title}</h3>
+                      <p>{pt.body}</p>
+                    </div>
+                  ))}
+                </div>
+                <h3>If you disagree</h3>
+                <p>{guidance.appeal}</p>
+              </section>
+            )}
 
             {entry.related_guides && entry.related_guides.length > 0 && (
               <section className="dc-detail-section dc-related-guides-section">

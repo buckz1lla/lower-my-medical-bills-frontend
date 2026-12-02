@@ -2,8 +2,8 @@
   {
     "code": "1",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Deductible Amount",
+    "group": "Your Share of the Cost",
+    "short": "Amount applied to your deductible",
     "plain": "This portion of your bill is being applied to your annual deductible. You owe this amount until your deductible is met for the year.",
     "what_it_means": "Your insurance processed the claim but the amount shown was applied to your deductible — meaning you haven't reached the dollar threshold your plan requires you to pay out-of-pocket before full coverage kicks in.",
     "action_steps": [
@@ -11,29 +11,41 @@
       "Confirm the claim was processed at the in-network rate. If the provider is in-network, the allowed amount should reflect the contracted rate.",
       "If the deductible amount looks higher than expected, request an accumulator explanation from member services and compare it to previous EOBs."
     ],
-    "related_guides": ["deductible-copay-coinsurance-out-of-pocket-max-difference"],
-    "related_codes": ["2", "3", "4"]
+    "related_guides": [
+      "deductible-copay-coinsurance-out-of-pocket-max-difference",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "2",
+      "3"
+    ]
   },
   {
     "code": "2",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Coinsurance Amount",
+    "group": "Your Share of the Cost",
+    "short": "Your coinsurance share",
     "plain": "After your deductible is met, you still owe a percentage of each claim — this is your coinsurance share.",
     "what_it_means": "Your plan uses coinsurance (a percentage split, like 80/20) instead of or in addition to fixed copays. The amount shown is your share of an already-discounted allowed amount.",
     "action_steps": [
       "Check your Summary of Benefits to confirm the coinsurance rate for this service type (e.g., specialist, ER, inpatient).",
       "Verify the allowed amount the coinsurance is calculated against matches your plan's contracted rate.",
-      "If you've already met your out-of-pocket maximum this year, your coinsurance should be $0 — request reprocessing if it's not."
+      "If you have already reached your in-network out-of-pocket maximum for the year, coinsurance for covered in-network services should stop. Ask for reprocessing if it did not."
     ],
-    "related_guides": ["deductible-copay-coinsurance-out-of-pocket-max-difference"],
-    "related_codes": ["1", "3", "4"]
+    "related_guides": [
+      "deductible-copay-coinsurance-out-of-pocket-max-difference",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "1",
+      "3"
+    ]
   },
   {
     "code": "3",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Copay Amount",
+    "group": "Your Share of the Cost",
+    "short": "Your copay for this service",
     "plain": "A fixed dollar amount you owe for this visit or service as defined by your plan.",
     "what_it_means": "Your plan requires a flat copay for this type of service (e.g., $30 for a primary care visit). This is separate from your deductible.",
     "action_steps": [
@@ -41,13 +53,19 @@
       "If you were charged more than your plan's copay, contact the provider's billing office with your EOB.",
       "Confirm the service was coded correctly — a preventive visit billed as a sick visit can trigger a copay that should be $0."
     ],
-    "related_guides": ["deductible-copay-coinsurance-out-of-pocket-max-difference"],
-    "related_codes": ["1", "2"]
+    "related_guides": [
+      "deductible-copay-coinsurance-out-of-pocket-max-difference",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "2",
+      "1"
+    ]
   },
   {
     "code": "4",
     "type": "CARC",
-    "group": "Claim Adjustment",
+    "group": "Billing Errors and Missing Information",
     "short": "Procedure code and modifier do not match",
     "plain": "The procedure code and modifier submitted on the claim are inconsistent.",
     "what_it_means": "The insurer identified a mismatch between the billed procedure code and its modifier. This code alone does not establish that the service is excluded from your plan or that you owe the full charge.",
@@ -56,13 +74,20 @@
       "Ask your provider's billing office to review the claim against the service provided and correct and resubmit it if appropriate.",
       "Check the EOB's patient responsibility and any accompanying group and remark codes; ask your insurer or provider to explain any amount billed to you."
     ],
-    "related_guides": ["how-to-read-cpt-and-hcpcs-codes-on-medical-bill", "request-itemized-medical-bill-template"],
-    "related_codes": ["5"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "5",
+      "6",
+      "7"
+    ]
   },
   {
     "code": "5",
     "type": "CARC",
-    "group": "Claim Adjustment",
+    "group": "Billing Errors and Missing Information",
     "short": "Procedure code or bill type does not match the place of service",
     "plain": "The procedure code or type of bill submitted is inconsistent with the reported place of service.",
     "what_it_means": "The payer identified a mismatch between the reported procedure code or type of bill and the place of service. This code alone does not mean prior authorization was missing or establish what you owe.",
@@ -71,149 +96,197 @@
       "Ask the provider's billing office to verify the codes against where the service was provided and correct and resubmit the claim if appropriate.",
       "Check the EOB's patient responsibility and any accompanying group and remark codes; ask your insurer or provider to explain any amount billed to you."
     ],
-    "related_guides": ["how-to-read-cpt-and-hcpcs-codes-on-medical-bill", "request-itemized-medical-bill-template"],
-    "related_codes": ["4"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "4",
+      "6",
+      "7"
+    ]
   },
   {
     "code": "6",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "The procedure/revenue code is inconsistent with the modifier",
-    "plain": "A billing code modifier doesn't match the procedure code, causing the claim to be adjusted or denied.",
-    "what_it_means": "Modifiers are two-digit add-ons to procedure codes that provide additional context. A mismatch between the procedure code and the modifier can result in a lower payment or denial.",
+    "group": "Billing Errors and Missing Information",
+    "short": "Procedure or revenue code does not fit the patient's age",
+    "plain": "The insurer flagged the billed procedure or revenue code as inconsistent with the patient's age on file.",
+    "what_it_means": "Some codes are defined for particular age ranges. The flag can come from the wrong code being billed or from a wrong date of birth in the insurer's or provider's records. This code alone does not establish what you owe.",
     "action_steps": [
-      "Ask your provider to review the modifier combination and resubmit with the correct modifier if there was a billing error.",
-      "Request an itemized bill and compare the procedure code and modifier to what your EOB shows.",
-      "If the modifier reflects something clinically accurate (e.g., bilateral procedure), ask the provider to appeal with supporting documentation."
+      "Check that your date of birth is correct with both the insurer and the provider.",
+      "Ask the provider's billing office to review the code against the service provided and to correct and resubmit the claim if appropriate.",
+      "Check the patient responsibility on your EOB and the group code shown with this code (CO, PR, OA or PI), and ask your insurer to explain any amount billed to you."
     ],
-    "related_guides": ["request-itemized-medical-bill-template", "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"],
-    "related_codes": ["7", "8"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "5",
+      "7",
+      "4"
+    ]
   },
   {
     "code": "7",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "The procedure code is inconsistent with the place of service",
-    "plain": "The billed procedure doesn't match the type of facility or location where the service was performed.",
-    "what_it_means": "Certain procedures are expected to be performed only in specific settings (e.g., inpatient hospital vs. outpatient clinic). A mismatch triggers an adjustment.",
+    "group": "Billing Errors and Missing Information",
+    "short": "Procedure or revenue code does not fit the patient's sex on file",
+    "plain": "The insurer flagged the billed procedure or revenue code as inconsistent with the sex or gender recorded for the patient.",
+    "what_it_means": "Some codes are tied to a recorded sex or gender. The flag can come from the wrong code being billed or from an outdated or incorrect member record. This code alone does not establish what you owe.",
     "action_steps": [
-      "Ask the provider to verify the place of service code matches where the procedure was actually performed.",
-      "If the service was performed at an outpatient facility but billed as inpatient, a resubmission with the corrected code may resolve the issue.",
-      "Request the provider's appeal on your behalf if the place of service coding was an administrative error."
+      "Check the sex or gender recorded for you with the insurer and the provider, and ask for a correction if it is wrong.",
+      "If the record is right and the service was appropriate for you, ask the provider's billing office how to resubmit or appeal with supporting documentation.",
+      "Check the patient responsibility on your EOB and the group code shown with this code (CO, PR, OA or PI), and ask your insurer to explain any amount billed to you."
     ],
-    "related_guides": ["request-itemized-medical-bill-template"],
-    "related_codes": ["6", "8"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "6",
+      "8",
+      "5"
+    ]
   },
   {
     "code": "8",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "The procedure code is inconsistent with the provider type",
+    "group": "Billing Errors and Missing Information",
+    "short": "Procedure code does not fit the provider's type or specialty",
     "plain": "The billed service doesn't match the type of provider who performed it according to their license or specialty.",
-    "what_it_means": "Insurers cross-check whether the billed procedure is within the billing provider's scope of practice. A mismatch triggers an adjustment.",
+    "what_it_means": "Insurers compare the billed procedure with the provider type or specialty reported on the claim. A mismatch can be a claim error or a plan rule about who may bill for the service. This code alone does not establish what you owe.",
     "action_steps": [
-      "Ask your provider if the billing taxonomy code on the claim matches their specialty.",
-      "If a specialist performed work outside their typical billing code set, they may need to refile with documentation of their credentials.",
+      "Ask your provider's billing office whether the provider type and specialty on the claim were reported correctly.",
+      "If they were not, ask for a corrected claim. If they were, ask the provider whether to appeal with documentation of their credentials.",
       "Contact member services for clarification on which provider type is eligible to bill for this service."
     ],
-    "related_guides": ["request-itemized-medical-bill-template"],
-    "related_codes": ["6", "7"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "7",
+      "9",
+      "6"
+    ]
   },
   {
     "code": "9",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "The diagnosis is inconsistent with the procedure",
-    "plain": "The diagnosis code on the claim doesn't medically support the procedure that was billed.",
-    "what_it_means": "Insurers use clinical edits to verify that the diagnosis justifies the treatment. A mismatch can cause the claim to be denied or reduced even if the service was genuinely medically necessary.",
+    "group": "Billing Errors and Missing Information",
+    "short": "Diagnosis does not fit the patient's age",
+    "plain": "The billed diagnosis does not match the patient's age on file, for example a pediatric condition billed for an adult.",
+    "what_it_means": "Automated claim edits flag diagnoses that are tied to particular ages. This is often a coding or data-entry error that can be corrected with a resubmission.",
     "action_steps": [
-      "Ask your provider if the diagnosis code accurately reflects your clinical condition at the time of service.",
-      "If the diagnosis was incomplete or coded at a lower specificity than appropriate, ask for an amended claim with a more specific ICD-10 code.",
-      "If medical necessity was clear, file an appeal with clinical notes supporting the connection between diagnosis and procedure."
+      "Ask your provider to verify the date of birth on the claim and the diagnosis code used.",
+      "Check for data-entry errors, such as a wrong birth year, with both the provider and the insurer.",
+      "If the diagnosis is appropriate for your age despite the edit, ask your provider to appeal with clinical documentation."
     ],
-    "related_guides": ["claim-denied-medical-necessity-appeal-guide", "how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["10", "11", "50"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "8",
+      "10",
+      "7"
+    ]
   },
   {
     "code": "10",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "The diagnosis is inconsistent with the patient's age",
-    "plain": "The billed diagnosis doesn't match the patient's age — for example, a pediatric condition billed for an adult.",
-    "what_it_means": "Automated claim edits flag diagnoses that are age-specific. This is often a coding error that can be corrected with a resubmission.",
+    "group": "Billing Errors and Missing Information",
+    "short": "Diagnosis does not fit the patient's sex on file",
+    "plain": "The billed diagnosis does not match the sex or gender recorded for the patient.",
+    "what_it_means": "Some diagnoses are tied to a recorded sex or gender. A mismatch with the insurer's records, which may be outdated or incorrect, triggers an adjustment.",
     "action_steps": [
-      "Ask your provider to verify the patient's date of birth on the claim and the ICD-10 code used.",
-      "If the diagnosis is genuinely appropriate for your age despite an age-based edit, ask your provider to appeal with clinical documentation.",
-      "Check for data entry errors in the claim — a wrong birth year is a common root cause."
+      "Check the sex or gender recorded for you with the insurer and the provider.",
+      "If the insurer's record is wrong, ask for it to be updated and ask the provider to resubmit the claim.",
+      "If the service is clinically appropriate regardless of the recorded sex or gender, the provider can appeal with supporting clinical notes."
     ],
-    "related_guides": ["request-itemized-medical-bill-template"],
-    "related_codes": ["9", "11"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "9",
+      "11",
+      "8"
+    ]
   },
   {
     "code": "11",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "The diagnosis is inconsistent with the patient's gender",
-    "plain": "The billed diagnosis doesn't match the gender on file for the patient.",
-    "what_it_means": "Similar to age edits, some diagnoses are gender-specific. A mismatch with the insurer's records (which may be outdated or incorrect) will trigger an adjustment.",
+    "group": "Billing Errors and Missing Information",
+    "short": "Diagnosis does not fit the procedure billed",
+    "plain": "The diagnosis code on the claim does not support the procedure that was billed, in the insurer's view.",
+    "what_it_means": "Insurers check that the diagnosis on a claim goes with the treatment billed. A mismatch can cause the claim to be denied or reduced even when the care was appropriate, for example when the diagnosis was coded too generally.",
     "action_steps": [
-      "Verify that your gender on file with the insurer matches your current identity documentation.",
-      "If the insurer's records are outdated, request a member record update and ask the provider to resubmit.",
-      "If the service is clinically appropriate regardless of the recorded gender, the provider can appeal with supporting clinical notes."
+      "Ask your provider whether the diagnosis code accurately reflects your condition at the time of service.",
+      "If the diagnosis was incomplete or not specific enough, ask for a corrected claim.",
+      "If the coding was right, ask your provider to appeal with clinical notes that connect the diagnosis and the procedure."
     ],
-    "related_guides": ["request-itemized-medical-bill-template"],
-    "related_codes": ["9", "10"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "10",
+      "12",
+      "9"
+    ]
   },
   {
     "code": "12",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "The diagnosis is inconsistent with the admission type",
-    "plain": "The diagnosis doesn't match how the admission was categorized (e.g., elective vs. emergency).",
-    "what_it_means": "Inpatient admissions are categorized by type (emergency, urgent, elective, newborn). If the diagnosis suggests emergency but the claim was filed as elective, costs may be adjusted.",
+    "group": "Billing Errors and Missing Information",
+    "short": "Diagnosis does not fit the provider type",
+    "plain": "The insurer flagged the diagnosis on the claim as inconsistent with the type of provider who billed.",
+    "what_it_means": "The insurer compares the diagnosis with the provider type on the claim. A mismatch is often a coding or provider-record issue rather than a decision about your coverage. This code alone does not establish what you owe.",
     "action_steps": [
-      "Ask the hospital billing department to confirm the admission type code on the claim.",
-      "If you were admitted through the ER or for an urgent condition, the admission type should reflect that.",
-      "Request a corrected claim if the admission type was miscoded."
+      "Ask your insurer which diagnosis and provider type were on the claim and why the combination was rejected.",
+      "Ask the provider's billing office to review the claim and to correct and resubmit it if appropriate.",
+      "Check the patient responsibility on your EOB and the group code shown with this code (CO, PR, OA or PI), and ask your insurer to explain any amount billed to you."
     ],
-    "related_guides": ["er-bill-too-high-how-emergency-claims-should-be-processed"],
-    "related_codes": ["9", "11"]
-  },
-  {
-    "code": "15",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Payment adjusted because the submitted authorization number is missing, invalid, or does not apply",
-    "plain": "The prior authorization number on the claim is missing, wrong, or doesn't match what the insurer has on file.",
-    "what_it_means": "Even when authorization was obtained, a typo or incorrect number on the claim form will trigger this code. The service may still be covered — the admin error just needs to be fixed.",
-    "action_steps": [
-      "Ask your provider to confirm the authorization number they received and verify it matches what was submitted.",
-      "If the number was submitted incorrectly, ask the provider to resubmit with the correct authorization number.",
-      "If no authorization was ever obtained, see CARC 5 guidance for next steps."
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
     ],
-    "related_guides": ["denied-claim-after-prior-authorization"],
-    "related_codes": ["5", "197"]
+    "related_codes": [
+      "11",
+      "16",
+      "10"
+    ]
   },
   {
     "code": "16",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Claim/service lacks information or has submission/billing error(s)",
+    "group": "Billing Errors and Missing Information",
+    "short": "Claim is missing information or has a billing error",
     "plain": "The claim is missing required information or contains errors that prevent processing.",
-    "what_it_means": "This is a catch-all for incomplete or incorrect claim submissions. It's usually fixable — the provider needs to correct and resubmit.",
+    "what_it_means": "This is a general code for incomplete or incorrect claim submissions. The remark code on the same line says what is missing. The usual fix is for the provider to correct and resubmit the claim.",
     "action_steps": [
       "Ask your provider's billing department for the specific information that was missing or incorrect.",
       "Request a corrected claim be submitted with the missing fields populated.",
-      "Track the resubmission and confirm a new EOB is issued within 30 days."
+      "Track the resubmission and ask the insurer when to expect a new EOB."
     ],
-    "related_guides": ["claim-denied-missing-information-how-to-fix", "request-itemized-medical-bill-template"],
-    "related_codes": ["96", "252"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "12",
+      "18",
+      "11"
+    ]
   },
   {
     "code": "18",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Duplicate claim/service",
+    "group": "Billing Errors and Missing Information",
+    "short": "Exact duplicate of a claim or service already processed",
     "plain": "Your insurer flagged this claim as a duplicate of one already processed.",
     "what_it_means": "The same service appears to have been billed twice. This may be a billing error, or it may be a legitimate separate encounter that needs distinguishing information.",
     "action_steps": [
@@ -221,14 +294,21 @@
       "If this is a genuinely separate service, ask the provider to resubmit with a different date of service, modifier, or claim note clarifying the distinction.",
       "If it truly was a duplicate submission error, no action is needed beyond confirming the original was paid correctly."
     ],
-    "related_guides": ["request-itemized-medical-bill-template"],
-    "related_codes": ["16", "97"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "16",
+      "29",
+      "12"
+    ]
   },
   {
     "code": "19",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Claim denied because this is a work-related injury/illness and thus the liability of the Worker's Compensation Carrier",
+    "group": "Eligibility and Other Insurance",
+    "short": "Work-related injury or illness: workers' compensation should pay",
     "plain": "The insurer says this injury or illness should be covered by workers' compensation, not your health plan.",
     "what_it_means": "If your injury or illness occurred at work, your employer's workers' comp carrier is the primary payer. Your health insurer can deny the claim on this basis.",
     "action_steps": [
@@ -236,14 +316,65 @@
       "If the injury was not work-related, contact your health insurer to dispute the classification with a written explanation.",
       "Your provider can submit a corrected claim with documentation confirming this was not a work-related incident."
     ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["22", "47"]
+    "related_guides": [
+      "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "20",
+      "21",
+      "22"
+    ]
+  },
+  {
+    "code": "20",
+    "type": "CARC",
+    "group": "Eligibility and Other Insurance",
+    "short": "A liability insurer should pay for this injury or illness",
+    "plain": "Your health insurer says another party's liability insurance — like an auto or homeowner's policy — should pay for this care.",
+    "what_it_means": "When an injury results from an accident where someone else may be at fault, a liability insurer, such as an at-fault driver's auto insurer, may be responsible for the cost. Your health plan may hold or deny the claim while that is sorted out.",
+    "action_steps": [
+      "If a liability claim is open (auto accident, slip-and-fall), provide your health insurer with the liability carrier's claim information.",
+      "If no liability coverage applies, write to your health insurer explaining that there is no third-party carrier and request the claim be processed under your health plan.",
+      "Ask your provider to hold billing while the correct payer is determined, and keep records of all correspondence."
+    ],
+    "related_guides": [
+      "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "19",
+      "21",
+      "22"
+    ]
+  },
+  {
+    "code": "21",
+    "type": "CARC",
+    "group": "Eligibility and Other Insurance",
+    "short": "A no-fault insurer should pay for this injury or illness",
+    "plain": "Your insurer says a no-fault auto policy should pay for this care.",
+    "what_it_means": "No-fault auto coverage, often called personal injury protection (PIP), pays for accident-related medical care in some states. Which coverage pays first depends on your state and your policies.",
+    "action_steps": [
+      "If the care relates to a car accident, ask your auto insurer whether no-fault or PIP coverage applies and how to submit the claim.",
+      "Give your health insurer the auto insurer's decision or payment record so it can process any remaining balance.",
+      "If the injury was unrelated to a vehicle, dispute the classification in writing with your health insurer."
+    ],
+    "related_guides": [
+      "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "20",
+      "22",
+      "19"
+    ]
   },
   {
     "code": "22",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "This care may be covered by another payer per coordination of benefits",
+    "group": "Eligibility and Other Insurance",
+    "short": "Another insurer may need to pay first",
     "plain": "Your insurer thinks another insurance plan — like a spouse's plan — should pay first.",
     "what_it_means": "When you're covered by more than one health plan, coordination of benefits (COB) rules determine which plan pays first (primary) and which pays second (secondary). If this information wasn't submitted correctly, processing is delayed.",
     "action_steps": [
@@ -251,14 +382,21 @@
       "Ask your provider to resubmit the claim with the correct COB information, including the other payer's EOB.",
       "If only one plan covers you, notify your insurer in writing that no other coverage exists."
     ],
-    "related_guides": ["coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance"],
-    "related_codes": ["23", "27", "29"]
+    "related_guides": [
+      "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "21",
+      "23",
+      "20"
+    ]
   },
   {
     "code": "23",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "The impact of prior payer(s) adjudication including payments and/or adjustments",
+    "group": "Eligibility and Other Insurance",
+    "short": "Adjusted for what a prior payer already paid or adjusted",
     "plain": "The payment reflects what's left after another insurer already paid part of this claim.",
     "what_it_means": "When you have two insurers, the secondary payer processes the claim based on what the primary already paid. This code shows the secondary payer's calculation of the remaining balance.",
     "action_steps": [
@@ -266,44 +404,65 @@
       "If the secondary payer's payment seems too low, confirm they received the primary EOB with all payment details.",
       "Contact your secondary insurer if any portion of the remaining patient balance should have been covered."
     ],
-    "related_guides": ["coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance"],
-    "related_codes": ["22", "27"]
+    "related_guides": [
+      "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "22",
+      "26",
+      "21"
+    ]
   },
   {
     "code": "24",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Charges are covered under a capitation agreement/contract",
+    "group": "Payment Rules and Bundling",
+    "short": "Covered under a capitation or managed care arrangement",
     "plain": "Your provider is paid a fixed monthly rate for your care, so no additional fee-for-service payment is made.",
     "what_it_means": "Under capitation arrangements (common in HMOs), a provider receives a flat payment per enrolled patient per month regardless of services. Individual claim charges are bundled into that payment.",
     "action_steps": [
-      "Verify with your insurer whether this provider is indeed capitated under your plan.",
+      "Verify with your insurer whether this provider is paid under a capitation arrangement for your plan.",
       "If you're in an HMO, check whether you need a referral to see this provider or if the service falls outside the capitation scope.",
-      "Contact member services if you're receiving a balance bill from a capitated provider — they typically cannot bill you separately."
+      "If you receive a bill from the provider for a service marked with this code, ask your insurer whether you owe anything before you pay."
     ],
-    "related_guides": ["in-network-vs-out-of-network-costs"],
-    "related_codes": ["45", "97"]
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "45",
+      "59",
+      "94"
+    ]
   },
   {
     "code": "26",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Expenses incurred prior to coverage",
+    "group": "Eligibility and Other Insurance",
+    "short": "Service date is before your coverage started",
     "plain": "The service was performed before your insurance coverage was active.",
-    "what_it_means": "Your insurance will only pay for services rendered while you were an active member. Anything before your effective date is your full responsibility.",
+    "what_it_means": "Your insurance pays only for services received while you were an active member. A service dated before your effective date is generally not covered by this plan.",
     "action_steps": [
       "Verify your coverage effective date in your plan documents or member portal.",
       "If your coverage was retroactively activated (e.g., Medicaid retroactive enrollment), ask your insurer to reprocess with the updated effective date.",
       "If the date of service is clearly during an active coverage period, ask the insurer to verify the member records — a data entry error may have caused this."
     ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["27", "28"]
+    "related_guides": [
+      "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "23",
+      "27",
+      "22"
+    ]
   },
   {
     "code": "27",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Expenses incurred after coverage terminated",
+    "group": "Eligibility and Other Insurance",
+    "short": "Service date is after your coverage ended",
     "plain": "Your insurance had already ended when this service was performed.",
     "what_it_means": "Your plan will not pay for services after your termination date. This can happen after a job change, loss of eligibility, or lapse in premium payment.",
     "action_steps": [
@@ -311,29 +470,43 @@
       "If you had COBRA, verify the election and premium payment dates to confirm continuous coverage.",
       "If your coverage should still have been active (e.g., grace period, employer error), file an appeal with documentation."
     ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["26", "28"]
+    "related_guides": [
+      "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "26",
+      "31",
+      "23"
+    ]
   },
   {
     "code": "29",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "The time limit for filing has expired",
+    "group": "Billing Errors and Missing Information",
+    "short": "Filed after the deadline for submitting claims",
     "plain": "The claim was not submitted to the insurer within the required filing deadline.",
-    "what_it_means": "Health plans have timely filing requirements (often 90 to 365 days from date of service). A late claim is typically denied in full.",
+    "what_it_means": "Plans and provider contracts set a deadline for submitting claims. A claim received after that deadline can be denied.",
     "action_steps": [
-      "Ask your provider for proof of the original submission date — many denials on timely filing grounds are incorrect.",
-      "If the provider can show a timely submission (e.g., clearinghouse records), they can appeal with proof.",
-      "If filing was genuinely late due to circumstances beyond your control (e.g., insurer error, coordination of benefits delay), an appeal with a written explanation may succeed."
+      "Ask your insurer for the filing deadline that applied and the date it received the claim.",
+      "Ask your provider for proof of when the claim was first submitted. If it was on time, the provider can ask for reconsideration with that proof.",
+      "Ask your insurer whether you are responsible for any of the balance before you pay the provider."
     ],
-    "related_guides": ["appeal-deadlines-internal-vs-external-review", "how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["16", "31"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "18",
+      "107",
+      "16"
+    ]
   },
   {
     "code": "31",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Patient cannot be identified as our insured",
+    "group": "Eligibility and Other Insurance",
+    "short": "Insurer could not match the patient to a member record",
     "plain": "The insurer can't match the patient to an active member record.",
     "what_it_means": "A name mismatch, wrong ID number, wrong date of birth, or administrative error prevented the insurer from verifying your eligibility.",
     "action_steps": [
@@ -341,134 +514,219 @@
       "Contact member services to verify your record is active and all personal information is correct.",
       "Request the claim be resubmitted after the member record is corrected."
     ],
-    "related_guides": ["claim-denied-missing-information-how-to-fix"],
-    "related_codes": ["16", "32"]
+    "related_guides": [
+      "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "27",
+      "32",
+      "26"
+    ]
   },
   {
     "code": "32",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Our records indicate that this dependent is not an eligible dependent as defined",
+    "group": "Eligibility and Other Insurance",
+    "short": "Patient is not listed as an eligible dependent",
     "plain": "The person receiving care doesn't qualify as a dependent under the plan's rules.",
-    "what_it_means": "Dependents must meet age, relationship, and financial dependency criteria. If a dependent aged off the plan or doesn't meet the definition, claims for that person may be denied.",
+    "what_it_means": "Plans set rules for who counts as a dependent. If a dependent was never enrolled, was dropped, or no longer meets the plan's definition, claims for that person may be denied.",
     "action_steps": [
-      "Review your plan's dependent eligibility rules in the Summary of Benefits.",
-      "If the dependent qualifies but wasn't properly enrolled, ask HR (if employer-sponsored) or the insurer to correct the enrollment.",
-      "For children up to age 26 on ACA-compliant plans, the insurer is required to cover them regardless of student or dependency status."
+      "Review your plan's dependent eligibility rules in your plan documents.",
+      "If the dependent qualifies but was not properly enrolled, ask HR (for an employer plan) or the insurer to correct the enrollment.",
+      "If your plan offers dependent coverage, a child can generally stay on it until age 26. If an adult child was dropped earlier, ask the plan to explain why."
     ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["31", "33"]
+    "related_guides": [
+      "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "31",
+      "109",
+      "27"
+    ]
   },
   {
     "code": "35",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Lifetime benefit maximum has been reached",
-    "plain": "Your plan's lifetime coverage cap for this type of service has been exhausted.",
-    "what_it_means": "For most services on ACA-compliant plans, lifetime limits are banned. However, short-term plans or grandfathered plans may still have them. This code may also apply to specific benefit categories like mental health visits.",
+    "group": "Coverage Limits and Medical Necessity",
+    "short": "Lifetime limit on this benefit reached",
+    "plain": "The insurer says a lifetime limit on this benefit has been used up.",
+    "what_it_means": "HealthCare.gov says insurers cannot set a lifetime dollar limit on essential health benefits in any individual or job-based plan, including grandfathered plans. They can still set dollar limits on services that are not essential health benefits.",
     "action_steps": [
-      "Check your plan documents to confirm whether a lifetime limit applies and whether your plan is ACA-compliant.",
-      "If your plan is subject to the Mental Health Parity Act or ACA, a lifetime dollar limit on mental health or medical benefits may be illegal — file a complaint with your state insurance commissioner.",
-      "Contact your insurer in writing to request the full lifetime benefit tracking to verify the calculation."
+      "Ask the insurer in writing which benefit the limit applies to and for its record of what has been counted toward it.",
+      "Check your plan documents to see whether that benefit is an essential health benefit.",
+      "If a lifetime dollar limit was applied to an essential health benefit, appeal by the deadline in your notice and ask your plan administrator or state insurance department for help."
     ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["36", "119"]
+    "related_guides": [
+      "claim-denied-medical-necessity-appeal-guide",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "40",
+      "49",
+      "50"
+    ]
+  },
+  {
+    "code": "39",
+    "type": "CARC",
+    "group": "Authorization, Referrals and Network",
+    "short": "Authorization request was denied before the service",
+    "plain": "When your provider asked for prior authorization, the insurer reviewed it and denied the service in advance.",
+    "what_it_means": "Unlike a missing-authorization denial, this means authorization was requested but the insurer declined it — usually on medical necessity or coverage grounds. The denial reasoning should be available and is appealable.",
+    "action_steps": [
+      "Ask for the written denial of the authorization request, including the reason and the criteria used.",
+      "Ask your treating physician to submit additional clinical documentation or request a peer-to-peer review with the insurer's medical director.",
+      "File an appeal by the deadline in the denial notice, and ask about expedited review if the care is time-sensitive."
+    ],
+    "related_guides": [
+      "denied-claim-after-prior-authorization",
+      "in-network-vs-out-of-network-costs"
+    ],
+    "related_codes": [
+      "95",
+      "197",
+      "198"
+    ]
+  },
+  {
+    "code": "40",
+    "type": "CARC",
+    "group": "Coverage Limits and Medical Necessity",
+    "short": "Insurer decided the visit did not qualify as emergency or urgent care",
+    "plain": "Your insurer decided the visit didn't qualify as a true emergency, so it was processed at a lower benefit level or denied.",
+    "what_it_means": "The insurer concluded the visit did not meet its definition of emergency or urgent care and paid it at a lower level or denied it. You can ask what standard it applied and appeal.",
+    "action_steps": [
+      "Ask your insurer in writing what standard it used to decide this was not an emergency.",
+      "Request the emergency room records and triage notes, then file an appeal by the deadline in your notice.",
+      "In the appeal, describe the symptoms you had when you decided to seek care, not only the final diagnosis."
+    ],
+    "related_guides": [
+      "claim-denied-medical-necessity-appeal-guide",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "35",
+      "49",
+      "50"
+    ]
   },
   {
     "code": "45",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Charge exceeds fee schedule/maximum allowable",
-    "plain": "The provider billed more than the contracted or allowed rate. You're only responsible for your share of the allowed amount — not the billed amount.",
-    "what_it_means": "This is one of the most common codes on an EOB. The 'write-off' is the difference between the billed charge and what the insurer and plan agreed is the maximum allowable. In-network providers cannot bill you for this difference (balance billing protection).",
+    "group": "Payment Rules and Bundling",
+    "short": "Charge is above the plan's allowed amount",
+    "plain": "The provider's charge was higher than the amount your plan allows for the service, and the difference was adjusted.",
+    "what_it_means": "Who absorbs the difference depends on the group code shown with this code. CO generally means the adjustment falls under the provider's contract with the plan, and PR means the amount was assigned to the patient. For a covered service from an in-network provider, what you owe is generally the cost sharing shown on the EOB.",
     "action_steps": [
-      "Verify your patient responsibility is calculated against the allowed amount, not the billed charge.",
-      "If an in-network provider bills you for the difference between what they charged and what was allowed, that is a contract violation — contact your insurer.",
-      "Review your EOB to confirm the allowed amount, insurer payment, and your share all add up correctly."
+      "Check the group code next to this code and the patient responsibility line on your EOB.",
+      "Compare the provider's bill with the EOB. If the bill is higher than the EOB's patient responsibility, ask the provider's billing office and your insurer to explain the difference before you pay.",
+      "Check that the allowed amount, the insurer's payment and your share add up."
     ],
-    "related_guides": ["balance-billing-explained-when-it-may-be-illegal", "medical-bill-too-high-what-to-do"],
-    "related_codes": ["CO-45", "23", "100"]
-  },
-  {
-    "code": "47",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "This (these) diagnosis(es) is (are) not covered, missing, or are invalid",
-    "plain": "The diagnosis code on the claim is missing, invalid, or not covered by your plan.",
-    "what_it_means": "Every claim needs at least one valid ICD-10 diagnosis code. A missing, outdated, or clearly incorrect code will cause a denial.",
-    "action_steps": [
-      "Ask your provider to verify the ICD-10 code used and whether it was submitted correctly.",
-      "If the diagnosis code was outdated (ICD-9 codes are no longer accepted), ask for a resubmission with the correct ICD-10.",
-      "If the diagnosis itself isn't covered under your plan, ask your provider to appeal with clinical notes showing medical necessity."
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "what-is-an-eob-and-how-to-read-it"
     ],
-    "related_guides": ["request-itemized-medical-bill-template", "claim-denied-medical-necessity-appeal-guide"],
-    "related_codes": ["9", "10", "11"]
+    "related_codes": [
+      "24",
+      "59",
+      "94"
+    ]
   },
   {
     "code": "49",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "These are non-covered services because this is a routine exam or screening procedure done in conjunction with a routine exam",
-    "plain": "Your insurer is treating this service as part of a routine exam rather than a medically necessary visit.",
-    "what_it_means": "Preventive/routine services and medically necessary services are billed differently. If a routine check-up includes a problem-focused exam, the additional service may be denied as 'routine' unless billed with the correct modifiers.",
+    "group": "Coverage Limits and Medical Necessity",
+    "short": "Not covered because it was part of a routine or preventive exam",
+    "plain": "The insurer treated this service as a routine or preventive exam, or as a test done along with one, that your plan does not cover.",
+    "what_it_means": "Plans handle preventive visits and problem-focused care differently. If a preventive visit also dealt with a specific problem, how the visit was coded affects what is covered.",
     "action_steps": [
-      "Ask your provider if a modifier (such as Modifier 25) was included to indicate a separately identifiable service was performed.",
-      "If you had a genuine medical problem addressed during a wellness visit, the evaluation and management code should be separately billable.",
-      "Request the provider appeal or refile with correct coding to distinguish the preventive from the problem-focused service."
+      "Ask your insurer which service it treated as routine and what your plan covers for preventive care.",
+      "If a specific medical problem was treated at the visit, ask the provider's billing office whether the claim was coded to show that, and to correct and resubmit it if not.",
+      "If you think the plan should have covered the service, use the appeal process in your EOB or denial notice."
     ],
-    "related_guides": ["request-itemized-medical-bill-template"],
-    "related_codes": ["50", "96"]
+    "related_guides": [
+      "claim-denied-medical-necessity-appeal-guide",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "40",
+      "50",
+      "35"
+    ]
   },
   {
     "code": "50",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "These are non-covered services because this is not deemed a 'medical necessity' by the payer",
+    "group": "Coverage Limits and Medical Necessity",
+    "short": "Not covered: the insurer did not consider it medically necessary",
     "plain": "Your insurer decided this service wasn't medically necessary, so they won't pay for it.",
-    "what_it_means": "Medical necessity denials are among the most common and most winnable appeals. Insurers must have a clinical basis for the denial, and you have the right to request their criteria and challenge the decision.",
+    "what_it_means": "The insurer reviewed the claim against its clinical criteria and decided the service was not medically necessary. You can ask for the criteria it used and appeal the decision.",
     "action_steps": [
-      "Request the insurer's medical necessity criteria (InterQual or Milliman guidelines) used to make this determination.",
+      "Ask the insurer in writing for the clinical criteria and the reason it relied on.",
       "Ask your treating physician to write a letter of medical necessity citing diagnosis, failed alternatives, and clinical urgency.",
-      "File a formal appeal with the physician's letter and any supporting clinical records. Consider requesting an expedited review if the service is time-sensitive."
+      "File an appeal with the letter and supporting records by the deadline in your denial notice. Ask about expedited review if the care is urgent."
     ],
-    "related_guides": ["claim-denied-medical-necessity-appeal-guide", "how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["4", "96", "197"]
+    "related_guides": [
+      "claim-denied-medical-necessity-appeal-guide",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "49",
+      "51",
+      "40"
+    ]
   },
   {
     "code": "51",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "These are non-covered services because this is a pre-existing condition",
+    "group": "Coverage Limits and Medical Necessity",
+    "short": "Not covered: treated as a pre-existing condition",
     "plain": "The insurer is denying this claim because your condition existed before your coverage started.",
-    "what_it_means": "Under the ACA, pre-existing condition exclusions are banned for most health plans. If you receive this denial, it may be illegal depending on your plan type.",
+    "what_it_means": "HealthCare.gov says no insurance plan can refuse to pay for essential health benefits for a condition you had before your coverage started. The exception is grandfathered plans, which do not have to cover pre-existing conditions.",
     "action_steps": [
-      "Verify whether your plan is ACA-compliant. If it is, a pre-existing condition exclusion is not allowed — file an appeal and a complaint with your state insurance commissioner.",
-      "Short-term health plans and some grandfathered plans may still apply pre-existing condition limitations.",
-      "Request the specific plan language that allows this exclusion and have it reviewed."
+      "Ask the insurer in writing which plan provision it relied on and whether your plan is grandfathered.",
+      "If your plan is not grandfathered, appeal the denial by the deadline in your notice and point to the pre-existing condition protection.",
+      "If the appeal is denied, ask about external review and contact your state insurance department."
     ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["4", "96"]
+    "related_guides": [
+      "claim-denied-medical-necessity-appeal-guide",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "50",
+      "55",
+      "49"
+    ]
   },
   {
     "code": "55",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Procedures or services are not compatible with this type of service",
-    "plain": "The billed procedure can't be performed or billed alongside another procedure that was already paid.",
-    "what_it_means": "Certain procedure code combinations are considered clinically redundant or mutually exclusive. This is enforced through Correct Coding Initiative (CCI) edits.",
+    "group": "Coverage Limits and Medical Necessity",
+    "short": "Treatment considered experimental or investigational",
+    "plain": "The insurer decided the procedure, treatment or drug is experimental or investigational, so it did not pay.",
+    "what_it_means": "This is a coverage decision based on the insurer's view of the evidence for the treatment, not a billing error. It can be appealed, and external review may be available for decisions that a treatment is experimental or investigational.",
     "action_steps": [
-      "Ask your provider to check whether the procedures billed are subject to CCI bundling edits.",
-      "If the procedures were genuinely separate and distinct, a modifier may allow separate billing — ask the provider to review and resubmit if appropriate.",
-      "Request a clinical review if you believe the services were clearly separate procedures performed independently."
+      "Ask the insurer in writing for the medical policy it applied and the reason for the decision.",
+      "Ask your treating physician for a letter explaining why the treatment is appropriate for you, with any supporting studies.",
+      "File an internal appeal by the deadline in your denial notice. If it is denied, ask how to request external review."
     ],
-    "related_guides": ["request-itemized-medical-bill-template"],
-    "related_codes": ["6", "97"]
+    "related_guides": [
+      "claim-denied-medical-necessity-appeal-guide",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "51",
+      "58",
+      "50"
+    ]
   },
   {
     "code": "58",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Treatment was deemed by the payer to have been rendered in an inappropriate or invalid place of service",
+    "group": "Coverage Limits and Medical Necessity",
+    "short": "Insurer considered the place of service inappropriate",
     "plain": "The location where this service was performed isn't appropriate for this type of care per your insurer.",
     "what_it_means": "Some services are only covered in certain settings. For example, a procedure your plan covers in an outpatient clinic may not be covered if performed in a physician office.",
     "action_steps": [
@@ -476,29 +734,87 @@
       "If the setting was appropriate clinically but not administratively aligned, ask the provider to appeal with supporting documentation.",
       "For future services, verify the approved setting with your insurer before scheduling."
     ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["7", "50"]
+    "related_guides": [
+      "claim-denied-medical-necessity-appeal-guide",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "55",
+      "96",
+      "51"
+    ]
   },
   {
     "code": "59",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Processed based on multiple or concurrent procedure rules",
+    "group": "Payment Rules and Bundling",
+    "short": "Paid under multiple or concurrent procedure rules",
     "plain": "When multiple procedures are performed at the same time, the payment for secondary procedures is reduced.",
-    "what_it_means": "Many insurers apply a 'multiple procedure reduction' — the highest-valued procedure is paid at 100%, and additional procedures are paid at a lower rate (e.g., 50%). This is normal but worth verifying.",
+    "what_it_means": "When several procedures are done in the same session, many insurers pay the additional procedures at a reduced rate. The reduction is a payment rule rather than a denial.",
     "action_steps": [
-      "Confirm the reduction percentage aligns with your plan's multiple procedure rules in the Summary of Benefits.",
-      "Ask your provider if the correct procedures were ranked in order of value — the highest should be paid at full rate.",
-      "If a distinct procedure was reduced when it shouldn't have been (different site, separate session), ask the provider to appeal with documentation."
+      "Ask your insurer which rule it applied and how each procedure was paid.",
+      "Ask your provider's billing office whether the procedures were reported correctly.",
+      "If a distinct procedure was reduced when it should not have been (different site, separate session), ask the provider to appeal with documentation."
     ],
-    "related_guides": ["medical-bill-too-high-what-to-do"],
-    "related_codes": ["97", "6"]
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "45",
+      "94",
+      "24"
+    ]
+  },
+  {
+    "code": "94",
+    "type": "CARC",
+    "group": "Payment Rules and Bundling",
+    "short": "Processed for more than the amount charged",
+    "plain": "The payment calculation came out higher than the amount actually billed, so an adjustment was made.",
+    "what_it_means": "This code appears when the system's calculated payment would exceed the provider's submitted charge. It's typically an administrative reconciliation, not a denial, but it's worth verifying the math.",
+    "action_steps": [
+      "Compare the billed amount, allowed amount, and payment on your EOB to confirm the totals reconcile.",
+      "If the numbers don't add up, request a detailed claim recalculation from member services.",
+      "Confirm you aren't being asked to pay more than your correct share of the allowed amount."
+    ],
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "59",
+      "97",
+      "45"
+    ]
+  },
+  {
+    "code": "95",
+    "type": "CARC",
+    "group": "Authorization, Referrals and Network",
+    "short": "A plan procedure was not followed",
+    "plain": "A required plan rule — like getting a referral or using a designated facility — wasn't followed before this service.",
+    "what_it_means": "HMO and POS plans often require steps such as a primary care referral, using an in-network lab, or notifying the plan in advance. Skipping a required step can reduce or deny the benefit even when the service itself is covered.",
+    "action_steps": [
+      "Ask your insurer exactly which plan procedure was not followed (referral, notification, designated provider, etc.).",
+      "If a referral was required and your PCP can provide one retroactively, request it and ask for the claim to be reprocessed.",
+      "If you reasonably relied on incorrect information from the plan or provider, document it and file an appeal."
+    ],
+    "related_guides": [
+      "denied-claim-after-prior-authorization",
+      "in-network-vs-out-of-network-costs"
+    ],
+    "related_codes": [
+      "39",
+      "197",
+      "198"
+    ]
   },
   {
     "code": "96",
     "type": "CARC",
-    "group": "Non-Covered",
-    "short": "Non-covered charge(s). At least one Remark Code must accompany this code.",
+    "group": "Coverage Limits and Medical Necessity",
+    "short": "Non-covered charge; a remark code gives the reason",
     "plain": "This charge is not covered, and the accompanying remark code explains why.",
     "what_it_means": "Code 96 is a broad non-covered indicator that must always appear with a RARC (Remark Code) explaining the specific reason. Look at the remark code on the same line of your EOB for the actual explanation.",
     "action_steps": [
@@ -506,44 +822,65 @@
       "Reference that RARC to understand what specific rule or exclusion applies.",
       "If the remark code cites an exclusion you believe doesn't apply, contact member services or file an appeal."
     ],
-    "related_guides": ["how-to-read-denial-codes-on-eob", "how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["4", "97", "50"]
+    "related_guides": [
+      "claim-denied-medical-necessity-appeal-guide",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "58",
+      "119",
+      "55"
+    ]
   },
   {
     "code": "97",
     "type": "CARC",
-    "group": "Non-Covered",
-    "short": "The benefit for this service is included in the payment/allowance for another service/procedure",
+    "group": "Payment Rules and Bundling",
+    "short": "Included in the payment for another service",
     "plain": "This charge was bundled into a payment that already covered another related service.",
     "what_it_means": "Bundling rules prevent double payment for related services. For example, a follow-up note may be considered part of a surgical global period and not separately billable.",
     "action_steps": [
       "Ask your provider whether this service falls within a global surgical period or another bundling rule.",
-      "If the service was genuinely separate and distinct (different clinical problem, different anatomical site), a modifier and appeal may allow separate payment.",
-      "Confirm you aren't being billed by the provider for a charge that was correctly bundled."
+      "If the service was genuinely separate and distinct (different clinical problem, different anatomical site), ask the provider whether to appeal with documentation.",
+      "If the provider bills you for a charge marked with this code, ask your insurer whether you owe it before you pay."
     ],
-    "related_guides": ["request-itemized-medical-bill-template", "medical-bill-too-high-what-to-do"],
-    "related_codes": ["96", "55", "45"]
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "94",
+      "100",
+      "59"
+    ]
   },
   {
     "code": "100",
     "type": "CARC",
-    "group": "Non-Covered",
-    "short": "Payment made to patient/insured/responsible party",
-    "plain": "The insurance payment was sent directly to you instead of to the provider.",
-    "what_it_means": "When a provider doesn't have an assignment of benefits agreement with your insurer, payment can go directly to the patient. You're then responsible for paying the provider.",
+    "group": "Payment Rules and Bundling",
+    "short": "Payment was sent to the patient or insured",
+    "plain": "The insurance payment went to you or the policyholder instead of to the provider.",
+    "what_it_means": "This often happens when the provider is out-of-network or does not accept payment directly from the insurer. The provider may bill you for the service.",
     "action_steps": [
-      "Check if you received a check from your insurer and forward it to the provider.",
-      "Inform the provider so they don't send the account to collections while waiting for payment.",
-      "For future services, provide the provider's current billing address to the insurer to enable direct payment."
+      "Check whether you received a check or deposit from the insurer for this claim.",
+      "Ask the provider what you owe and compare it with the EOB.",
+      "Tell the provider that payment went to you so the account is not treated as unpaid while you sort it out."
     ],
-    "related_guides": ["medical-bill-sent-to-collections-while-disputing"],
-    "related_codes": ["96", "45"]
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "97",
+      "101",
+      "94"
+    ]
   },
   {
     "code": "101",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Predetermination: anticipated payment upon completion of services or claim adjudication",
+    "group": "Payment Rules and Bundling",
+    "short": "Predetermination: an estimate of payment, not a final decision",
     "plain": "This EOB is a pre-determination of what your insurance would pay — not a final claim decision.",
     "what_it_means": "A predetermination is a prospective review of coverage before a service is rendered. It's not a guarantee of payment but gives you a cost estimate.",
     "action_steps": [
@@ -551,44 +888,65 @@
       "Note that the actual EOB after the service is performed may differ based on how the claim is coded.",
       "If the actual payment is significantly less than the predetermination, ask the insurer to explain the discrepancy."
     ],
-    "related_guides": ["deductible-copay-coinsurance-out-of-pocket-max-difference"],
-    "related_codes": ["4", "50"]
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "100",
+      "133",
+      "97"
+    ]
   },
   {
     "code": "107",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "The related or qualifying claim/service was not identified on this claim",
+    "group": "Billing Errors and Missing Information",
+    "short": "A related or qualifying claim was not identified",
     "plain": "A required reference to a related claim (like a referring provider or parent claim) is missing.",
     "what_it_means": "Some claims require a cross-reference to a previous service, authorization, or qualifying claim. Without it, the system can't link the claims together.",
     "action_steps": [
-      "Ask your provider to identify and include the qualifying claim number or authorization reference.",
-      "Resubmission with the correct cross-reference typically resolves this automatically.",
+      "Ask your insurer which related claim or service it expected to see.",
+      "Ask your provider to resubmit with the qualifying claim number or reference.",
       "Follow up to confirm a new EOB is issued after the corrected claim is processed."
     ],
-    "related_guides": ["claim-denied-missing-information-how-to-fix"],
-    "related_codes": ["16", "18"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "29",
+      "140",
+      "18"
+    ]
   },
   {
     "code": "109",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Claim/service not covered by this payer/contractor. You must send the claim/service to the correct payer/contractor.",
-    "plain": "You submitted the claim to the wrong insurance company.",
-    "what_it_means": "The claim was sent to an insurer that doesn't cover you or doesn't cover this type of service. Resubmitting to the correct payer is usually all that's needed.",
+    "group": "Eligibility and Other Insurance",
+    "short": "The claim belongs with a different payer",
+    "plain": "The insurer says it is not the right payer for this claim or service.",
+    "what_it_means": "The claim may have been sent to the wrong insurer or to the wrong part of a plan. It needs to go to the payer that is responsible for the service.",
     "action_steps": [
       "Verify which insurer is your active primary payer for this date of service.",
       "Ask your provider to resubmit to the correct payer.",
       "If you're unsure which plan is primary, contact your employer's HR or benefits department."
     ],
-    "related_guides": ["coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance"],
-    "related_codes": ["22", "31"]
+    "related_guides": [
+      "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "32",
+      "200",
+      "31"
+    ]
   },
   {
     "code": "119",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Benefit maximum for this time period or occurrence has been reached",
+    "group": "Coverage Limits and Medical Necessity",
+    "short": "Benefit limit for this period or occurrence reached",
     "plain": "You've used all the allowed visits, days, or dollar amount for this type of benefit this year.",
     "what_it_means": "Some benefits have annual limits on quantity (e.g., 20 physical therapy visits per year). Once those are used, additional claims are denied.",
     "action_steps": [
@@ -596,59 +954,65 @@
       "If some visits were applied incorrectly (e.g., a visit you didn't receive), file a correction request.",
       "For ongoing medically necessary care beyond the limit, ask your physician to file a medical necessity exception request."
     ],
-    "related_guides": ["claim-denied-medical-necessity-appeal-guide", "how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["35", "96"]
-  },
-  {
-    "code": "125",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Submission/billing error(s). At least one Remark Code must accompany this code.",
-    "plain": "There's a billing or submission error — the remark code on the same line explains the specific issue.",
-    "what_it_means": "Like CARC 96, this is a wrapper code that requires a RARC. The actual problem is described in the remark code.",
-    "action_steps": [
-      "Locate the accompanying remark code on your EOB for the specific error.",
-      "Bring this to your provider's billing department — most submission errors are fixable with a corrected claim.",
-      "Track the resubmission and confirm a corrected EOB is received."
+    "related_guides": [
+      "claim-denied-medical-necessity-appeal-guide",
+      "how-to-appeal-a-denied-insurance-claim"
     ],
-    "related_guides": ["claim-denied-missing-information-how-to-fix"],
-    "related_codes": ["16", "96", "252"]
+    "related_codes": [
+      "96",
+      "150",
+      "58"
+    ]
   },
   {
     "code": "133",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "The disposition of this claim/service is pending further review",
+    "group": "Payment Rules and Bundling",
+    "short": "Decision on this service line is pending further review",
     "plain": "Your insurer hasn't made a final decision yet — the claim is still under review.",
     "what_it_means": "This is a holding code while the insurer completes review (e.g., medical necessity review, coordination of benefits, or fraud investigation). A final EOB should follow.",
     "action_steps": [
-      "Note the date you received this EOB and follow up with your insurer if no final determination arrives within 30 days.",
-      "Ask the insurer for the expected resolution timeline and the reason for the pending status.",
-      "Do not pay the provider's bill until the final EOB is issued."
+      "Ask your insurer why the line is pending and when to expect a final decision.",
+      "Note the date of this EOB and follow up if no final EOB arrives when expected.",
+      "Ask the provider's billing office to hold the account until the final EOB is issued, and get that confirmed in writing."
     ],
-    "related_guides": ["how-to-read-denial-codes-on-eob"],
-    "related_codes": ["96", "16"]
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "101",
+      "139",
+      "100"
+    ]
   },
   {
     "code": "139",
     "type": "CARC",
-    "group": "Non-Covered",
-    "short": "Contracted/negotiated rate expired or not on file",
-    "plain": "The provider's contract with the insurer is outdated or missing, so the normal in-network rate doesn't apply.",
-    "what_it_means": "Even if a provider has historically been in-network, if their contract lapsed or wasn't renewed, claims may process at out-of-network rates or be denied.",
+    "group": "Payment Rules and Bundling",
+    "short": "Funding agreement: the subscriber works for the provider",
+    "plain": "The adjustment was made under a funding agreement that applies because the plan's subscriber is employed by the provider of the service.",
+    "what_it_means": "This code is used when the person who holds the coverage works for the organization that provided the care. It describes how the plan and the provider settle the claim between themselves.",
     "action_steps": [
-      "Call your insurer to verify the provider's current network status as of your date of service.",
-      "If the provider was in-network when you scheduled (and the lapse happened after), file an appeal citing reasonable reliance.",
-      "Ask the provider to renegotiate or resolve the contract gap with the insurer directly."
+      "Check the patient responsibility on your EOB; that is the figure that matters to you.",
+      "Ask your employer's benefits office or the insurer how the arrangement affects what you owe.",
+      "If the subscriber does not work for the provider, tell the insurer, because the code may have been applied in error."
     ],
-    "related_guides": ["in-network-vs-out-of-network-costs", "balance-billing-explained-when-it-may-be-illegal"],
-    "related_codes": ["45", "22"]
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "133",
+      "231",
+      "101"
+    ]
   },
   {
     "code": "140",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Patient/insured health identification number and name do not match",
+    "group": "Billing Errors and Missing Information",
+    "short": "Member ID number and name do not match",
     "plain": "The name and insurance ID number on the claim don't match what's in the insurer's system.",
     "what_it_means": "A typo in the member ID, a name change not updated in the system, or a wrong suffix (Jr./Sr.) can cause this mismatch.",
     "action_steps": [
@@ -656,14 +1020,65 @@
       "Confirm your information with the insurer's member services to identify any discrepancies.",
       "Request a corrected claim after the member record is updated."
     ],
-    "related_guides": ["claim-denied-missing-information-how-to-fix"],
-    "related_codes": ["31", "16"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "107",
+      "146",
+      "29"
+    ]
+  },
+  {
+    "code": "146",
+    "type": "CARC",
+    "group": "Billing Errors and Missing Information",
+    "short": "Diagnosis code was not valid for the service date",
+    "plain": "The diagnosis code on the claim wasn't valid for the date the service was performed.",
+    "what_it_means": "ICD-10 diagnosis codes are added, revised, and retired over time. If a code that was discontinued or not yet active is used for a given service date, the claim is rejected as a coding error.",
+    "action_steps": [
+      "Ask your provider's billing office to verify the diagnosis code was active and valid for your date of service.",
+      "Request a corrected claim with the proper ICD-10 code for that service period.",
+      "Confirm a new EOB is issued after the corrected claim is processed."
+    ],
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "140",
+      "170",
+      "107"
+    ]
+  },
+  {
+    "code": "150",
+    "type": "CARC",
+    "group": "Coverage Limits and Medical Necessity",
+    "short": "Records do not support the level of service billed",
+    "plain": "Your insurer decided the documentation doesn't justify the complexity (and cost) of the service that was billed — often called 'downcoding.'",
+    "what_it_means": "Evaluation and management visits are billed at levels (for example, a level 4 vs. level 3 office visit). If the insurer believes the records don't support the higher level, they reduce payment to a lower level. This affects how much of the bill is your responsibility.",
+    "action_steps": [
+      "Request an itemized bill and ask your provider which service level was billed and which the insurer paid.",
+      "Ask your provider to submit the visit documentation supporting the level billed and to appeal the downcoding if warranted.",
+      "Verify that your patient responsibility was recalculated against the correct allowed amount after any adjustment."
+    ],
+    "related_guides": [
+      "claim-denied-medical-necessity-appeal-guide",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "119",
+      "151",
+      "96"
+    ]
   },
   {
     "code": "151",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Payment adjusted because the payer deems the information submitted does not support this many/frequency of services",
+    "group": "Coverage Limits and Medical Necessity",
+    "short": "Records do not support this many services or this frequency",
     "plain": "Your insurer says the number or frequency of services billed doesn't seem clinically reasonable based on the information submitted.",
     "what_it_means": "Frequency edits flag when a service appears too often in too short a time (e.g., multiple office visits in one day, or too many lab tests). This can be a legitimate clinical pattern that just needs documentation.",
     "action_steps": [
@@ -671,14 +1086,43 @@
       "File an appeal with the supporting records if the services were genuinely necessary.",
       "If any services were billed in error, ask the provider to submit a corrected claim removing the duplicate."
     ],
-    "related_guides": ["claim-denied-medical-necessity-appeal-guide"],
-    "related_codes": ["119", "50"]
+    "related_guides": [
+      "claim-denied-medical-necessity-appeal-guide",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "150",
+      "152",
+      "119"
+    ]
+  },
+  {
+    "code": "152",
+    "type": "CARC",
+    "group": "Coverage Limits and Medical Necessity",
+    "short": "Records do not support the length of service",
+    "plain": "Your insurer says the records don't justify how long the service or stay lasted.",
+    "what_it_means": "This commonly applies to time-based services (like extended infusions or prolonged visits) or inpatient stays where the insurer believes a shorter duration was appropriate. The disputed portion may shift to you.",
+    "action_steps": [
+      "Ask your provider to submit documentation supporting the full duration of the service or stay.",
+      "If an inpatient stay was reduced, ask whether a peer-to-peer review or level-of-care appeal can be filed.",
+      "File an appeal with clinical notes showing why the full length of service was medically necessary."
+    ],
+    "related_guides": [
+      "claim-denied-medical-necessity-appeal-guide",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "151",
+      "204",
+      "150"
+    ]
   },
   {
     "code": "170",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Payment is denied when performed/billed by this type of provider",
+    "group": "Billing Errors and Missing Information",
+    "short": "Not paid when performed or billed by this type of provider",
     "plain": "This service isn't covered when performed by the type of provider who billed it.",
     "what_it_means": "Some services are only covered if performed by specific provider types (e.g., a test covered only when ordered by an MD, not a chiropractor). Scope-of-practice issues can trigger this.",
     "action_steps": [
@@ -686,104 +1130,197 @@
       "If the service was clinically appropriate and performed by a qualified provider, appeal with credentials documentation.",
       "For future care, verify coverage requirements by provider type before receiving the service."
     ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["8", "50"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "146",
+      "171",
+      "140"
+    ]
   },
   {
     "code": "171",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Payment denied for absence of, or exceeded, precertification/authorization",
-    "plain": "Prior authorization wasn't obtained, or the service went beyond what was authorized.",
-    "what_it_means": "Similar to CARC 5, but specifically for situations where authorization existed but was exceeded (e.g., authorized 3 days, patient stayed 5 days).",
+    "group": "Billing Errors and Missing Information",
+    "short": "Not paid for this type of provider in this type of facility",
+    "plain": "The insurer does not pay for this service when this type of provider performs or bills it in this type of facility.",
+    "what_it_means": "The issue is the combination of provider type and setting, not the service itself. It can reflect a plan rule or an error in how the provider or place of service was reported on the claim.",
     "action_steps": [
-      "If the extended service was medically necessary, ask your provider to appeal for retroactive authorization.",
-      "Include physician documentation explaining why additional days or services were clinically required.",
-      "Ask your insurer to review under their clinical criteria — exceeding authorized amounts is often appealable."
+      "Ask your insurer which provider type and facility type would be covered for this service.",
+      "Ask the provider's billing office to check that the provider and place of service were reported correctly, and to correct and resubmit the claim if not.",
+      "Check the patient responsibility on your EOB and the group code shown with this code (CO, PR, OA or PI), and ask your insurer to explain any amount billed to you."
     ],
-    "related_guides": ["denied-claim-after-prior-authorization"],
-    "related_codes": ["5", "15"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "170",
+      "176",
+      "146"
+    ]
   },
   {
     "code": "176",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Services not related to the specific accident/illness",
-    "plain": "The service doesn't appear to be connected to the injury or illness for which you're being treated under a specific claim or benefit.",
-    "what_it_means": "For claims linked to a specific event (e.g., auto accident, specific injury), the insurer may exclude services it deems unrelated to that event.",
+    "group": "Billing Errors and Missing Information",
+    "short": "Prescription was not current",
+    "plain": "The insurer says the prescription for this item or service was not current when it was provided.",
+    "what_it_means": "Some items and services, such as medical equipment, supplies and drugs, need a valid, up-to-date prescription or order. If the one on file had expired or was missing, the claim can be denied.",
     "action_steps": [
-      "Ask your provider to document the clinical link between the service and the relevant condition.",
-      "File an appeal with chart notes that clearly connect the service to the covered diagnosis.",
-      "If auto insurance or workers' comp is involved, verify which carrier should be primary."
+      "Ask the provider or supplier for the date of the prescription or order they had on file.",
+      "If a current prescription existed, ask them to resubmit the claim with it. If not, ask your prescriber whether a new one can be issued and whether the claim can be resubmitted.",
+      "Check the patient responsibility on your EOB and the group code shown with this code (CO, PR, OA or PI), and ask your insurer to explain any amount billed to you."
     ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["9", "19"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "171",
+      "181",
+      "170"
+    ]
+  },
+  {
+    "code": "181",
+    "type": "CARC",
+    "group": "Billing Errors and Missing Information",
+    "short": "Procedure code was not valid on the service date",
+    "plain": "The CPT or HCPCS procedure code on the claim wasn't valid for the date the service was performed.",
+    "what_it_means": "Procedure codes are updated annually. Using a retired or not-yet-effective code for a given service date causes an automatic rejection. This is almost always a fixable billing error.",
+    "action_steps": [
+      "Ask your provider to verify the procedure code was active for your date of service.",
+      "Request a corrected claim with the valid procedure code for that period.",
+      "Track the resubmission and confirm a new EOB is issued."
+    ],
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "176",
+      "182",
+      "171"
+    ]
+  },
+  {
+    "code": "182",
+    "type": "CARC",
+    "group": "Billing Errors and Missing Information",
+    "short": "Modifier was not valid on the service date",
+    "plain": "A modifier attached to the procedure code wasn't valid for the date the service was performed.",
+    "what_it_means": "Modifiers, like procedure codes, are added and retired over time. An outdated or invalid modifier for a given service date will cause the claim to be adjusted or rejected.",
+    "action_steps": [
+      "Ask your provider to confirm the modifier used was valid for your date of service.",
+      "Request a corrected claim with the appropriate modifier.",
+      "Compare the corrected EOB to the original to confirm the adjustment was resolved."
+    ],
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "181",
+      "185",
+      "176"
+    ]
   },
   {
     "code": "185",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Do not resubmit; we will reprocess this claim after the contract is finalized",
-    "plain": "Your insurer is asking you to wait — the provider's contract is being resolved and the claim will be reprocessed automatically.",
-    "what_it_means": "This code appears during contract disputes between the insurer and provider. No action is needed from you immediately, but you should monitor the claim.",
+    "group": "Billing Errors and Missing Information",
+    "short": "The individual provider was not eligible to perform this service",
+    "plain": "The insurer says the individual provider who performed the service is not eligible to perform or bill it under the plan.",
+    "what_it_means": "This usually concerns the provider's enrollment, credentials or scope under the plan's rules rather than your coverage for the service. This code alone does not establish what you owe.",
     "action_steps": [
-      "Note the date and follow up with your insurer in 30–45 days if no reprocessed EOB arrives.",
-      "Do not pay the provider for this service while the contract dispute is active.",
-      "If the provider sends you to collections during this period, notify your insurer and request a hold."
+      "Ask your insurer why the provider was not eligible and whether you are responsible for any of the charge.",
+      "Ask the provider's billing office to check that the correct rendering provider was listed, and to correct and resubmit the claim if not.",
+      "If you are billed, ask the insurer and the provider to explain the amount in writing before you pay."
     ],
-    "related_guides": ["medical-bill-sent-to-collections-while-disputing"],
-    "related_codes": ["133", "139"]
-  },
-  {
-    "code": "192",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Non-standard adjustment code from paper remittance",
-    "plain": "This adjustment was made based on information from a paper (non-electronic) process and doesn't have a standard code.",
-    "what_it_means": "This code is a placeholder for manual adjustments that don't fit standard CARC codes. It's often used in paper remittance situations.",
-    "action_steps": [
-      "Request a detailed explanation of the adjustment from your insurer in writing.",
-      "Ask for the specific policy basis for the adjustment.",
-      "If you cannot get a clear explanation, request a formal appeal review."
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
     ],
-    "related_guides": ["how-to-read-denial-codes-on-eob"],
-    "related_codes": ["96", "125"]
+    "related_codes": [
+      "182",
+      "226",
+      "181"
+    ]
   },
   {
     "code": "197",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Precertification/authorization/notification/pre-treatment absent",
+    "group": "Authorization, Referrals and Network",
+    "short": "Prior authorization or advance notice was missing",
     "plain": "Required advance approval wasn't obtained before this service was performed.",
-    "what_it_means": "This is a more specific version of CARC 5. The insurer required advance authorization and no record of it exists in their system.",
+    "what_it_means": "The plan required approval or notice before the service, and the insurer has no record of it for this claim.",
     "action_steps": [
-      "Ask your provider for the authorization number, if one was obtained. Confirm it was submitted on the claim.",
-      "If the service was emergent or urgently required (preventing delay), file an appeal citing medical necessity and urgency.",
-      "If your provider told you authorization wasn't required, ask them to appeal on your behalf."
+      "Ask your provider for the authorization number, if one was obtained, and confirm it was submitted on the claim.",
+      "If the care was urgent or an emergency, say so in an appeal and include the records that show it.",
+      "If your provider told you no authorization was needed, ask them to appeal and to put that in writing."
     ],
-    "related_guides": ["denied-claim-after-prior-authorization"],
-    "related_codes": ["5", "15", "171"]
+    "related_guides": [
+      "denied-claim-after-prior-authorization",
+      "in-network-vs-out-of-network-costs"
+    ],
+    "related_codes": [
+      "95",
+      "198",
+      "39"
+    ]
+  },
+  {
+    "code": "198",
+    "type": "CARC",
+    "group": "Authorization, Referrals and Network",
+    "short": "Services went beyond what was authorized",
+    "plain": "Authorization was obtained, but the services delivered went beyond what was approved.",
+    "what_it_means": "If your insurer authorized a specific number of visits, days, or units, and the actual care exceeded that amount, the excess can be denied — even though the initial authorization was valid.",
+    "action_steps": [
+      "Ask your provider to request retroactive authorization for the additional services with clinical justification.",
+      "Have your physician document why the care needed to exceed the original authorization (e.g., complications, slower recovery).",
+      "File an appeal for the excess amount with supporting medical records."
+    ],
+    "related_guides": [
+      "denied-claim-after-prior-authorization",
+      "in-network-vs-out-of-network-costs"
+    ],
+    "related_codes": [
+      "197",
+      "242",
+      "95"
+    ]
   },
   {
     "code": "200",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Expenses incurred during lapse in coverage",
-    "plain": "Coverage had lapsed at the time the service was performed — usually due to a missed premium.",
-    "what_it_means": "Coverage requires timely premium payment. If you missed a payment and the grace period elapsed, claims during the gap will be denied.",
+    "group": "Eligibility and Other Insurance",
+    "short": "Service date falls in a lapse in coverage",
+    "plain": "The insurer says your coverage had lapsed on the date of service.",
+    "what_it_means": "A lapse is a gap in coverage, for example after a missed premium payment. Claims for dates inside the gap can be denied.",
     "action_steps": [
       "Verify the exact lapse and reinstatement dates with your insurer.",
-      "If you paid the premium but coverage wasn't reinstated correctly, provide proof of payment and request correction.",
-      "If you had a qualifying life event (e.g., job loss), check whether you're eligible for a special enrollment period or backdated COBRA."
+      "If you paid the premium but coverage was not reinstated correctly, provide proof of payment and request a correction.",
+      "If you lost coverage because of a life event such as a job loss, ask about COBRA or a special enrollment period and when that coverage would start."
     ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["26", "27"]
+    "related_guides": [
+      "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "109",
+      "B9",
+      "32"
+    ]
   },
   {
     "code": "204",
     "type": "CARC",
-    "group": "Non-Covered",
-    "short": "This service/equipment/drug is not covered under the patient's current benefit plan",
+    "group": "Coverage Limits and Medical Necessity",
+    "short": "Not covered under your current benefit plan",
     "plain": "The specific service, device, or drug isn't included in your current plan's covered benefits.",
     "what_it_means": "Benefit plans vary widely. A service covered under one plan tier or employer may not be covered under another. This is different from a medical necessity denial — the issue is the benefit design itself.",
     "action_steps": [
@@ -792,14 +1329,21 @@
       "Ask your provider if an alternative covered service could achieve the same outcome.",
       "If no alternative exists and coverage is essential, contact your HR benefits administrator about plan options."
     ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["4", "96", "50"]
+    "related_guides": [
+      "claim-denied-medical-necessity-appeal-guide",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "152",
+      "151",
+      "150"
+    ]
   },
   {
     "code": "226",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Information requested from the Billing/Rendering Provider was not provided or not provided timely or was insufficient/incomplete",
+    "group": "Billing Errors and Missing Information",
+    "short": "Provider did not send requested information in time or in full",
     "plain": "The insurer asked the provider for more information but didn't get it in time.",
     "what_it_means": "During claim review, insurers may request medical records or additional documentation from the provider. If the provider doesn't respond within the deadline, the claim is denied.",
     "action_steps": [
@@ -807,419 +1351,21 @@
       "If the deadline was missed due to an administrative error, ask the provider to appeal with the records and an explanation.",
       "You may also submit the records yourself with a written appeal if you have access to them."
     ],
-    "related_guides": ["claim-denied-missing-information-how-to-fix", "how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["16", "252"]
-  },
-  {
-    "code": "234",
-    "type": "CARC",
-    "group": "Non-Covered",
-    "short": "This procedure is not paid separately",
-    "plain": "This procedure's payment is included in a bundled payment for the overall service.",
-    "what_it_means": "Similar to CARC 97, this code is used when a procedure is considered part of a comprehensive service. It's often used in facility billing.",
-    "action_steps": [
-      "Verify with your provider that you're not being billed separately for a bundled item.",
-      "If the procedure is clinically distinct and separately performable, ask the provider to appeal with documentation.",
-      "Review the full EOB to confirm there's no double billing."
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
     ],
-    "related_guides": ["request-itemized-medical-bill-template"],
-    "related_codes": ["97", "55"]
-  },
-  {
-    "code": "252",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "An attachment/other documentation is required to adjudicate this claim/service",
-    "plain": "Your insurer needs additional documents from the provider to process this claim.",
-    "what_it_means": "Some claims require supporting documentation (medical records, operative reports, discharge summaries) before the insurer will pay. This code means the claim is on hold pending receipt of those documents.",
-    "action_steps": [
-      "Ask your provider what documentation the insurer has requested.",
-      "Follow up to confirm the records were submitted within the insurer's deadline.",
-      "If documents were sent but not received, get proof of transmission (fax confirmation, portal receipt) and resubmit."
-    ],
-    "related_guides": ["claim-denied-missing-information-how-to-fix"],
-    "related_codes": ["16", "226", "133"]
-  },
-  {
-    "code": "253",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Sequencing of therapy and/or diagnostic treatment is incorrect",
-    "plain": "Your insurer says the order in which treatments were tried doesn't follow their required clinical pathway.",
-    "what_it_means": "Step therapy protocols require that less expensive or less intensive treatments be tried first before advancing to higher-cost options. If the sequence wasn't followed, the advanced treatment may be denied.",
-    "action_steps": [
-      "Ask your insurer what their step therapy requirements were for this diagnosis.",
-      "If step therapy was followed, submit documentation of prior treatments with dates and outcomes.",
-      "If step therapy was skipped for a valid clinical reason (e.g., prior treatment failure, contraindication), ask your physician to document the exception and file an appeal."
-    ],
-    "related_guides": ["denied-claim-after-prior-authorization", "claim-denied-medical-necessity-appeal-guide"],
-    "related_codes": ["50", "197"]
-  },
-  {
-    "code": "B7",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "This provider was not certified/eligible to be paid for this procedure/service on this date of service",
-    "plain": "The provider who performed this service wasn't credentialed or eligible to bill for it on the date of your visit.",
-    "what_it_means": "Provider credentialing can lapse or take time to be processed. If a provider's participation wasn't active on your service date, claims may be denied.",
-    "action_steps": [
-      "Ask the provider to verify their credentialing status with your insurer as of your service date.",
-      "If credentialing was pending (e.g., a new provider joining a practice), ask both the insurer and provider to retroactively resolve the gap.",
-      "If the provider was credentialed but the claim shows otherwise, ask for a review of the enrollment records."
-    ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["170", "8"]
-  },
-  {
-    "code": "B9",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Services not covered because the patient is enrolled in a Hospice program",
-    "plain": "If a patient is in hospice, most curative treatments are no longer covered by Medicare or the plan.",
-    "what_it_means": "Hospice enrollment shifts the focus to comfort care. Most curative or life-prolonging treatments are excluded from the hospice benefit and must be billed outside of it.",
-    "action_steps": [
-      "Confirm whether the patient is enrolled in hospice, and if so, whether this service falls under palliative or curative care.",
-      "If the treatment is unrelated to the terminal diagnosis, it may be separately covered — ask the insurer to review.",
-      "Consult with the hospice care team and the primary insurer to coordinate billing."
-    ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["4", "96"]
-  },
-  {
-    "code": "N1",
-    "type": "RARC",
-    "group": "Remark",
-    "short": "Alert: You may appeal this decision",
-    "plain": "You have the right to file a formal appeal of this payment decision.",
-    "what_it_means": "This remark code appears on EOBs to inform you that the adjustment or denial can be formally challenged. It's a notification of your appeal rights.",
-    "action_steps": [
-      "Locate the appeal instructions in your plan documents or on the EOB itself.",
-      "Note the appeal deadline — typically 180 days from the date of the EOB.",
-      "Gather supporting documentation (medical records, authorization numbers, clinical notes) before filing."
-    ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim", "appeal-deadlines-internal-vs-external-review"],
-    "related_codes": ["N517", "MA01"]
-  },
-  {
-    "code": "N30",
-    "type": "RARC",
-    "group": "Remark",
-    "short": "Patient ineligible for this service",
-    "plain": "The patient doesn't meet the eligibility requirements for this specific service.",
-    "what_it_means": "Eligibility can relate to age, gender, diagnosis, or plan-specific criteria. The exact reason should be in the associated CARC.",
-    "action_steps": [
-      "Review the corresponding CARC to understand the eligibility issue.",
-      "Ask your insurer what specific eligibility criterion wasn't met.",
-      "If you believe you do meet the criteria, file an appeal with supporting documentation."
-    ],
-    "related_guides": ["how-to-read-denial-codes-on-eob"],
-    "related_codes": ["N1", "96"]
-  },
-  {
-    "code": "N115",
-    "type": "RARC",
-    "group": "Remark",
-    "short": "This decision was based on a Local Coverage Determination (LCD)",
-    "plain": "A Medicare local policy in your geographic area was used to decide whether to cover this service.",
-    "what_it_means": "Medicare contractors can create Local Coverage Determinations (LCDs) that specify when and for whom certain services are covered. These are public documents.",
-    "action_steps": [
-      "Look up the specific LCD on the CMS Coverage Database at cms.gov using the procedure code.",
-      "Verify whether your clinical situation meets the LCD's coverage criteria.",
-      "If your diagnosis and clinical circumstance qualify under the LCD, appeal with chart notes citing the relevant LCD language."
-    ],
-    "related_guides": ["claim-denied-medical-necessity-appeal-guide"],
-    "related_codes": ["50", "96"]
-  },
-  {
-    "code": "N130",
-    "type": "RARC",
-    "group": "Remark",
-    "short": "Consult plan benefit documents/summary plan description for further information",
-    "plain": "Check your plan documents for the specific rule that caused this adjustment.",
-    "what_it_means": "The insurer is directing you to your Summary of Benefits and Coverage (SBC) or Evidence of Coverage (EOC) for the relevant policy language.",
-    "action_steps": [
-      "Pull your SBC or EOC (available through your employer or insurer portal).",
-      "Look up the service type in the benefits schedule to understand what's covered and under what conditions.",
-      "If the plan document contradicts the denial, use that language in your appeal."
-    ],
-    "related_guides": ["how-to-read-denial-codes-on-eob"],
-    "related_codes": ["96", "4"]
-  },
-  {
-    "code": "N517",
-    "type": "RARC",
-    "group": "Remark",
-    "short": "Resubmit a separate claim for this service",
-    "plain": "This service needs to be billed on its own separate claim — it can't be included with the current one.",
-    "what_it_means": "Certain service types or payer rules require claims to be submitted individually rather than bundled with other services.",
-    "action_steps": [
-      "Ask your provider to resubmit this charge on a standalone claim.",
-      "Confirm the resubmission deadline to avoid timely filing issues.",
-      "Track the new claim number to ensure it's processed."
-    ],
-    "related_guides": ["claim-denied-missing-information-how-to-fix"],
-    "related_codes": ["N1", "16"]
-  },
-  {
-    "code": "MA01",
-    "type": "RARC",
-    "group": "Remark",
-    "short": "If you do not agree with what we approved for these services, you may appeal our decision",
-    "plain": "You can formally challenge the payment amount or denial decision.",
-    "what_it_means": "Medicare-specific appeal rights notification. You have the right to request a redetermination from the MAC (Medicare Administrative Contractor).",
-    "action_steps": [
-      "For Medicare, file a Redetermination request within 120 days of the date of the Medicare Summary Notice (MSN).",
-      "Submit your appeal in writing with a copy of the MSN and supporting documentation.",
-      "If unsuccessful, you can escalate to a Qualified Independent Contractor (QIC) review."
-    ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim", "appeal-deadlines-internal-vs-external-review"],
-    "related_codes": ["N1"]
-  },
-  {
-    "code": "MA04",
-    "type": "RARC",
-    "group": "Remark",
-    "short": "Secondary payment cannot be considered without the identity of or payment information from the primary payer",
-    "plain": "The secondary insurer can't process this until they get the primary insurer's payment information.",
-    "what_it_means": "When you have two plans, the secondary payer needs to see the primary payer's EOB before calculating their share. This is a standard coordination of benefits workflow.",
-    "action_steps": [
-      "Ask your provider to resubmit to the secondary payer with a copy of the primary EOB attached.",
-      "If you have the primary EOB, you can provide it directly to the secondary insurer with a written request to process.",
-      "Confirm the primary claim was paid (not just processed) before resubmitting."
-    ],
-    "related_guides": ["coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance"],
-    "related_codes": ["22", "23"]
-  },
-  {
-    "code": "MA07",
-    "type": "RARC",
-    "group": "Remark",
-    "short": "Alert: This claim has been forwarded to the patient's additional plan",
-    "plain": "Your insurer has automatically sent this claim to your secondary insurance for additional processing.",
-    "what_it_means": "When coordination of benefits is set up correctly, the primary insurer will automatically cross-over the claim to the secondary payer. This remark confirms that happened.",
-    "action_steps": [
-      "Wait for a second EOB from your secondary insurer.",
-      "If you don't receive a secondary EOB within 30 days, contact your secondary insurer to confirm they received the claim.",
-      "Do not pay the provider until both EOBs are received and you know your total patient responsibility."
-    ],
-    "related_guides": ["coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance"],
-    "related_codes": ["MA04", "22"]
-  },
-  {
-    "code": "MA61",
-    "type": "RARC",
-    "group": "Remark",
-    "short": "Missing/incomplete/invalid social security number or health insurance claim number",
-    "plain": "The patient's Social Security Number or Medicare claim number on the form is missing or incorrect.",
-    "what_it_means": "Medicare and many other payers use specific identifier formats. A formatting error, transposed digit, or missing number will cause this remark.",
-    "action_steps": [
-      "Ask your provider to verify the subscriber ID or Medicare Beneficiary Identifier (MBI) on file.",
-      "Confirm your Medicare card or insurance card reflects the correct ID number.",
-      "Request a corrected claim submission after the identifier is verified."
-    ],
-    "related_guides": ["claim-denied-missing-information-how-to-fix"],
-    "related_codes": ["31", "140"]
-  },
-  {
-    "code": "MA62",
-    "type": "RARC",
-    "group": "Remark",
-    "short": "Alert: This claim has been split for processing",
-    "plain": "Your insurer divided this claim into multiple parts for processing.",
-    "what_it_means": "Complex claims with multiple service lines may be split into separate processing events. Each split will generate its own EOB line.",
-    "action_steps": [
-      "Collect all related EOBs to get the complete picture of what was paid.",
-      "Verify that the total patient responsibility across all split claims matches what you expect.",
-      "Contact member services if any portion of the split claim hasn't been processed within 30 days."
-    ],
-    "related_guides": ["how-to-read-denial-codes-on-eob"],
-    "related_codes": ["133"]
-  },
-  {
-    "code": "20",
-    "type": "CARC",
-    "group": "Non-Covered",
-    "short": "This injury/illness is covered by the liability carrier",
-    "plain": "Your health insurer says another party's liability insurance — like an auto or homeowner's policy — should pay for this care.",
-    "what_it_means": "When an injury results from an accident where someone else may be at fault, the liability carrier (for example, the at-fault driver's auto insurance) is often the primary payer. Your health plan can deny on this basis until the liability claim is resolved.",
-    "action_steps": [
-      "If a liability claim is open (auto accident, slip-and-fall), provide your health insurer with the liability carrier's claim information.",
-      "If no liability coverage applies, write to your health insurer explaining that there is no third-party carrier and request the claim be processed under your health plan.",
-      "Ask your provider to hold billing while the correct payer is determined, and keep records of all correspondence."
-    ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["21", "19", "176"]
-  },
-  {
-    "code": "21",
-    "type": "CARC",
-    "group": "Non-Covered",
-    "short": "This injury/illness is the liability of the no-fault carrier",
-    "plain": "Your insurer says a no-fault auto policy (PIP coverage) should pay for this care first.",
-    "what_it_means": "In no-fault states, Personal Injury Protection (PIP) coverage on an auto policy is the primary payer for accident-related medical care, regardless of who caused the accident. Your health plan can deny until PIP benefits are exhausted.",
-    "action_steps": [
-      "If the care relates to a car accident, submit the claim to your auto insurer's PIP coverage first.",
-      "Once PIP benefits are exhausted, provide your health insurer with documentation so they can process the remaining balance.",
-      "If the injury was unrelated to a vehicle, dispute the classification in writing with your health insurer."
-    ],
-    "related_guides": ["how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["20", "19", "176"]
-  },
-  {
-    "code": "39",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Services denied at the time authorization/pre-certification was requested",
-    "plain": "When your provider asked for prior authorization, the insurer reviewed it and denied the service in advance.",
-    "what_it_means": "Unlike a missing-authorization denial, this means authorization was requested but the insurer declined it — usually on medical necessity or coverage grounds. The denial reasoning should be available and is appealable.",
-    "action_steps": [
-      "Request the written authorization denial letter, which must state the clinical reason and the criteria used.",
-      "Ask your treating physician to submit additional clinical documentation or request a peer-to-peer review with the insurer's medical director.",
-      "File a formal appeal — pre-service denials often qualify for expedited review if the care is time-sensitive."
-    ],
-    "related_guides": ["denied-claim-after-prior-authorization", "claim-denied-medical-necessity-appeal-guide"],
-    "related_codes": ["197", "50", "171"]
-  },
-  {
-    "code": "40",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Charges do not meet qualifications for emergent/urgent care",
-    "plain": "Your insurer decided the visit didn't qualify as a true emergency, so it was processed at a lower benefit level or denied.",
-    "what_it_means": "Some plans apply a 'prudent layperson standard' to emergency claims. If the insurer concludes your symptoms didn't warrant emergency care, they may downgrade or deny the claim — but this determination is frequently challengeable.",
-    "action_steps": [
-      "Invoke the prudent layperson standard: under federal and most state law, coverage should be based on your symptoms at the time, not the final diagnosis.",
-      "Request the emergency room records and your triage notes, then file an appeal documenting the symptoms that made you reasonably believe it was an emergency.",
-      "If you went to the ER for chest pain, severe abdominal pain, difficulty breathing, or similar symptoms, emphasize that any reasonable person would have sought emergency care."
-    ],
-    "related_guides": ["er-bill-too-high-how-emergency-claims-should-be-processed", "how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["50", "96", "204"]
-  },
-  {
-    "code": "94",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Processed in excess of charges",
-    "plain": "The payment calculation came out higher than the amount actually billed, so an adjustment was made.",
-    "what_it_means": "This code appears when the system's calculated payment would exceed the provider's submitted charge. It's typically an administrative reconciliation, not a denial, but it's worth verifying the math.",
-    "action_steps": [
-      "Compare the billed amount, allowed amount, and payment on your EOB to confirm the totals reconcile.",
-      "If the numbers don't add up, request a detailed claim recalculation from member services.",
-      "Confirm you aren't being asked to pay more than your correct share of the allowed amount."
-    ],
-    "related_guides": ["what-is-an-eob-and-how-to-read-it", "medical-bill-too-high-what-to-do"],
-    "related_codes": ["45", "23"]
-  },
-  {
-    "code": "95",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Plan procedures not followed",
-    "plain": "A required plan rule — like getting a referral or using a designated facility — wasn't followed before this service.",
-    "what_it_means": "HMO and POS plans often require steps such as a primary care referral, using an in-network lab, or notifying the plan in advance. Skipping a required step can reduce or deny the benefit even when the service itself is covered.",
-    "action_steps": [
-      "Ask your insurer exactly which plan procedure was not followed (referral, notification, designated provider, etc.).",
-      "If a referral was required and your PCP can provide one retroactively, request it and ask for the claim to be reprocessed.",
-      "If you reasonably relied on incorrect information from the plan or provider, document it and file an appeal."
-    ],
-    "related_guides": ["in-network-vs-out-of-network-costs", "how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["242", "243", "197"]
-  },
-  {
-    "code": "146",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Diagnosis was invalid for the date(s) of service reported",
-    "plain": "The diagnosis code on the claim wasn't valid for the date the service was performed.",
-    "what_it_means": "ICD-10 diagnosis codes are added, revised, and retired over time. If a code that was discontinued or not yet active is used for a given service date, the claim is rejected as a coding error.",
-    "action_steps": [
-      "Ask your provider's billing office to verify the diagnosis code was active and valid for your date of service.",
-      "Request a corrected claim with the proper ICD-10 code for that service period.",
-      "Confirm a new EOB is issued after the corrected claim is processed."
-    ],
-    "related_guides": ["request-itemized-medical-bill-template", "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"],
-    "related_codes": ["47", "9", "181"]
-  },
-  {
-    "code": "150",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Payer deems the information submitted does not support this level of service",
-    "plain": "Your insurer decided the documentation doesn't justify the complexity (and cost) of the service that was billed — often called 'downcoding.'",
-    "what_it_means": "Evaluation and management visits are billed at levels (for example, a level 4 vs. level 3 office visit). If the insurer believes the records don't support the higher level, they reduce payment to a lower level. This affects how much of the bill is your responsibility.",
-    "action_steps": [
-      "Request an itemized bill and ask your provider which service level was billed and which the insurer paid.",
-      "Ask your provider to submit the visit documentation supporting the level billed and to appeal the downcoding if warranted.",
-      "Verify that your patient responsibility was recalculated against the correct allowed amount after any adjustment."
-    ],
-    "related_guides": ["request-itemized-medical-bill-template", "claim-denied-medical-necessity-appeal-guide"],
-    "related_codes": ["151", "152", "50"]
-  },
-  {
-    "code": "152",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Payer deems the information submitted does not support this length of service",
-    "plain": "Your insurer says the records don't justify how long the service or stay lasted.",
-    "what_it_means": "This commonly applies to time-based services (like extended infusions or prolonged visits) or inpatient stays where the insurer believes a shorter duration was appropriate. The disputed portion may shift to you.",
-    "action_steps": [
-      "Ask your provider to submit documentation supporting the full duration of the service or stay.",
-      "If an inpatient stay was reduced, ask whether a peer-to-peer review or level-of-care appeal can be filed.",
-      "File an appeal with clinical notes showing why the full length of service was medically necessary."
-    ],
-    "related_guides": ["claim-denied-medical-necessity-appeal-guide", "how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["150", "151", "50"]
-  },
-  {
-    "code": "181",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Procedure code was invalid on the date of service",
-    "plain": "The CPT or HCPCS procedure code on the claim wasn't valid for the date the service was performed.",
-    "what_it_means": "Procedure codes are updated annually. Using a retired or not-yet-effective code for a given service date causes an automatic rejection. This is almost always a fixable billing error.",
-    "action_steps": [
-      "Ask your provider to verify the procedure code was active for your date of service.",
-      "Request a corrected claim with the valid procedure code for that period.",
-      "Track the resubmission and confirm a new EOB is issued."
-    ],
-    "related_guides": ["how-to-read-cpt-and-hcpcs-codes-on-medical-bill", "request-itemized-medical-bill-template"],
-    "related_codes": ["182", "146", "16"]
-  },
-  {
-    "code": "182",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Procedure modifier was invalid on the date of service",
-    "plain": "A modifier attached to the procedure code wasn't valid for the date the service was performed.",
-    "what_it_means": "Modifiers, like procedure codes, are added and retired over time. An outdated or invalid modifier for a given service date will cause the claim to be adjusted or rejected.",
-    "action_steps": [
-      "Ask your provider to confirm the modifier used was valid for your date of service.",
-      "Request a corrected claim with the appropriate modifier.",
-      "Compare the corrected EOB to the original to confirm the adjustment was resolved."
-    ],
-    "related_guides": ["how-to-read-cpt-and-hcpcs-codes-on-medical-bill", "request-itemized-medical-bill-template"],
-    "related_codes": ["181", "6", "16"]
-  },
-  {
-    "code": "198",
-    "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Precertification/authorization exceeded",
-    "plain": "Authorization was obtained, but the services delivered went beyond what was approved.",
-    "what_it_means": "If your insurer authorized a specific number of visits, days, or units, and the actual care exceeded that amount, the excess can be denied — even though the initial authorization was valid.",
-    "action_steps": [
-      "Ask your provider to request retroactive authorization for the additional services with clinical justification.",
-      "Have your physician document why the care needed to exceed the original authorization (e.g., complications, slower recovery).",
-      "File an appeal for the excess amount with supporting medical records."
-    ],
-    "related_guides": ["denied-claim-after-prior-authorization"],
-    "related_codes": ["171", "197", "5"]
+    "related_codes": [
+      "185",
+      "227",
+      "182"
+    ]
   },
   {
     "code": "227",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Information requested from the patient was not provided or was insufficient/incomplete",
+    "group": "Billing Errors and Missing Information",
+    "short": "Patient did not send requested information, or it was incomplete",
     "plain": "Your insurer asked you (not the provider) for information and didn't receive a complete response in time.",
     "what_it_means": "Insurers sometimes send the patient a questionnaire — for example, asking about other insurance coverage, accident details, or student status for a dependent. If you didn't respond or the response was incomplete, the claim is held or denied.",
     "action_steps": [
@@ -1227,44 +1373,87 @@
       "Complete and return the requested information promptly, keeping a copy and proof of submission.",
       "Once you respond, ask the insurer to reprocess the claim and confirm the timeline for the new decision."
     ],
-    "related_guides": ["claim-denied-missing-information-how-to-fix", "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance"],
-    "related_codes": ["226", "16", "22"]
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "226",
+      "252",
+      "185"
+    ]
   },
   {
     "code": "231",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Mutually exclusive procedures cannot be done in the same day/setting",
+    "group": "Payment Rules and Bundling",
+    "short": "Procedures that cannot be billed together on the same day",
     "plain": "Two procedures that can't clinically be performed together on the same day were billed together.",
-    "what_it_means": "Correct Coding Initiative (CCI) edits flag procedure pairs that are considered mutually exclusive. When both appear for the same date, one is denied as part of the edit.",
+    "what_it_means": "Insurers apply coding edits that treat some pairs of procedures as mutually exclusive on the same day or in the same setting. When both are billed, one is denied.",
     "action_steps": [
       "Ask your provider whether the two procedures were genuinely separate and distinct (different sites or sessions).",
       "If they were distinct, an appropriate modifier (such as -59 or an X-modifier) plus documentation may allow separate payment.",
       "Request the provider review the CCI edit and resubmit with proper coding if a billing error occurred."
     ],
-    "related_guides": ["request-itemized-medical-bill-template", "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"],
-    "related_codes": ["55", "97", "234"]
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "139",
+      "234",
+      "133"
+    ]
+  },
+  {
+    "code": "234",
+    "type": "CARC",
+    "group": "Payment Rules and Bundling",
+    "short": "Not paid as a separate procedure",
+    "plain": "This procedure's payment is included in a bundled payment for the overall service.",
+    "what_it_means": "Similar to CARC 97, this code is used when a procedure is considered part of a comprehensive service. It's often used in facility billing.",
+    "action_steps": [
+      "Ask your insurer which service the payment for this procedure was included in.",
+      "If the procedure is clinically distinct and separately performable, ask the provider to appeal with documentation.",
+      "If the provider bills you for a charge marked with this code, ask your insurer whether you owe it before you pay."
+    ],
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "231",
+      "253",
+      "139"
+    ]
   },
   {
     "code": "242",
     "type": "CARC",
-    "group": "Non-Covered",
-    "short": "Services not provided by network/primary care providers",
+    "group": "Authorization, Referrals and Network",
+    "short": "Care was not provided by a network or primary care provider",
     "plain": "The service was delivered by a provider outside your plan's network when an in-network provider was required.",
     "what_it_means": "Many plans only cover care from network providers (or require a primary care provider to deliver or coordinate it). Out-of-network services can be denied or paid at a much lower rate.",
     "action_steps": [
       "Verify the provider's network status as of your date of service with your insurer.",
-      "If you were referred to this provider by an in-network doctor or facility, you may qualify for in-network processing — file an appeal citing the referral.",
-      "If no in-network provider was reasonably available, request a network gap exception (single case agreement)."
+      "If the care was an emergency or took place at an in-network hospital or surgery center, ask your insurer whether the No Surprises Act applies.",
+      "If no in-network provider was reasonably available, ask your insurer about a network gap exception (single-case agreement)."
     ],
-    "related_guides": ["in-network-vs-out-of-network-costs", "single-case-agreement-network-gap-exception"],
-    "related_codes": ["243", "95", "45"]
+    "related_guides": [
+      "denied-claim-after-prior-authorization",
+      "in-network-vs-out-of-network-costs"
+    ],
+    "related_codes": [
+      "198",
+      "243",
+      "197"
+    ]
   },
   {
     "code": "243",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Services not authorized by network/primary care providers",
+    "group": "Authorization, Referrals and Network",
+    "short": "Care was not authorized by a network or primary care provider",
     "plain": "Your plan required a referral or authorization from your primary care provider, and it wasn't on file.",
     "what_it_means": "In gatekeeper plans (HMO/POS), specialist and certain services must be referred or authorized by your PCP. Without that referral, the claim is denied even if the specialist is in-network.",
     "action_steps": [
@@ -1272,29 +1461,175 @@
       "If a referral should have been on file, ask your PCP to submit it retroactively and request claim reprocessing.",
       "If you reasonably believed a referral wasn't needed, document the circumstances and file an appeal."
     ],
-    "related_guides": ["in-network-vs-out-of-network-costs", "denied-claim-after-prior-authorization"],
-    "related_codes": ["242", "95", "197"]
+    "related_guides": [
+      "denied-claim-after-prior-authorization",
+      "in-network-vs-out-of-network-costs"
+    ],
+    "related_codes": [
+      "242",
+      "284",
+      "198"
+    ]
+  },
+  {
+    "code": "252",
+    "type": "CARC",
+    "group": "Billing Errors and Missing Information",
+    "short": "Supporting documents are needed to process the claim",
+    "plain": "Your insurer needs additional documents from the provider to process this claim.",
+    "what_it_means": "Some claims require supporting documentation (medical records, operative reports, discharge summaries) before the insurer will pay. This code means the claim is on hold pending receipt of those documents.",
+    "action_steps": [
+      "Ask your provider what documentation the insurer has requested.",
+      "Follow up to confirm the records were submitted within the insurer's deadline.",
+      "If documents were sent but not received, get proof of transmission (fax confirmation, portal receipt) and resubmit."
+    ],
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "227",
+      "B7",
+      "226"
+    ]
+  },
+  {
+    "code": "253",
+    "type": "CARC",
+    "group": "Payment Rules and Bundling",
+    "short": "Federal budget cut (sequestration) lowered the payment",
+    "plain": "The payment was reduced because of sequestration, an across-the-board cut applied to certain federal payments.",
+    "what_it_means": "This code appears mostly on Medicare claims. It reduces what the federal program pays the provider. It is a payment adjustment rather than a decision about your coverage.",
+    "action_steps": [
+      "Check the patient responsibility on your EOB or Medicare Summary Notice.",
+      "If a provider bills you for the amount marked with this code, ask Medicare or your plan whether you owe it before you pay.",
+      "The reduction itself is set by federal law, so an appeal cannot change it. Keep the notice with your records."
+    ],
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "234",
+      "256",
+      "231"
+    ]
   },
   {
     "code": "256",
     "type": "CARC",
-    "group": "Contractual Obligation",
-    "short": "Service not payable per managed care contract",
+    "group": "Payment Rules and Bundling",
+    "short": "Not payable under the managed care contract",
     "plain": "Under the managed care contract between your provider and insurer, this specific service isn't separately payable.",
-    "what_it_means": "Managed care contracts define exactly which services are reimbursed and how. A service excluded or bundled under that contract won't be paid separately — but the provider typically cannot bill you for it either.",
+    "what_it_means": "Managed care contracts define which services are paid and how. A service excluded or bundled under that contract is not paid separately.",
     "action_steps": [
-      "Confirm with your insurer that this is a provider-contract issue, not a patient-responsibility charge.",
-      "If the provider bills you for a charge denied under their managed care contract, dispute it — contractually adjusted amounts usually cannot be passed to you.",
-      "Request the specific contract provision if you need to escalate the dispute."
+      "Ask your insurer whether this is an adjustment under the provider's contract or an amount assigned to you.",
+      "If the provider bills you for a charge marked with this code, ask your insurer whether you owe it before you pay.",
+      "If you need to escalate, ask the insurer to explain the decision in writing."
     ],
-    "related_guides": ["balance-billing-explained-when-it-may-be-illegal", "medical-bill-too-high-what-to-do"],
-    "related_codes": ["45", "97", "24"]
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "what-is-an-eob-and-how-to-read-it"
+    ],
+    "related_codes": [
+      "253",
+      "234",
+      "231"
+    ]
+  },
+  {
+    "code": "284",
+    "type": "CARC",
+    "group": "Authorization, Referrals and Network",
+    "short": "Authorization number does not apply to the services billed",
+    "plain": "An authorization number was on the claim, but the insurer says it does not cover the services that were billed.",
+    "what_it_means": "The authorization may be valid for a different service, date or quantity than the one billed. This is different from having no authorization at all.",
+    "action_steps": [
+      "Ask your provider which services, dates and quantities the authorization covered and compare them with the claim.",
+      "If the claim was coded differently from what was authorized, ask the provider to correct and resubmit it, or to ask the insurer to update the authorization.",
+      "If the insurer will not adjust it, use the appeal process and deadline in your denial notice."
+    ],
+    "related_codes": [
+      "243",
+      "288",
+      "242"
+    ],
+    "related_guides": [
+      "denied-claim-after-prior-authorization",
+      "in-network-vs-out-of-network-costs"
+    ]
+  },
+  {
+    "code": "288",
+    "type": "CARC",
+    "group": "Authorization, Referrals and Network",
+    "short": "Referral was missing",
+    "plain": "The plan required a referral for this service and the insurer has no record of one.",
+    "what_it_means": "Some plans require a referral, usually from your primary care doctor, before you see a specialist or get certain services. Without one on file, the claim can be denied.",
+    "action_steps": [
+      "Ask your primary care office whether a referral was issued and whether it was sent to the insurer.",
+      "If a referral existed, ask for it to be sent and for the claim to be reprocessed.",
+      "If none existed, ask your insurer whether a referral can be added after the fact, and use the appeal process in your denial notice if not."
+    ],
+    "related_codes": [
+      "284",
+      "243",
+      "242"
+    ],
+    "related_guides": [
+      "denied-claim-after-prior-authorization",
+      "in-network-vs-out-of-network-costs"
+    ]
+  },
+  {
+    "code": "B7",
+    "type": "CARC",
+    "group": "Billing Errors and Missing Information",
+    "short": "Provider was not certified or eligible to be paid on this date",
+    "plain": "The provider who performed this service wasn't credentialed or eligible to bill for it on the date of your visit.",
+    "what_it_means": "Provider credentialing can lapse or take time to be processed. If a provider's participation wasn't active on your service date, claims may be denied.",
+    "action_steps": [
+      "Ask the provider to verify their credentialing status with your insurer as of your service date.",
+      "If credentialing was pending (e.g., a new provider joining a practice), ask both the insurer and provider to retroactively resolve the gap.",
+      "If the provider was credentialed but the claim shows otherwise, ask for a review of the enrollment records."
+    ],
+    "related_guides": [
+      "claim-denied-missing-information-how-to-fix",
+      "how-to-read-cpt-and-hcpcs-codes-on-medical-bill"
+    ],
+    "related_codes": [
+      "252",
+      "227",
+      "226"
+    ]
+  },
+  {
+    "code": "B9",
+    "type": "CARC",
+    "group": "Eligibility and Other Insurance",
+    "short": "Adjusted because the patient is in hospice care",
+    "plain": "The claim was adjusted because the patient is enrolled in a hospice program.",
+    "what_it_means": "Once someone elects hospice, care related to the terminal illness is generally handled through the hospice benefit, and separate claims for that care can be denied. Care unrelated to the terminal illness may still be covered separately.",
+    "action_steps": [
+      "Confirm whether the patient is enrolled in hospice, and if so, whether this service falls under palliative or curative care.",
+      "If the treatment is unrelated to the terminal diagnosis, it may be separately covered — ask the insurer to review.",
+      "Consult with the hospice care team and the primary insurer to coordinate billing."
+    ],
+    "related_guides": [
+      "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "200",
+      "109",
+      "32"
+    ]
   },
   {
     "code": "M127",
     "type": "RARC",
-    "group": "Remark",
-    "short": "Missing patient medical record for this service",
+    "group": "Remark Codes",
+    "short": "The insurer did not get the medical record for this service",
     "plain": "The insurer needs your medical records for this service and didn't receive them.",
     "what_it_means": "Certain services require chart documentation before payment. This remark accompanies a denial or hold while the insurer waits for the provider to submit the medical record.",
     "action_steps": [
@@ -1302,29 +1637,241 @@
       "If records weren't submitted, ask the provider to send them and to appeal the denial.",
       "Get proof of submission (fax confirmation or portal receipt) so you can follow up if the records aren't logged."
     ],
-    "related_guides": ["claim-denied-missing-information-how-to-fix"],
-    "related_codes": ["252", "226", "16"]
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "MA01",
+      "MA04",
+      "MA07"
+    ]
   },
   {
-    "code": "N362",
+    "code": "MA01",
     "type": "RARC",
-    "group": "Remark",
-    "short": "The number of days or units of service exceeds our acceptable maximum",
-    "plain": "More units or days of a service were billed than the insurer's allowed maximum.",
-    "what_it_means": "Many services have unit or frequency caps (for example, a maximum number of therapy units per day). Billing above the cap results in the excess being denied — sometimes due to a clinical limit, sometimes a billing error.",
+    "group": "Remark Codes",
+    "short": "Notice of your right to appeal the approved amount",
+    "plain": "You can formally challenge what was approved for these services.",
+    "what_it_means": "This is a notice of appeal rights. It says an appeal is handled by someone who did not process the original claim, and that you must write within 120 days of receiving the notice unless you have a good reason for being late.",
     "action_steps": [
-      "Ask your provider to confirm the number of units billed matches what was actually provided.",
-      "If the units were correct and medically necessary, ask the provider to submit documentation and appeal the excess.",
-      "If a billing error inflated the units, request a corrected claim."
+      "Follow the appeal instructions on your Medicare Summary Notice or the insurer's notice.",
+      "Send the appeal in writing within 120 days of receiving the notice, with a copy of the notice and supporting documents.",
+      "Keep a copy and proof of the date you sent it."
     ],
-    "related_guides": ["request-itemized-medical-bill-template", "claim-denied-medical-necessity-appeal-guide"],
-    "related_codes": ["151", "119", "96"]
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "M127",
+      "MA04",
+      "MA07"
+    ]
+  },
+  {
+    "code": "MA04",
+    "type": "RARC",
+    "group": "Remark Codes",
+    "short": "Secondary payer needs the primary payer's information",
+    "plain": "The secondary insurer can't process this until they get the primary insurer's payment information.",
+    "what_it_means": "When you have two plans, the secondary payer needs to see the primary payer's EOB before calculating their share. This is a standard coordination of benefits workflow.",
+    "action_steps": [
+      "Ask your provider to resubmit to the secondary payer with a copy of the primary EOB attached.",
+      "If you have the primary EOB, you can provide it directly to the secondary insurer with a written request to process.",
+      "Confirm the primary claim was paid (not just processed) before resubmitting."
+    ],
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "MA01",
+      "MA07",
+      "M127"
+    ]
+  },
+  {
+    "code": "MA07",
+    "type": "RARC",
+    "group": "Remark Codes",
+    "short": "Claim information was also sent to Medicaid",
+    "plain": "The claim information has also been forwarded to Medicaid for review.",
+    "what_it_means": "This is an alert rather than a denial. It appears when a person has both this coverage and Medicaid, and tells you Medicaid will look at the claim as well.",
+    "action_steps": [
+      "Wait for Medicaid's notice before paying any balance.",
+      "If you hear nothing, ask your state Medicaid agency or plan whether it received the claim.",
+      "Give both notices to the provider's billing office if a balance remains."
+    ],
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "MA04",
+      "MA61",
+      "MA01"
+    ]
+  },
+  {
+    "code": "MA61",
+    "type": "RARC",
+    "group": "Remark Codes",
+    "short": "Problem with the Social Security number on the claim",
+    "plain": "The Social Security number on the claim is missing, incomplete or invalid.",
+    "what_it_means": "The claim could not be processed because of the identifier. It is a data problem on the claim, not a coverage decision.",
+    "action_steps": [
+      "Ask the provider's billing office what number they submitted.",
+      "Give the correct information to the billing office directly, by phone or in person rather than by email, and ask for a corrected claim.",
+      "Confirm with the insurer that the corrected claim was received."
+    ],
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "MA07",
+      "MA62",
+      "MA04"
+    ]
+  },
+  {
+    "code": "MA62",
+    "type": "RARC",
+    "group": "Remark Codes",
+    "short": "Decision was made by telephone review",
+    "plain": "This alert says the decision on the claim was made through a telephone review.",
+    "what_it_means": "It records how the review was done. It does not by itself change what was paid or what you owe.",
+    "action_steps": [
+      "Read the adjustment codes on the same claim to see what was decided.",
+      "If you disagree with the decision, follow the appeal instructions and deadline in your notice.",
+      "Keep the notice with your records."
+    ],
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "MA61",
+      "MA130",
+      "MA07"
+    ]
+  },
+  {
+    "code": "MA130",
+    "type": "RARC",
+    "group": "Remark Codes",
+    "short": "Claim could not be processed; send a corrected claim",
+    "plain": "The claim couldn't be processed at all because of missing or invalid information — so it must be corrected and resubmitted, not appealed.",
+    "what_it_means": "An 'unprocessable' claim is rejected before adjudication. There are no appeal rights because no coverage decision was actually made. The fix is a corrected resubmission, not an appeal.",
+    "action_steps": [
+      "Ask your provider's billing office which fields were incomplete or invalid.",
+      "Ask for a new claim with the correct information. An appeal is not available because no coverage decision was made.",
+      "Confirm the new claim is processed and that an EOB with a coverage decision is issued."
+    ],
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "MA62",
+      "N1",
+      "MA61"
+    ]
+  },
+  {
+    "code": "N1",
+    "type": "RARC",
+    "group": "Remark Codes",
+    "short": "Notice that you can appeal",
+    "plain": "You have the right to file a formal appeal of this payment decision.",
+    "what_it_means": "This remark code appears on EOBs to inform you that the adjustment or denial can be formally challenged. It's a notification of your appeal rights.",
+    "action_steps": [
+      "Locate the appeal instructions in your plan documents or on the EOB itself.",
+      "Note the appeal deadline in your notice or plan documents.",
+      "Gather supporting documentation (medical records, authorization numbers, clinical notes) before filing."
+    ],
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "MA130",
+      "N30",
+      "MA62"
+    ]
+  },
+  {
+    "code": "N30",
+    "type": "RARC",
+    "group": "Remark Codes",
+    "short": "Patient not eligible for this service",
+    "plain": "The patient doesn't meet the eligibility requirements for this specific service.",
+    "what_it_means": "Eligibility can relate to age, gender, diagnosis, or plan-specific criteria. The exact reason should be in the associated CARC.",
+    "action_steps": [
+      "Review the corresponding CARC to understand the eligibility issue.",
+      "Ask your insurer what specific eligibility criterion wasn't met.",
+      "If you believe you do meet the criteria, file an appeal with supporting documentation."
+    ],
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "N1",
+      "N115",
+      "MA130"
+    ]
+  },
+  {
+    "code": "N115",
+    "type": "RARC",
+    "group": "Remark Codes",
+    "short": "Decision based on a Local Coverage Determination",
+    "plain": "A Medicare local policy in your geographic area was used to decide whether to cover this service.",
+    "what_it_means": "Medicare contractors can create Local Coverage Determinations (LCDs) that specify when and for whom certain services are covered. These are public documents.",
+    "action_steps": [
+      "Look up the specific LCD on the CMS Coverage Database at cms.gov using the procedure code.",
+      "Verify whether your clinical situation meets the LCD's coverage criteria.",
+      "If your diagnosis and clinical circumstance qualify under the LCD, appeal with chart notes citing the relevant LCD language."
+    ],
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "N30",
+      "N130",
+      "N1"
+    ]
+  },
+  {
+    "code": "N130",
+    "type": "RARC",
+    "group": "Remark Codes",
+    "short": "See plan documents for restrictions on this service",
+    "plain": "Check your plan documents for the specific rule that caused this adjustment.",
+    "what_it_means": "The insurer is directing you to your Summary of Benefits and Coverage (SBC) or Evidence of Coverage (EOC) for the relevant policy language.",
+    "action_steps": [
+      "Pull your SBC or EOC (available through your employer or insurer portal).",
+      "Look up the service type in the benefits schedule to understand what's covered and under what conditions.",
+      "If the plan document contradicts the denial, use that language in your appeal."
+    ],
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "N115",
+      "N179",
+      "N30"
+    ]
   },
   {
     "code": "N179",
     "type": "RARC",
-    "group": "Remark",
-    "short": "Additional information has been requested from the member",
+    "group": "Remark Codes",
+    "short": "Insurer has asked the member for more information",
     "plain": "Your insurer has asked you directly for more information before they can finish processing the claim.",
     "what_it_means": "This remark signals that the ball is in your court — the insurer sent you a request (often about other coverage, accident details, or eligibility) and is waiting on your response.",
     "action_steps": [
@@ -1332,14 +1879,43 @@
       "Respond completely and keep a copy plus proof of the date you submitted it.",
       "After responding, contact the insurer to confirm receipt and ask when the claim will be reprocessed."
     ],
-    "related_guides": ["claim-denied-missing-information-how-to-fix", "coordination-of-benefits-denial-how-to-fix-primary-secondary-insurance"],
-    "related_codes": ["227", "22", "16"]
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "N130",
+      "N362",
+      "N115"
+    ]
+  },
+  {
+    "code": "N362",
+    "type": "RARC",
+    "group": "Remark Codes",
+    "short": "Days or units of service are over the insurer's maximum",
+    "plain": "More units or days of a service were billed than the insurer's allowed maximum.",
+    "what_it_means": "Many services have unit or frequency caps (for example, a maximum number of therapy units per day). Billing above the cap results in the excess being denied — sometimes due to a clinical limit, sometimes a billing error.",
+    "action_steps": [
+      "Ask your provider to confirm the number of units billed matches what was actually provided.",
+      "If the units were correct and medically necessary, ask the provider to submit documentation and appeal the excess.",
+      "If a billing error inflated the units, request a corrected claim."
+    ],
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "N179",
+      "N386",
+      "N130"
+    ]
   },
   {
     "code": "N386",
     "type": "RARC",
-    "group": "Remark",
-    "short": "This decision was based on a National Coverage Determination (NCD)",
+    "group": "Remark Codes",
+    "short": "Decision based on a National Coverage Determination",
     "plain": "A nationwide Medicare coverage policy was used to decide whether this service is covered.",
     "what_it_means": "National Coverage Determinations (NCDs) are Medicare policies that apply across the entire country, specifying when a service is covered. These are public documents you can look up and cite in an appeal.",
     "action_steps": [
@@ -1347,22 +1923,36 @@
       "Compare your clinical situation to the NCD's coverage criteria.",
       "If you meet the NCD requirements, appeal with chart notes citing the specific NCD provisions."
     ],
-    "related_guides": ["claim-denied-medical-necessity-appeal-guide", "how-to-appeal-a-denied-insurance-claim"],
-    "related_codes": ["N115", "50", "96"]
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "N362",
+      "N517",
+      "N179"
+    ]
   },
   {
-    "code": "MA130",
+    "code": "N517",
     "type": "RARC",
-    "group": "Remark",
-    "short": "Your claim contains incomplete and/or invalid information; no appeal rights are afforded because the claim is unprocessable",
-    "plain": "The claim couldn't be processed at all because of missing or invalid information — so it must be corrected and resubmitted, not appealed.",
-    "what_it_means": "An 'unprocessable' claim is rejected before adjudication. There are no appeal rights because no coverage decision was actually made. The fix is a corrected resubmission, not an appeal.",
+    "group": "Remark Codes",
+    "short": "A new claim with the missing details is needed",
+    "plain": "The insurer wants a new claim that includes the information it asked for.",
+    "what_it_means": "The original claim could not be finished as submitted. A new claim with the missing or corrected information is needed before the insurer will decide it.",
     "action_steps": [
-      "Ask your provider's billing office which fields were incomplete or invalid.",
-      "Request a corrected claim be submitted with the proper information — do not file an appeal, as it will be rejected.",
-      "Confirm the corrected claim is processed and that a real EOB with a coverage decision is issued."
+      "Ask your provider's billing office what information the insurer requested.",
+      "Ask them to send a new claim with it, and ask about the filing deadline so the new claim is on time.",
+      "Track the new claim and ask the insurer when to expect an EOB."
     ],
-    "related_guides": ["claim-denied-missing-information-how-to-fix", "request-itemized-medical-bill-template"],
-    "related_codes": ["16", "125", "252"]
+    "related_guides": [
+      "how-to-read-denial-codes-on-eob",
+      "how-to-appeal-a-denied-insurance-claim"
+    ],
+    "related_codes": [
+      "N386",
+      "N362",
+      "N179"
+    ]
   }
 ]

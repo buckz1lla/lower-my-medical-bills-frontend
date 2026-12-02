@@ -2,11 +2,11 @@ import Link from "next/link";
 import { allCodes, getCodesByGroup, toSlug, GROUP_ORDER } from "@/lib/denialCodes";
 
 export const metadata = {
-  title: "Insurance Denial & Adjustment Code Library — CARC/RARC Explained | Lower My Medical Bills",
+  title: "Insurance Denial & Adjustment Codes in Plain English — CARC and RARC | Lower My Medical Bills",
   description:
-    "Plain-English explanations of the most common insurance denial and adjustment codes (CARC and RARC). Understand why your claim was adjusted and exactly what to do next.",
+    "Plain-English explanations of common insurance denial and adjustment codes (CARC and RARC), checked against the official X12 lists, with what to do next for each one.",
   alternates: { canonical: "https://lowermymedicalbills.com/denial-codes" },
-  robots: { index: false, follow: true },
+  robots: { index: true, follow: true },
   openGraph: {
     title: "Insurance Denial Code Library — CARC & RARC Explained",
     description:
@@ -49,11 +49,13 @@ export default function DenialCodesIndexPage() {
           <p className="dc-hero-eyebrow">Reference Library</p>
           <h1>Insurance Denial &amp; Adjustment Code Library</h1>
           <p className="dc-hero-sub">
-            This library is temporarily limited while we verify our code explanations. For other
-            codes, consult the official{" "}
+            Find the code from your Explanation of Benefits to see what it means and what to do
+            next. Every code here has been checked against the official{" "}
             <a href="https://x12.org/codes/claim-adjustment-reason-codes" target="_blank" rel="noopener noreferrer">X12 claim adjustment reason codes</a>{" "}
             and{" "}
             <a href="https://x12.org/codes/remittance-advice-remark-codes" target="_blank" rel="noopener noreferrer">remark codes</a>.
+            The explanations are our own plain-English wording; X12 maintains the official text,
+            and its lists cover many more codes than we do.
           </p>
           <div className="dc-hero-cta-row">
             <Link href="/analyzer" className="btn-primary">
@@ -95,6 +97,25 @@ export default function DenialCodesIndexPage() {
           <div className="dc-explainer-item">
             <strong>EOB</strong>
             <span>Explanation of Benefits — the statement your insurer sends after processing a claim</span>
+          </div>
+        </div>
+      </section>
+
+      <section className="dc-explainer-band" aria-label="Group codes">
+        <div className="dc-explainer-inner">
+          <div className="dc-explainer-item">
+            <strong>CO</strong>
+            <span>Contractual obligation — an adjustment under the provider&rsquo;s agreement with the plan</span>
+          </div>
+          <div className="dc-explainer-divider" aria-hidden="true">|</div>
+          <div className="dc-explainer-item">
+            <strong>PR</strong>
+            <span>Patient responsibility — an amount assigned to you</span>
+          </div>
+          <div className="dc-explainer-divider" aria-hidden="true">|</div>
+          <div className="dc-explainer-item">
+            <strong>OA / PI</strong>
+            <span>Other adjustment, or a reduction started by the payer</span>
           </div>
         </div>
       </section>

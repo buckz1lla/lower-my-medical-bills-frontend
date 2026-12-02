@@ -1,9 +1,21 @@
 import codes from "@/data/denial_codes.json";
 
-export const allCodes = codes.filter((entry) => entry.type === "CARC" && ["4", "5"].includes(entry.code));
+// Every entry in the data file has been checked against the official X12 lists.
+export const allCodes = codes;
+
+export const OFFICIAL_LISTS = {
+  CARC: "https://x12.org/codes/claim-adjustment-reason-codes",
+  RARC: "https://x12.org/codes/remittance-advice-remark-codes",
+};
 
 export const GROUP_ORDER = [
-  "Claim Adjustment",
+  "Your Share of the Cost",
+  "Billing Errors and Missing Information",
+  "Eligibility and Other Insurance",
+  "Coverage Limits and Medical Necessity",
+  "Authorization, Referrals and Network",
+  "Payment Rules and Bundling",
+  "Remark Codes",
 ];
 
 export function toSlug(code) {
@@ -16,10 +28,6 @@ export function getAllSlugs() {
 
 export function getCodeBySlug(slug) {
   return allCodes.find((c) => toSlug(c.code) === slug) || null;
-}
-
-export function isKnownCodeSlug(slug) {
-  return codes.some((entry) => toSlug(entry.code) === slug);
 }
 
 export function getCodesByGroup() {

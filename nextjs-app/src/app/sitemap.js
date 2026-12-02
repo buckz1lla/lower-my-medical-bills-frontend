@@ -7,6 +7,7 @@ export default function sitemap() {
     "",
     "/analyzer",
     "/guides",
+    "/denial-codes",
     "/templates",
     "/about",
     "/contact",
@@ -29,10 +30,11 @@ export default function sitemap() {
     priority: 0.9,
   }));
 
-  // NOTE: Individual procedure, procedure-category, and denial-code detail pages
-  // are intentionally excluded from the sitemap and marked noindex. They remain
-  // live as on-site reference tools, but are kept out of Google's index so the
-  // site is evaluated on its long-form guides and editorial/trust pages.
+  // NOTE: The denial code library hub (/denial-codes) is indexed. Individual
+  // denial-code pages and the procedure pages are excluded from the sitemap and
+  // marked noindex, so the site is evaluated on its long-form guides, the code
+  // library hub and its editorial/trust pages. To index the individual code
+  // pages, change `robots` in denial-codes/[code]/page.js and add them here.
   return [...staticRoutes, ...guideRoutes];
 }
 
