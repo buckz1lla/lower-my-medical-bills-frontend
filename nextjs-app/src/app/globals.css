@@ -4925,6 +4925,16 @@ a {
   box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }
 
+.fp-lookup-result {
+  border-color: var(--line);
+  background: var(--card);
+}
+
+.fp-lookup-result .fp-result-amounts {
+  align-items: flex-start;
+  gap: 28px;
+}
+
 .fp-result-header {
   display: flex;
   justify-content: space-between;

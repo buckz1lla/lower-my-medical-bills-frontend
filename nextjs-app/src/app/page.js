@@ -351,10 +351,10 @@ export default function Home() {
             <p>Look up a code from your EOB to see what it means and what to do next.</p>
             <span className="home-resource-cta">Look up a code →</span>
           </Link>
-          <Link href="/guides/medical-bill-too-high-what-to-do" className="home-resource-card">
-            <h3>Medical Bill Too High?</h3>
-            <p>How to check a bill for errors, dispute it, and ask about financial assistance.</p>
-            <span className="home-resource-cta">Read the guide →</span>
+          <Link href="/fair-price" className="home-resource-card">
+            <h3>Medicare Rate Lookup</h3>
+            <p>See what Medicare pays a doctor for common visits, imaging and procedures.</p>
+            <span className="home-resource-cta">Look up a rate →</span>
           </Link>
         </div>
       </section>

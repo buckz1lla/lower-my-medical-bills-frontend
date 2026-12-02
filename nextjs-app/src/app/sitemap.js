@@ -8,6 +8,7 @@ export default function sitemap() {
     "/analyzer",
     "/guides",
     "/denial-codes",
+    "/fair-price",
     "/templates",
     "/about",
     "/contact",

@@ -13,6 +13,12 @@ const ICONS = {
     </>
   ),
   codes: <path d="M12 3l7 3v5c0 4-3 7-7 8-4-1-7-4-7-8V6z" />,
+  checker: (
+    <>
+      <circle cx="11" cy="11" r="6" />
+      <path d="M20 20l-4-4" />
+    </>
+  ),
   templates: (
     <>
       <rect x="8" y="8" width="11" height="11" rx="2" />
@@ -62,6 +68,7 @@ const NAV = [
   { href: "/", label: "Home", icon: "home" },
   { href: "/guides", label: "Guides", icon: "guides" },
   { href: "/denial-codes", label: "Denial Codes", icon: "codes" },
+  { href: "/fair-price", label: "Medicare Rates", icon: "checker" },
   { href: "/templates", label: "Templates", icon: "templates" },
   { href: "/about", label: "About", icon: "about" },
   { href: "/contact", label: "Contact", icon: "contact" },
